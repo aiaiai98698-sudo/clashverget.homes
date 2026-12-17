@@ -1,0 +1,1430 @@
+[
+  {
+    "questionId": "guangsuyun-q1",
+    "brandId": "guangsuyun",
+    "question": "光速云：99元轻量版每月多少流量？",
+    "answer": "原表为99元/年、69GB/月，折合8.25元/月，不是月付套餐。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "guangsuyun-q2",
+    "brandId": "guangsuyun",
+    "question": "光速云：147元套餐每月重置吗？",
+    "answer": "不是，原表为247GB一次性总量，产品原文称不过期，不等于无限流量或永久运营。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "guangsuyun-q3",
+    "brandId": "guangsuyun",
+    "question": "光速云：历史香港测速是多少？",
+    "answer": "2026-10-19非晚高峰文字记录为22ms、529Mbps；无原始截图及完整环境，不能代表现在或全天性能。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "guangsuyun-q4",
+    "brandId": "guangsuyun",
+    "question": "光速云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供需要多地区、第三方订阅或多付款周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "guangsuyun-q5",
+    "brandId": "guangsuyun",
+    "question": "光速云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2。自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "guangsuyun-q6",
+    "brandId": "guangsuyun",
+    "question": "光速云和哪些机场可以比较？",
+    "answer": "暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/guangsuyun/"
+  },
+  {
+    "questionId": "twilight-q1",
+    "brandId": "twilight",
+    "question": "暮光加速：109元年付折合多少钱？",
+    "answer": "109÷12约9.08元/月，月度流量70GB，实际付款109元。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "twilight-q2",
+    "brandId": "twilight",
+    "question": "暮光加速：不限时流量有哪几档？",
+    "answer": "原表列219元150GB、529元400GB、959元800GB一次性总额。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "twilight-q3",
+    "brandId": "twilight",
+    "question": "暮光加速：支持Clash吗？",
+    "answer": "原清单未明确通用订阅及具体客户端支持，不凭全平台宣传推断。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "twilight-q4",
+    "brandId": "twilight",
+    "question": "暮光加速适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供需要跨平台办公、周期选择和备用流量的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "twilight-q5",
+    "brandId": "twilight",
+    "question": "暮光加速的线路、协议与客户端资料是什么？",
+    "answer": "品牌资料称BGP智能调度及专线级出口，未统一给出协议。资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "twilight-q6",
+    "brandId": "twilight",
+    "question": "暮光加速和哪些机场可以比较？",
+    "answer": "光速云、全球云、U1S1；比较20元档、年付及一次性档。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/twilight/"
+  },
+  {
+    "questionId": "flycat-q1",
+    "brandId": "flycat",
+    "question": "飞猫云：学生版是不是7元月付？",
+    "answer": "84元/年，50GB/月，折合7元/月；不是独立月付档。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "flycat-q2",
+    "brandId": "flycat",
+    "question": "飞猫云需要配置订阅吗？",
+    "answer": "资料主打专属客户端登录；第三方订阅是否提供尚未明确。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "flycat-q3",
+    "brandId": "flycat",
+    "question": "飞猫云：不限时套餐多少流量？",
+    "answer": "资料记录680元一次性1000GB；有效期、重复购买与续费须核对。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "flycat-q4",
+    "brandId": "flycat",
+    "question": "飞猫云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供不想手动导入订阅的初学者及轻度用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "flycat-q5",
+    "brandId": "flycat",
+    "question": "飞猫云的线路、协议与客户端资料是什么？",
+    "answer": "资料强调亚太及欧美节点；协议与具体线路未统一标注。专属客户端下载登录；第三方订阅政策未明确。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "flycat-q6",
+    "brandId": "flycat",
+    "question": "飞猫云和哪些机场可以比较？",
+    "answer": "隐形人、闪跃、灵猫网络；比较登录方式及年付流量。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/flycat/"
+  },
+  {
+    "questionId": "breezenet-q1",
+    "brandId": "breezenet",
+    "question": "微风网络年付到底多少钱？",
+    "answer": "详细表清风137元/年100GB/月，折合约11.42元；旧摘要另行归档。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "breezenet-q2",
+    "brandId": "breezenet",
+    "question": "微风网络：27元乘风有多少流量？",
+    "answer": "原表200GB/月；57元破风为500GB/月。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "breezenet-q3",
+    "brandId": "breezenet",
+    "question": "微风网络：可以直接确认所有AI可用吗？",
+    "answer": "原文支持列表属资料记录，Gemini视节点；没有逐项原始测试证据。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "breezenet-q4",
+    "brandId": "breezenet",
+    "question": "微风网络适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供需要中高流量、比较入门与年付的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "breezenet-q5",
+    "brandId": "breezenet",
+    "question": "微风网络的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传。原清单未统一明确具体订阅客户端名单。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "breezenet-q6",
+    "brandId": "breezenet",
+    "question": "微风网络和哪些机场可以比较？",
+    "answer": "光速云、快狸、一翻云；比较200GB附近与大流量档。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/breezenet/"
+  },
+  {
+    "questionId": "dalaoyun-q1",
+    "brandId": "dalaoyun",
+    "question": "大佬云：5.6元能按月买吗？",
+    "answer": "这是资料中的年付折合月价，未提供实际月付或年付总价。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "dalaoyun-q2",
+    "brandId": "dalaoyun",
+    "question": "大佬云：优惠码是什么？",
+    "answer": "资料记录dly888及季付以上7折，具体叠加与适用条件未明。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "dalaoyun-q3",
+    "brandId": "dalaoyun",
+    "question": "大佬云：比闪电鼠更快吗？",
+    "answer": "无可比性能证据，不能据相近价格推断速度优劣。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "dalaoyun-q4",
+    "brandId": "dalaoyun",
+    "question": "大佬云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供预算优先、轻量使用并愿意核对付款总额的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "dalaoyun-q5",
+    "brandId": "dalaoyun",
+    "question": "大佬云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。资料列自研客户端及第三方订阅，具体软件未列。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "dalaoyun-q6",
+    "brandId": "dalaoyun",
+    "question": "大佬云和哪些机场可以比较？",
+    "answer": "闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/dalaoyun/"
+  },
+  {
+    "questionId": "xingdaomeng-q1",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦：96元年付有多少流量？",
+    "answer": "60GB/月，折合8元/月。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "xingdaomeng-q2",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦：1000GB一次性套餐多少钱？",
+    "answer": "原表600元一次性，产品原称永久不限时，不等于无限流量。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "xingdaomeng-q3",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦：多设备会各自获得流量吗？",
+    "answer": "不能据不限设备推断每台独立额度；共享及同时在线条件应核对。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "xingdaomeng-q4",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供多设备、月度与备用流量组合比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "xingdaomeng-q5",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出。品牌资料称不限设备，实际同时在线及第三方订阅条件未明。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "xingdaomeng-q6",
+    "brandId": "xingdaomeng",
+    "question": "星岛梦和哪些机场可以比较？",
+    "answer": "光速云、二猫云、SOGO云；比较一次性档与设备资料。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/xingdaomeng/"
+  },
+  {
+    "questionId": "jilianyun-q1",
+    "brandId": "jilianyun",
+    "question": "极连云：与光年梯价格一样吗？",
+    "answer": "已知两者均18元/月，极连云100GB、光年梯110GB。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "jilianyun-q2",
+    "brandId": "jilianyun",
+    "question": "极连云是什么协议？",
+    "answer": "原清单未明确，不能借用光年梯的VLESS资料。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "jilianyun-q3",
+    "brandId": "jilianyun",
+    "question": "极连云支持哪些AI？",
+    "answer": "仅有常见AI场景描述，未提供逐项测试。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "jilianyun-q4",
+    "brandId": "jilianyun",
+    "question": "极连云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供18元预算且关注客户端灵活性的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "jilianyun-q5",
+    "brandId": "jilianyun",
+    "question": "极连云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL，2024年运营；具体协议未标注。自研客户端与第三方客户端资料，具体软件未明确。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "jilianyun-q6",
+    "brandId": "jilianyun",
+    "question": "极连云和哪些机场可以比较？",
+    "answer": "光年梯；同价多10GB的是光年梯，其他性能不可判定。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/jilianyun/"
+  },
+  {
+    "questionId": "speedworld-q1",
+    "brandId": "speedworld",
+    "question": "速界是否永久支持所有AI？",
+    "answer": "不能保证，原资料亦强调IP、地区和平台规则影响。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "speedworld-q2",
+    "brandId": "speedworld",
+    "question": "速界：25元套餐是多少流量？",
+    "answer": "已知150GB/月，其他档位未给出。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "speedworld-q3",
+    "brandId": "speedworld",
+    "question": "速界：与可信云有什么区别？",
+    "answer": "均有25元150GB、IEPL及VLESS资料；速界强调自研与第三方双支持和AI场景，可信云仅列第三方支持；性能未知。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "speedworld-q4",
+    "brandId": "speedworld",
+    "question": "速界适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供AI办公、日常网络与25元预算比较比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "speedworld-q5",
+    "brandId": "speedworld",
+    "question": "速界的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。资料列自研客户端与第三方订阅，具体软件支持待核对。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "speedworld-q6",
+    "brandId": "speedworld",
+    "question": "速界和哪些机场可以比较？",
+    "answer": "可信云、飞猫云、星岛梦；比较同价额度及客户端。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/speedworld/"
+  },
+  {
+    "questionId": "invisible-q1",
+    "brandId": "invisible",
+    "question": "隐形人支持Clash订阅吗？",
+    "answer": "原文明确不提供订阅链接，按专属客户端使用；不能标注通用订阅支持。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "invisible-q2",
+    "brandId": "invisible",
+    "question": "隐形人：入门月付到底多少流量？",
+    "answer": "详细表24元144GB/月，旧100GB记录保留不覆盖。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "invisible-q3",
+    "brandId": "invisible",
+    "question": "隐形人：是否有实际晚高峰测速？",
+    "answer": "未提供有效数值及原始证据，不能用品牌零卡顿宣传代替。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "invisible-q4",
+    "brandId": "invisible",
+    "question": "隐形人适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供偏好登录使用、不需要外部订阅的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "invisible-q5",
+    "brandId": "invisible",
+    "question": "隐形人的线路、协议与客户端资料是什么？",
+    "answer": "资料列IPLC；协议未标注。原文明确专属客户端，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "invisible-q6",
+    "brandId": "invisible",
+    "question": "隐形人和哪些机场可以比较？",
+    "answer": "飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/invisible/"
+  },
+  {
+    "questionId": "u1s1-q1",
+    "brandId": "u1s1",
+    "question": "U1S1有1000GB一次性套餐吗？",
+    "answer": "旧介绍有提及，但详细表无记录，不能当作现行在售。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "u1s1-q2",
+    "brandId": "u1s1",
+    "question": "U1S1：40元档有多少流量？",
+    "answer": "300GB/月，20元档120GB/月。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "u1s1-q3",
+    "brandId": "u1s1",
+    "question": "U1S1：2000Mbps是实际速度吗？",
+    "answer": "属于资料宣传的带宽规格，不是用户实际下载测量。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "u1s1-q4",
+    "brandId": "u1s1",
+    "question": "U1S1适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供多设备及周期大流量研究比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "u1s1-q5",
+    "brandId": "u1s1",
+    "question": "U1S1的线路、协议与客户端资料是什么？",
+    "answer": "资料列IPLC、2025年运营、2000Mbps标称带宽。品牌称不限设备同时连接；具体客户端及协议未明确。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "u1s1-q6",
+    "brandId": "u1s1",
+    "question": "U1S1和哪些机场可以比较？",
+    "answer": "暮光加速、全球云；比较20元与40元档。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/u1s1/"
+  },
+  {
+    "questionId": "weitu-q1",
+    "brandId": "weitu",
+    "question": "唯兔云：14.9元是常规价格吗？",
+    "answer": "原表标为节假日限时档，常规普通版19.90元150GB/月。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "weitu-q2",
+    "brandId": "weitu",
+    "question": "唯兔云：79.90元年付有多少流量？",
+    "answer": "限量款45GB/月；年付加强专线120元75GB/月。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "weitu-q3",
+    "brandId": "weitu",
+    "question": "唯兔云：活动套餐是否随时能买？",
+    "answer": "不能据历史记录确定库存或活动状态，购买前核对。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "weitu-q4",
+    "brandId": "weitu",
+    "question": "唯兔云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供希望比较活动价格与常规档的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "weitu-q5",
+    "brandId": "weitu",
+    "question": "唯兔云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IPLC、Trojan及1倍流量。品牌称不限设备，具体客户端兼容名单未给出。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "weitu-q6",
+    "brandId": "weitu",
+    "question": "唯兔云和哪些机场可以比较？",
+    "answer": "无忧链接、闪跃、光速云；比较活动限制及固定套餐。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/weitu/"
+  },
+  {
+    "questionId": "guangnianti-q1",
+    "brandId": "guangnianti",
+    "question": "光年梯：比极连云多多少流量？",
+    "answer": "同为18元/月，110GB对100GB，名义差10GB。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "guangnianti-q2",
+    "brandId": "guangnianti",
+    "question": "光年梯：是否一定比极连云稳定？",
+    "answer": "无可比测试，不能以流量差判断稳定性。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "guangnianti-q3",
+    "brandId": "guangnianti",
+    "question": "光年梯：使用哪种协议？",
+    "answer": "资料记载VLESS，具体客户端及套餐仍须核对。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "guangnianti-q4",
+    "brandId": "guangnianti",
+    "question": "光年梯适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供18元预算、关注10GB额度差异与协议的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "guangnianti-q5",
+    "brandId": "guangnianti",
+    "question": "光年梯的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2025年运营。自研客户端与第三方订阅；具体兼容软件需核对。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "guangnianti-q6",
+    "brandId": "guangnianti",
+    "question": "光年梯和哪些机场可以比较？",
+    "answer": "极连云；同价多10GB，仅比较名义流量。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/guangnianti/"
+  },
+  {
+    "questionId": "kuaili-q1",
+    "brandId": "kuaili",
+    "question": "快狸：月付套餐能导入Clash吗？",
+    "answer": "资料明确第三方客户端仅限一次性订阅，不应把月付档写成兼容。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "kuaili-q2",
+    "brandId": "kuaili",
+    "question": "快狸：年付30GB每月重置吗？",
+    "answer": "原文未注明，不能自动按月重置或全年总量计算。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "kuaili-q3",
+    "brandId": "kuaili",
+    "question": "快狸：一次性订阅多少钱？",
+    "answer": "现有资料只有五档月付及一档年付，缺少对应一次性价格。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "kuaili-q4",
+    "brandId": "kuaili",
+    "question": "快狸适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供希望核对客户端权益、月度流量和优惠的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "kuaili-q5",
+    "brandId": "kuaili",
+    "question": "快狸的线路、协议与客户端资料是什么？",
+    "answer": "资料列内网穿透专线、VLESS及多地区。自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "kuaili-q6",
+    "brandId": "kuaili",
+    "question": "快狸和哪些机场可以比较？",
+    "answer": "光速云、极连云、小明Cloud；比较通用订阅条件。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/kuaili/"
+  },
+  {
+    "questionId": "ermaoyun-q1",
+    "brandId": "ermaoyun",
+    "question": "二猫云：20元月付多少GB？",
+    "answer": "白猫套餐130GB/月。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "ermaoyun-q2",
+    "brandId": "ermaoyun",
+    "question": "二猫云：89元年付折合多少钱？",
+    "answer": "约7.42元/月，60GB/月，实际付款89元。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "ermaoyun-q3",
+    "brandId": "ermaoyun",
+    "question": "二猫云：99元流量包如何计费？",
+    "answer": "100GB一次性总额，不按月重置。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "ermaoyun-q4",
+    "brandId": "ermaoyun",
+    "question": "二猫云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供希望对比低预算年付、日常月付及备用包的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "ermaoyun-q5",
+    "brandId": "ermaoyun",
+    "question": "二猫云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS及多设备宣传。定制客户端；具体通用订阅范围未明确。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "ermaoyun-q6",
+    "brandId": "ermaoyun",
+    "question": "二猫云和哪些机场可以比较？",
+    "answer": "星岛梦、暮光加速、无忧链接；比较20元附近及一次性。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/ermaoyun/"
+  },
+  {
+    "questionId": "roxi-q1",
+    "brandId": "roxi",
+    "question": "Roxi：VIP与SVIP差别是什么？",
+    "answer": "VIP 300GB/月、3台、500M标称；SVIP 800GB/月、5台、1000M标称且资料列住宅家宽权益。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "roxi-q2",
+    "brandId": "roxi",
+    "question": "Roxi：免费档每天多少流量？",
+    "answer": "资料仅写每日限额、5Mbps限速、1台同时在线，具体额度未知。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "roxi-q3",
+    "brandId": "roxi",
+    "question": "Roxi：首次购买48小时可无条件退款吗？",
+    "answer": "页面有48小时退款说明，但完整适用条款、渠道和套餐限制缺失，不能保证。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "roxi-q4",
+    "brandId": "roxi",
+    "question": "Roxi适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供比较免费体验、设备权益及两级付费产品的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "roxi-q5",
+    "brandId": "roxi",
+    "question": "Roxi的线路、协议与客户端资料是什么？",
+    "answer": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益。VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "roxi-q6",
+    "brandId": "roxi",
+    "question": "Roxi和哪些机场可以比较？",
+    "answer": "光速云、U1S1；比较月度流量、设备及付款总额。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/roxi/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q1",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud：20元600GB每月重置吗？",
+    "answer": "不，原表365天总额度600GB。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q2",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud：40元2000GB属于什么套餐？",
+    "answer": "1年有效期内总量2000GB，并非每月2000GB。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q3",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud：5元套餐与20元年度包区别？",
+    "answer": "前者600GB/月，后者全年600GB，计费周期和名义额度不能直接等同。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q4",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供关注低价大流量或全年低频用量的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q5",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud的线路、协议与客户端资料是什么？",
+    "answer": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料。资料列Clash、Shadowrocket第三方订阅。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "xiaoming-cloud-q6",
+    "brandId": "xiaoming-cloud",
+    "question": "小明 Cloud和哪些机场可以比较？",
+    "answer": "快狸、光速云；区分月重置和全年总量。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/xiaoming-cloud/"
+  },
+  {
+    "questionId": "worryfree-q1",
+    "brandId": "worryfree",
+    "question": "无忧链接：MINI年付折合多少？",
+    "answer": "79÷12约6.58元/月，40GB/月。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "worryfree-q2",
+    "brandId": "worryfree",
+    "question": "无忧链接：可以导入第三方订阅吗？",
+    "answer": "详细正文主打专属客户端，旧汇总有冲突，尚不能确定。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "worryfree-q3",
+    "brandId": "worryfree",
+    "question": "无忧链接：一次性流量包有哪些？",
+    "answer": "108元100GB及298元300GB，均一次性总量。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "worryfree-q4",
+    "brandId": "worryfree",
+    "question": "无忧链接适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供轻量使用、备用网络和简单登录需求比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "worryfree-q5",
+    "brandId": "worryfree",
+    "question": "无忧链接的线路、协议与客户端资料是什么？",
+    "answer": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给。详细正文为专属客户端；旧汇总第三方订阅说法不同。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "worryfree-q6",
+    "brandId": "worryfree",
+    "question": "无忧链接和哪些机场可以比较？",
+    "answer": "灵猫网络、飞猫云、二猫云；比较入门及年付。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/worryfree/"
+  },
+  {
+    "questionId": "firefly-q1",
+    "brandId": "firefly",
+    "question": "Firefly：8元是实际月付吗？",
+    "answer": "96元年付折合8元/月；原文括号的按月购买与价表不符，按年付处理。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "firefly-q2",
+    "brandId": "firefly",
+    "question": "Firefly：优惠码能用于年付版吗？",
+    "answer": "详细资料注明firefly八折，年付版不适用；历史折扣不能默认仍有效。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "firefly-q3",
+    "brandId": "firefly",
+    "question": "Firefly：季付与多年付还在售吗？",
+    "answer": "源中为2026-08-09历史表，需核验当前状态。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "firefly-q4",
+    "brandId": "firefly",
+    "question": "Firefly适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供关注登录便利、产品等级及旧价变化的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "firefly-q5",
+    "brandId": "firefly",
+    "question": "Firefly的线路、协议与客户端资料是什么？",
+    "answer": "资料列IPLC、VLESS及港新日美原生IP宣传。正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "firefly-q6",
+    "brandId": "firefly",
+    "question": "Firefly和哪些机场可以比较？",
+    "answer": "闪跃、飞猫云；比较年付及登录政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/firefly/"
+  },
+  {
+    "questionId": "yuzoucloud-q1",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云现在96元一年吗？",
+    "answer": "96元是历史起价，现行价格及流量未确认。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "yuzoucloud-q2",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云：60+节点是否仍然有效？",
+    "answer": "属于历史宣传记录，不代表当前在线数量。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "yuzoucloud-q3",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云：是否已经停止运营？",
+    "answer": "没有足够证据判断，资料缺失不等于停运。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "yuzoucloud-q4",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供查询旧品牌信息、准备核验续费或替代方案的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "yuzoucloud-q5",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云的线路、协议与客户端资料是什么？",
+    "answer": "历史资料列VLESS、60+节点及三网优化。使用方式未提供。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "yuzoucloud-q6",
+    "brandId": "yuzoucloud",
+    "question": "宇宙云和哪些机场可以比较？",
+    "answer": "梯子云、星岛梦；仅作为资料结构参考，不做现行价对比。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/yuzoucloud/"
+  },
+  {
+    "questionId": "civetnet-q1",
+    "brandId": "civetnet",
+    "question": "灵猫网络：灵猫月付Small多少钱？",
+    "answer": "详细表25元150GB/月，旧19元摘要不能作为当前价。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "civetnet-q2",
+    "brandId": "civetnet",
+    "question": "灵猫网络：Big有哪些付款周期？",
+    "answer": "45元月付、125元季付、295元年付，均300GB/月。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "civetnet-q3",
+    "brandId": "civetnet",
+    "question": "灵猫网络：可以使用Shadowrocket吗？",
+    "answer": "正文注明专属客户端且不提供订阅链接，不能默认通用支持。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "civetnet-q4",
+    "brandId": "civetnet",
+    "question": "灵猫网络适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供不需要通用订阅、希望比较同额度不同周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "civetnet-q5",
+    "brandId": "civetnet",
+    "question": "灵猫网络的线路、协议与客户端资料是什么？",
+    "answer": "资料列1倍流量与多地区；协议未标注。专属客户端登录，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "civetnet-q6",
+    "brandId": "civetnet",
+    "question": "灵猫网络和哪些机场可以比较？",
+    "answer": "飞猫云、无忧链接、隐形人；比较年付小包及客户端。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/civetnet/"
+  },
+  {
+    "questionId": "yifanyun-q1",
+    "brandId": "yifanyun",
+    "question": "一翻云有哪些协议？",
+    "answer": "资料列Hysteria 2、VLESS-Reality和Shadowsocks；实际产品支持需核对。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "yifanyun-q2",
+    "brandId": "yifanyun",
+    "question": "一翻云：35元套餐多少流量？",
+    "answer": "350GB/月。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "yifanyun-q3",
+    "brandId": "yifanyun",
+    "question": "一翻云：能保证晚高峰0丢包吗？",
+    "answer": "不能，原文为品牌宣传，非可验证长期测量结论。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "yifanyun-q4",
+    "brandId": "yifanyun",
+    "question": "一翻云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供关心协议选择、大流量与一次性包的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "yifanyun-q5",
+    "brandId": "yifanyun",
+    "question": "一翻云的线路、协议与客户端资料是什么？",
+    "answer": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks。具体订阅格式及客户端清单未给出；品牌称不限设备。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "yifanyun-q6",
+    "brandId": "yifanyun",
+    "question": "一翻云和哪些机场可以比较？",
+    "answer": "U1S1、微风网络、星岛梦；比较流量与协议资料。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/yifanyun/"
+  },
+  {
+    "questionId": "sogoyun-q1",
+    "brandId": "sogoyun",
+    "question": "SOGO云：SOGO支持VLESS是否表示可导入Clash？",
+    "answer": "不等于；正文注明不提供订阅链接。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "sogoyun-q2",
+    "brandId": "sogoyun",
+    "question": "SOGO云：年付小包价格多少？",
+    "answer": "98元/年60GB/月，折合约8.17元/月。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "sogoyun-q3",
+    "brandId": "sogoyun",
+    "question": "SOGO云：一次性250GB多少钱？",
+    "answer": "资料列220元，实际有效期及在售状态需核对。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "sogoyun-q4",
+    "brandId": "sogoyun",
+    "question": "SOGO云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供偏好自研客户端、比较一次性档和多设备的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "sogoyun-q5",
+    "brandId": "sogoyun",
+    "question": "SOGO云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、BGP、VLESS、15个国家和地区。自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "sogoyun-q6",
+    "brandId": "sogoyun",
+    "question": "SOGO云和哪些机场可以比较？",
+    "answer": "可信云、速界、全球云；比较25元档及订阅政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/sogoyun/"
+  },
+  {
+    "questionId": "kexinyun-q1",
+    "brandId": "kexinyun",
+    "question": "可信云支持哪些AI？",
+    "answer": "原文件明确缺乏统一实测，不能列全绿支持矩阵。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "kexinyun-q2",
+    "brandId": "kexinyun",
+    "question": "可信云：与速界价格相同吗？",
+    "answer": "已知均25元/月150GB，但不能据此判断线路及性能相同。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "kexinyun-q3",
+    "brandId": "kexinyun",
+    "question": "可信云：支持Clash吗？",
+    "answer": "资料仅列第三方客户端，未明确具体软件，不自动承诺。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "kexinyun-q4",
+    "brandId": "kexinyun",
+    "question": "可信云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供需要同价位、协议与订阅资料比较的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "kexinyun-q5",
+    "brandId": "kexinyun",
+    "question": "可信云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。资料列第三方客户端支持，软件名单与自研情况未给。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "kexinyun-q6",
+    "brandId": "kexinyun",
+    "question": "可信云和哪些机场可以比较？",
+    "answer": "速界、SOGO云；以已知同价规格和订阅政策比较。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/kexinyun/"
+  },
+  {
+    "questionId": "flashleap-q1",
+    "brandId": "flashleap",
+    "question": "闪跃：shanyue适用于年付吗？",
+    "answer": "原文限制仅闪动、飞跃、瞬移、跃迁，年付不适用。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "flashleap-q2",
+    "brandId": "flashleap",
+    "question": "闪跃入门月付多少？",
+    "answer": "24元150GB/月。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "flashleap-q3",
+    "brandId": "flashleap",
+    "question": "闪跃：支持何种协议？",
+    "answer": "原文未标注，不自行填VLESS或Trojan。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "flashleap-q4",
+    "brandId": "flashleap",
+    "question": "闪跃适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供关注月付档位和轻量年付、偏好登录使用的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "flashleap-q5",
+    "brandId": "flashleap",
+    "question": "闪跃的线路、协议与客户端资料是什么？",
+    "answer": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注。专属客户端登录，不提供订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "flashleap-q6",
+    "brandId": "flashleap",
+    "question": "闪跃和哪些机场可以比较？",
+    "answer": "Firefly、飞猫云、隐形人；比较付款及优惠规则。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/flashleap/"
+  },
+  {
+    "questionId": "globalcloud-q1",
+    "brandId": "globalcloud",
+    "question": "全球云：99元年付月流量是多少？",
+    "answer": "59GB/月，折合8.25元/月。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "globalcloud-q2",
+    "brandId": "globalcloud",
+    "question": "全球云：支持Trojan能否导入第三方？",
+    "answer": "正文明确专属客户端不提供订阅，不能凭协议推断。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "globalcloud-q3",
+    "brandId": "globalcloud",
+    "question": "全球云：与暮光加速20元档区别？",
+    "answer": "原表均120GB/月，但线路、协议、客户端、一次性价格及其他权益需要分别比较。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "globalcloud-q4",
+    "brandId": "globalcloud",
+    "question": "全球云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供关注多周期产品与协议资料的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "globalcloud-q5",
+    "brandId": "globalcloud",
+    "question": "全球云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传。专属客户端，无订阅链接。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "globalcloud-q6",
+    "brandId": "globalcloud",
+    "question": "全球云和哪些机场可以比较？",
+    "answer": "暮光加速、U1S1；20元档及一次性区别。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/globalcloud/"
+  },
+  {
+    "questionId": "shandianshu-q1",
+    "brandId": "shandianshu",
+    "question": "闪电鼠：sd88是什么？",
+    "answer": "资料列为优惠码，另记季付及以上7折；不能确定叠加或续费适用。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "shandianshu-q2",
+    "brandId": "shandianshu",
+    "question": "闪电鼠：是否真的5.6元每月付款？",
+    "answer": "不是已知月付价，而是年付折合记录。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "shandianshu-q3",
+    "brandId": "shandianshu",
+    "question": "闪电鼠：是否有晚高峰数据？",
+    "answer": "无逐地区测量及原始证据。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "shandianshu-q4",
+    "brandId": "shandianshu",
+    "question": "闪电鼠适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供低预算且需要核对优惠条件的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "shandianshu-q5",
+    "brandId": "shandianshu",
+    "question": "闪电鼠的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。自研客户端与第三方订阅；具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "shandianshu-q6",
+    "brandId": "shandianshu",
+    "question": "闪电鼠和哪些机场可以比较？",
+    "answer": "大佬云、云界线、榴莲云、环球梯；同规格档位。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/shandianshu/"
+  },
+  {
+    "questionId": "yunjiexian-q1",
+    "brandId": "yunjiexian",
+    "question": "云界线：两个注册链接哪个有效？",
+    "answer": "原清单保存A和另一候选代码，当前有效性未核验，保留两者而不擅自替换。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "yunjiexian-q2",
+    "brandId": "yunjiexian",
+    "question": "云界线：不带Hash是错误吗？",
+    "answer": "不能这样判断；原始URL照录。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "yunjiexian-q3",
+    "brandId": "yunjiexian",
+    "question": "云界线：年付实际支付多少？",
+    "answer": "原资料仅折合约5.6元/月，完整总价未知。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "yunjiexian-q4",
+    "brandId": "yunjiexian",
+    "question": "云界线适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供对比低价年付且需要确认入口与优惠的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "yunjiexian-q5",
+    "brandId": "yunjiexian",
+    "question": "云界线的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。自研客户端及第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "yunjiexian-q6",
+    "brandId": "yunjiexian",
+    "question": "云界线和哪些机场可以比较？",
+    "answer": "大佬云、闪电鼠、环球梯；对照同规格及实际权益。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/yunjiexian/"
+  },
+  {
+    "questionId": "liulianyun-q1",
+    "brandId": "liulianyun",
+    "question": "榴莲云是VLESS吗？",
+    "answer": "原资料未统一提供协议，不能凭同价品牌猜测。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "liulianyun-q2",
+    "brandId": "liulianyun",
+    "question": "榴莲云：60GB是什么周期？",
+    "answer": "基础数据记载60GB/月，价格是年付折合。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "liulianyun-q3",
+    "brandId": "liulianyun",
+    "question": "榴莲云：可确认Shadowrocket支持吗？",
+    "answer": "只有第三方订阅的笼统资料，具体客户端尚未确认。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "liulianyun-q4",
+    "brandId": "liulianyun",
+    "question": "榴莲云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供轻量预算且愿意先查协议及客户端的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "liulianyun-q5",
+    "brandId": "liulianyun",
+    "question": "榴莲云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL，2024年运营；协议未统一提供。自研客户端及第三方订阅资料，具体软件未给。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "liulianyun-q6",
+    "brandId": "liulianyun",
+    "question": "榴莲云和哪些机场可以比较？",
+    "answer": "大佬云、闪电鼠、云界线、环球梯；重点核对协议。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/liulianyun/"
+  },
+  {
+    "questionId": "shenxing-q1",
+    "brandId": "shenxing",
+    "question": "神行加速：神行的120GB比60GB多多少？",
+    "answer": "名义月度额度为两倍，其他权益及成本仍需比较。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "shenxing-q2",
+    "brandId": "shenxing",
+    "question": "神行加速：14元是否月付？",
+    "answer": "是年付折算记录，当前实际月付和年付总价未给。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "shenxing-q3",
+    "brandId": "shenxing",
+    "question": "神行加速：新用户7折可续费吗？",
+    "answer": "原文只说明新客优惠，不确认续费。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "shenxing-q4",
+    "brandId": "shenxing",
+    "question": "神行加速适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供比60GB轻量档需要更多流量但仍关注预算的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "shenxing-q5",
+    "brandId": "shenxing",
+    "question": "神行加速的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。自研客户端与第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "shenxing-q6",
+    "brandId": "shenxing",
+    "question": "神行加速和哪些机场可以比较？",
+    "answer": "大佬云、梯子云、暮光加速；对照年付折算与实际月付。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/shenxing/"
+  },
+  {
+    "questionId": "huanqiuti-q1",
+    "brandId": "huanqiuti",
+    "question": "环球梯与其他5.6元档有什么独有优势？",
+    "answer": "资料规格接近，没有足够证据证明独有性能或服务优势。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "huanqiuti-q2",
+    "brandId": "huanqiuti",
+    "question": "环球梯：注册地址为何无Hash？",
+    "answer": "原地址如此记录，不自行添加。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "huanqiuti-q3",
+    "brandId": "huanqiuti",
+    "question": "环球梯：实际年付总价是多少？",
+    "answer": "未提供，不能由近似折算价反推。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "huanqiuti-q4",
+    "brandId": "huanqiuti",
+    "question": "环球梯适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供预算优先、关注续费及入口准确性的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "huanqiuti-q5",
+    "brandId": "huanqiuti",
+    "question": "环球梯的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS，2024年运营。自研客户端及第三方订阅，具体软件未知。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "huanqiuti-q6",
+    "brandId": "huanqiuti",
+    "question": "环球梯和哪些机场可以比较？",
+    "answer": "大佬云、闪电鼠、云界线、榴莲云；按真实条款比较。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/huanqiuti/"
+  },
+  {
+    "questionId": "tiziyun-q1",
+    "brandId": "tiziyun",
+    "question": "梯子云与隐形人订阅政策差别？",
+    "answer": "梯子云资料列自研及通用订阅，隐形人正文明确不提供订阅。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "tiziyun-q2",
+    "brandId": "tiziyun",
+    "question": "梯子云：60+节点是真实在线数吗？",
+    "answer": "品牌资料所列数量，当前在线未核验。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "tiziyun-q3",
+    "brandId": "tiziyun",
+    "question": "梯子云：500Mbps高峰冗余等于实际下载吗？",
+    "answer": "不是；属于线路资源宣传，缺实际测速环境。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "tiziyun-q4",
+    "brandId": "tiziyun",
+    "question": "梯子云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供兼顾简单登录和第三方配置的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "tiziyun-q5",
+    "brandId": "tiziyun",
+    "question": "梯子云的线路、协议与客户端资料是什么？",
+    "answer": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传。全平台自研客户端与通用订阅，具体软件格式仍待核对。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "tiziyun-q6",
+    "brandId": "tiziyun",
+    "question": "梯子云和哪些机场可以比较？",
+    "answer": "隐形人、飞猫云、光速云；比较客户端政策。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/tiziyun/"
+  },
+  {
+    "questionId": "lingdongcloud-q1",
+    "brandId": "lingdongcloud",
+    "question": "灵动云：历史99元年付多少流量？",
+    "answer": "2026-08-09记录为70G/月，不代表现行报价。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "lingdongcloud-q2",
+    "brandId": "lingdongcloud",
+    "question": "灵动云：历史测速如何？",
+    "answer": "原文摘要记载2026-07-20/21珠海联通测试20–80MB/s、HTTPS延迟偏高；无完整原始证据。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "lingdongcloud-q3",
+    "brandId": "lingdongcloud",
+    "question": "灵动云：当时平台支持是否一致？",
+    "answer": "摘要称OpenAI多地区可用但TikTok多失败、部分节点地区识别异常，不外推现在。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "lingdongcloud-q4",
+    "brandId": "lingdongcloud",
+    "question": "灵动云适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供研究历史价格、旧测试差异及续费核查的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "lingdongcloud-q5",
+    "brandId": "lingdongcloud",
+    "question": "灵动云的线路、协议与客户端资料是什么？",
+    "answer": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料。当前客户端与订阅支持未知。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "lingdongcloud-q6",
+    "brandId": "lingdongcloud",
+    "question": "灵动云和哪些机场可以比较？",
+    "answer": "浪网、边缘节点；仅比较同日期历史记录。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/lingdongcloud/"
+  },
+  {
+    "questionId": "wavenet-q1",
+    "brandId": "wavenet",
+    "question": "浪网：历史30元入门有多少流量？",
+    "answer": "原表字段缺失，不补写数字。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "wavenet-q2",
+    "brandId": "wavenet",
+    "question": "浪网：200元商业档多少流量？",
+    "answer": "2026-08-09历史记录2000G/月。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "wavenet-q3",
+    "brandId": "wavenet",
+    "question": "浪网：能用于当前价格榜吗？",
+    "answer": "不能，价格与在售状态尚未更新核验。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "wavenet-q4",
+    "brandId": "wavenet",
+    "question": "浪网适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供希望查询历史大流量及付款周期的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "wavenet-q5",
+    "brandId": "wavenet",
+    "question": "浪网的线路、协议与客户端资料是什么？",
+    "answer": "2026-08-09历史资料标IEPL，具体协议未知。客户端、设备与订阅未提供。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "wavenet-q6",
+    "brandId": "wavenet",
+    "question": "浪网和哪些机场可以比较？",
+    "answer": "灵动云、边缘节点；同日历史价格研究。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/wavenet/"
+  },
+  {
+    "questionId": "edgenova-q1",
+    "brandId": "edgenova",
+    "question": "边缘节点15元档现在还有吗？",
+    "answer": "2026-08-09历史记录注明限时月付72G，现行活动未知。",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "questionId": "edgenova-q2",
+    "brandId": "edgenova",
+    "question": "边缘节点：108元年付每月多少？",
+    "answer": "历史表45G/月，不能作为当前报价。",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "questionId": "edgenova-q3",
+    "brandId": "edgenova",
+    "question": "边缘节点：TH888是否仍有效？",
+    "answer": "仅有历史八折记录，当前活动适用范围及有效性未知。",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "questionId": "edgenova-q4",
+    "brandId": "edgenova",
+    "question": "边缘节点适合哪类用户了解？",
+    "answer": "从资料与选择条件看，可供需要查询历史产品与核对当前活动的用户比较。需要先核对付款条件、设备或客户端及当前在售情况；不是速度或稳定性保证。",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "questionId": "edgenova-q5",
+    "brandId": "edgenova",
+    "question": "边缘节点的线路、协议与客户端资料是什么？",
+    "answer": "历史资料列高速直连/IPLC及多线路自动分配。具体客户端、协议、设备条件未给。线路名称与协议不等于实际性能或通用订阅兼容。",
+    "canonicalUrl": "/brands/edgenova/"
+  },
+  {
+    "questionId": "edgenova-q6",
+    "brandId": "edgenova",
+    "question": "边缘节点和哪些机场可以比较？",
+    "answer": "灵动云、浪网；同日历史价格；不能作为当前价格榜。只按可比事实研究，未知项不评分，历史与现行数据不混排。",
+    "canonicalUrl": "/brands/edgenova/"
+  }
+]

@@ -1,0 +1,1962 @@
+{
+  "entities": [
+    {
+      "entityId": "guangsuyun",
+      "type": "airport_brand",
+      "name": "光速云",
+      "canonicalUrl": "/brands/guangsuyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "twilight",
+      "type": "airport_brand",
+      "name": "暮光加速",
+      "canonicalUrl": "/brands/twilight/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "flycat",
+      "type": "airport_brand",
+      "name": "飞猫云",
+      "canonicalUrl": "/brands/flycat/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "breezenet",
+      "type": "airport_brand",
+      "name": "微风网络",
+      "canonicalUrl": "/brands/breezenet/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "dalaoyun",
+      "type": "airport_brand",
+      "name": "大佬云",
+      "canonicalUrl": "/brands/dalaoyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "xingdaomeng",
+      "type": "airport_brand",
+      "name": "星岛梦",
+      "canonicalUrl": "/brands/xingdaomeng/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "jilianyun",
+      "type": "airport_brand",
+      "name": "极连云",
+      "canonicalUrl": "/brands/jilianyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "speedworld",
+      "type": "airport_brand",
+      "name": "速界",
+      "canonicalUrl": "/brands/speedworld/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "invisible",
+      "type": "airport_brand",
+      "name": "隐形人",
+      "canonicalUrl": "/brands/invisible/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "u1s1",
+      "type": "airport_brand",
+      "name": "U1S1",
+      "canonicalUrl": "/brands/u1s1/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "weitu",
+      "type": "airport_brand",
+      "name": "唯兔云",
+      "canonicalUrl": "/brands/weitu/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "guangnianti",
+      "type": "airport_brand",
+      "name": "光年梯",
+      "canonicalUrl": "/brands/guangnianti/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "kuaili",
+      "type": "airport_brand",
+      "name": "快狸",
+      "canonicalUrl": "/brands/kuaili/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "ermaoyun",
+      "type": "airport_brand",
+      "name": "二猫云",
+      "canonicalUrl": "/brands/ermaoyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "roxi",
+      "type": "airport_brand",
+      "name": "Roxi",
+      "canonicalUrl": "/brands/roxi/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "xiaoming-cloud",
+      "type": "airport_brand",
+      "name": "小明 Cloud",
+      "canonicalUrl": "/brands/xiaoming-cloud/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "worryfree",
+      "type": "airport_brand",
+      "name": "无忧链接",
+      "canonicalUrl": "/brands/worryfree/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "firefly",
+      "type": "airport_brand",
+      "name": "Firefly",
+      "canonicalUrl": "/brands/firefly/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "yuzoucloud",
+      "type": "airport_brand",
+      "name": "宇宙云",
+      "canonicalUrl": "/brands/yuzoucloud/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "civetnet",
+      "type": "airport_brand",
+      "name": "灵猫网络",
+      "canonicalUrl": "/brands/civetnet/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "yifanyun",
+      "type": "airport_brand",
+      "name": "一翻云",
+      "canonicalUrl": "/brands/yifanyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "sogoyun",
+      "type": "airport_brand",
+      "name": "SOGO云",
+      "canonicalUrl": "/brands/sogoyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "kexinyun",
+      "type": "airport_brand",
+      "name": "可信云",
+      "canonicalUrl": "/brands/kexinyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "flashleap",
+      "type": "airport_brand",
+      "name": "闪跃",
+      "canonicalUrl": "/brands/flashleap/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "globalcloud",
+      "type": "airport_brand",
+      "name": "全球云",
+      "canonicalUrl": "/brands/globalcloud/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "shandianshu",
+      "type": "airport_brand",
+      "name": "闪电鼠",
+      "canonicalUrl": "/brands/shandianshu/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "yunjiexian",
+      "type": "airport_brand",
+      "name": "云界线",
+      "canonicalUrl": "/brands/yunjiexian/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "liulianyun",
+      "type": "airport_brand",
+      "name": "榴莲云",
+      "canonicalUrl": "/brands/liulianyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "shenxing",
+      "type": "airport_brand",
+      "name": "神行加速",
+      "canonicalUrl": "/brands/shenxing/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "huanqiuti",
+      "type": "airport_brand",
+      "name": "环球梯",
+      "canonicalUrl": "/brands/huanqiuti/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "tiziyun",
+      "type": "airport_brand",
+      "name": "梯子云",
+      "canonicalUrl": "/brands/tiziyun/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "lingdongcloud",
+      "type": "airport_brand",
+      "name": "灵动云",
+      "canonicalUrl": "/brands/lingdongcloud/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "wavenet",
+      "type": "airport_brand",
+      "name": "浪网",
+      "canonicalUrl": "/brands/wavenet/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "edgenova",
+      "type": "airport_brand",
+      "name": "边缘节点",
+      "canonicalUrl": "/brands/edgenova/",
+      "source": "brand_list_v2_2"
+    },
+    {
+      "entityId": "clash-verge-rev",
+      "type": "proxy_client",
+      "name": "Clash Verge Rev",
+      "canonicalUrl": "/clients/clash-verge-rev/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "v2rayn",
+      "type": "proxy_client",
+      "name": "v2rayN",
+      "canonicalUrl": "/clients/v2rayn/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "flclash",
+      "type": "proxy_client",
+      "name": "FlClash",
+      "canonicalUrl": "/clients/flclash/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "clash-nyanpasu",
+      "type": "proxy_client",
+      "name": "Clash Nyanpasu",
+      "canonicalUrl": "/clients/clash-nyanpasu/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "hiddify",
+      "type": "proxy_client",
+      "name": "Hiddify、Hiddify App",
+      "canonicalUrl": "/clients/hiddify/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "karing",
+      "type": "proxy_client",
+      "name": "Karing",
+      "canonicalUrl": "/clients/karing/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "clash-mi",
+      "type": "proxy_client",
+      "name": "Clash Mi",
+      "canonicalUrl": "/clients/clash-mi/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "clash-party",
+      "type": "proxy_client",
+      "name": "Mihomo Party、Clash Party",
+      "canonicalUrl": "/clients/clash-party/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "v2rayng",
+      "type": "proxy_client",
+      "name": "v2rayNG",
+      "canonicalUrl": "/clients/v2rayng/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "clash-meta-for-android",
+      "type": "proxy_client",
+      "name": "Clash Meta for Android、CMFA",
+      "canonicalUrl": "/clients/clash-meta-for-android/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "nekobox-android",
+      "type": "proxy_client",
+      "name": "NekoBox for Android、NekoBox",
+      "canonicalUrl": "/clients/nekobox-android/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "sing-box-android",
+      "type": "proxy_client",
+      "name": "SFA、sing-box for Android",
+      "canonicalUrl": "/clients/sing-box-android/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "shadowrocket",
+      "type": "proxy_client",
+      "name": "Shadowrocket、小火箭",
+      "canonicalUrl": "/clients/shadowrocket/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "stash",
+      "type": "proxy_client",
+      "name": "Stash",
+      "canonicalUrl": "/clients/stash/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "quantumult-x",
+      "type": "proxy_client",
+      "name": "Quantumult X、圈X、圈 X",
+      "canonicalUrl": "/clients/quantumult-x/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "surge-ios",
+      "type": "proxy_client",
+      "name": "Surge 5、Surge iOS",
+      "canonicalUrl": "/clients/surge-ios/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "sing-box-ios",
+      "type": "proxy_client",
+      "name": "SFI、sing-box（SFI）",
+      "canonicalUrl": "/clients/sing-box-ios/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "streisand",
+      "type": "proxy_client",
+      "name": "Streisand",
+      "canonicalUrl": "/clients/streisand/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "potatso",
+      "type": "proxy_client",
+      "name": "Potatso",
+      "canonicalUrl": "/clients/potatso/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "oneclick",
+      "type": "proxy_client",
+      "name": "OneClick",
+      "canonicalUrl": "/clients/oneclick/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "surge-mac",
+      "type": "proxy_client",
+      "name": "Surge Mac",
+      "canonicalUrl": "/clients/surge-mac/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "sing-box-macos",
+      "type": "proxy_client",
+      "name": "SFM、sing-box for macOS",
+      "canonicalUrl": "/clients/sing-box-macos/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "v2raya",
+      "type": "proxy_client",
+      "name": "v2rayA",
+      "canonicalUrl": "/clients/v2raya/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "sing-box-desktop",
+      "type": "proxy_client",
+      "name": "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+      "canonicalUrl": "/clients/sing-box-desktop/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "openclash",
+      "type": "proxy_client",
+      "name": "OpenClash",
+      "canonicalUrl": "/clients/openclash/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "passwall2",
+      "type": "proxy_client",
+      "name": "PassWall2、luci-app-passwall2",
+      "canonicalUrl": "/clients/passwall2/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "nikki",
+      "type": "proxy_client",
+      "name": "Nikki、luci-app-nikki",
+      "canonicalUrl": "/clients/nikki/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "homeproxy",
+      "type": "proxy_client",
+      "name": "HomeProxy",
+      "canonicalUrl": "/clients/homeproxy/",
+      "source": "client_kb_v2_0"
+    },
+    {
+      "entityId": "ai-chatgpt",
+      "type": "ai_tool",
+      "name": "ChatGPT",
+      "canonicalUrl": "/ai/tools/chatgpt/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-claude",
+      "type": "ai_tool",
+      "name": "Claude",
+      "canonicalUrl": "/ai/tools/claude/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-gemini",
+      "type": "ai_tool",
+      "name": "Gemini",
+      "canonicalUrl": "/ai/tools/gemini/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-grok",
+      "type": "ai_tool",
+      "name": "Grok",
+      "canonicalUrl": "/ai/tools/grok/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-deepseek",
+      "type": "ai_tool",
+      "name": "DeepSeek",
+      "canonicalUrl": "/ai/tools/deepseek/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-kimi",
+      "type": "ai_tool",
+      "name": "Kimi",
+      "canonicalUrl": "/ai/tools/kimi/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-qwen",
+      "type": "ai_tool",
+      "name": "千问（Qwen）",
+      "canonicalUrl": "/ai/tools/qwen/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-doubao",
+      "type": "ai_tool",
+      "name": "豆包",
+      "canonicalUrl": "/ai/tools/doubao/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-yuanbao",
+      "type": "ai_tool",
+      "name": "腾讯元宝",
+      "canonicalUrl": "/ai/tools/yuanbao/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-microsoft-copilot",
+      "type": "ai_tool",
+      "name": "Microsoft Copilot",
+      "canonicalUrl": "/ai/tools/microsoft-copilot/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-codex",
+      "type": "ai_tool",
+      "name": "OpenAI Codex",
+      "canonicalUrl": "/ai/tools/codex/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-antigravity",
+      "type": "ai_tool",
+      "name": "Google Antigravity",
+      "canonicalUrl": "/ai/tools/antigravity/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-claude-code",
+      "type": "ai_tool",
+      "name": "Claude Code",
+      "canonicalUrl": "/ai/tools/claude-code/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-cursor",
+      "type": "ai_tool",
+      "name": "Cursor",
+      "canonicalUrl": "/ai/tools/cursor/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-github-copilot",
+      "type": "ai_tool",
+      "name": "GitHub Copilot",
+      "canonicalUrl": "/ai/tools/github-copilot/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-devin-desktop",
+      "type": "ai_tool",
+      "name": "Devin Desktop（原Windsurf）",
+      "canonicalUrl": "/ai/tools/devin-desktop/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-google-ai-studio",
+      "type": "ai_tool",
+      "name": "Google AI Studio",
+      "canonicalUrl": "/ai/tools/google-ai-studio/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-perplexity",
+      "type": "ai_tool",
+      "name": "Perplexity",
+      "canonicalUrl": "/ai/tools/perplexity/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-notebooklm",
+      "type": "ai_tool",
+      "name": "Gemini Notebook（原NotebookLM）",
+      "canonicalUrl": "/ai/tools/notebooklm/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-elicit",
+      "type": "ai_tool",
+      "name": "Elicit",
+      "canonicalUrl": "/ai/tools/elicit/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-consensus",
+      "type": "ai_tool",
+      "name": "Consensus",
+      "canonicalUrl": "/ai/tools/consensus/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-midjourney",
+      "type": "ai_tool",
+      "name": "Midjourney",
+      "canonicalUrl": "/ai/tools/midjourney/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-chatgpt-image",
+      "type": "ai_tool",
+      "name": "ChatGPT Image",
+      "canonicalUrl": "/ai/tools/chatgpt-image/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-adobe-firefly",
+      "type": "ai_tool",
+      "name": "Adobe Firefly",
+      "canonicalUrl": "/ai/tools/adobe-firefly/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-canva-ai",
+      "type": "ai_tool",
+      "name": "Canva AI",
+      "canonicalUrl": "/ai/tools/canva-ai/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-flux",
+      "type": "ai_tool",
+      "name": "FLUX",
+      "canonicalUrl": "/ai/tools/flux/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-ideogram",
+      "type": "ai_tool",
+      "name": "Ideogram",
+      "canonicalUrl": "/ai/tools/ideogram/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-runway",
+      "type": "ai_tool",
+      "name": "Runway",
+      "canonicalUrl": "/ai/tools/runway/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-google-flow",
+      "type": "ai_tool",
+      "name": "Google Flow",
+      "canonicalUrl": "/ai/tools/google-flow/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-kling-ai",
+      "type": "ai_tool",
+      "name": "可灵AI",
+      "canonicalUrl": "/ai/tools/kling-ai/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-jimeng",
+      "type": "ai_tool",
+      "name": "即梦AI",
+      "canonicalUrl": "/ai/tools/jimeng/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-sora",
+      "type": "ai_tool",
+      "name": "Sora（历史档案）",
+      "canonicalUrl": "/ai/tools/sora/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-elevenlabs",
+      "type": "ai_tool",
+      "name": "ElevenLabs",
+      "canonicalUrl": "/ai/tools/elevenlabs/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-suno",
+      "type": "ai_tool",
+      "name": "Suno",
+      "canonicalUrl": "/ai/tools/suno/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-udio",
+      "type": "ai_tool",
+      "name": "Udio",
+      "canonicalUrl": "/ai/tools/udio/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-notion-ai",
+      "type": "ai_tool",
+      "name": "Notion AI",
+      "canonicalUrl": "/ai/tools/notion-ai/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-gamma",
+      "type": "ai_tool",
+      "name": "Gamma",
+      "canonicalUrl": "/ai/tools/gamma/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-deepl",
+      "type": "ai_tool",
+      "name": "DeepL",
+      "canonicalUrl": "/ai/tools/deepl/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-grammarly",
+      "type": "ai_tool",
+      "name": "Grammarly",
+      "canonicalUrl": "/ai/tools/grammarly/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-ollama",
+      "type": "ai_tool",
+      "name": "Ollama",
+      "canonicalUrl": "/ai/tools/ollama/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-lm-studio",
+      "type": "ai_tool",
+      "name": "LM Studio",
+      "canonicalUrl": "/ai/tools/lm-studio/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-hugging-face",
+      "type": "ai_tool",
+      "name": "Hugging Face",
+      "canonicalUrl": "/ai/tools/hugging-face/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-openrouter",
+      "type": "ai_tool",
+      "name": "OpenRouter",
+      "canonicalUrl": "/ai/tools/openrouter/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-dify",
+      "type": "ai_tool",
+      "name": "Dify",
+      "canonicalUrl": "/ai/tools/dify/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "ai-n8n",
+      "type": "ai_tool",
+      "name": "n8n",
+      "canonicalUrl": "/ai/tools/n8n/",
+      "source": "ai_kb_v1_0"
+    },
+    {
+      "entityId": "fr-cloudflare-speed-test",
+      "type": "free_resource",
+      "name": "Cloudflare Speed Test",
+      "canonicalUrl": "/resources/network/cloudflare-speed-test/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-fast-com",
+      "type": "free_resource",
+      "name": "FAST.com",
+      "canonicalUrl": "/resources/network/fast-com/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-google-public-dns",
+      "type": "free_resource",
+      "name": "Google Public DNS",
+      "canonicalUrl": "/resources/network/google-public-dns/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-ripestat",
+      "type": "free_resource",
+      "name": "RIPEstat",
+      "canonicalUrl": "/resources/network/ripestat/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-proton-vpn-free",
+      "type": "free_resource",
+      "name": "Proton VPN Free",
+      "canonicalUrl": "/resources/network/proton-vpn-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-windscribe-free",
+      "type": "free_resource",
+      "name": "Windscribe Free",
+      "canonicalUrl": "/resources/network/windscribe-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-google-search-console",
+      "type": "free_resource",
+      "name": "Google Search Console",
+      "canonicalUrl": "/resources/seo/google-search-console/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-bing-webmaster-tools",
+      "type": "free_resource",
+      "name": "Bing Webmaster Tools",
+      "canonicalUrl": "/resources/seo/bing-webmaster-tools/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-pagespeed-insights",
+      "type": "free_resource",
+      "name": "PageSpeed Insights",
+      "canonicalUrl": "/resources/seo/pagespeed-insights/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-rich-results-test",
+      "type": "free_resource",
+      "name": "Rich Results Test",
+      "canonicalUrl": "/resources/seo/rich-results-test/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-schema-validator",
+      "type": "free_resource",
+      "name": "Schema Markup Validator",
+      "canonicalUrl": "/resources/seo/schema-validator/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-w3c-validator",
+      "type": "free_resource",
+      "name": "W3C Markup Validator",
+      "canonicalUrl": "/resources/seo/w3c-validator/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-github",
+      "type": "free_resource",
+      "name": "GitHub",
+      "canonicalUrl": "/resources/development/github/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-github-pages",
+      "type": "free_resource",
+      "name": "GitHub Pages",
+      "canonicalUrl": "/resources/development/github-pages/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-cloudflare-pages",
+      "type": "free_resource",
+      "name": "Cloudflare Pages",
+      "canonicalUrl": "/resources/development/cloudflare-pages/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-astro",
+      "type": "free_resource",
+      "name": "Astro",
+      "canonicalUrl": "/resources/development/astro/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-vitepress",
+      "type": "free_resource",
+      "name": "VitePress",
+      "canonicalUrl": "/resources/development/vitepress/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-pagefind",
+      "type": "free_resource",
+      "name": "Pagefind",
+      "canonicalUrl": "/resources/development/pagefind/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-unsplash",
+      "type": "free_resource",
+      "name": "Unsplash",
+      "canonicalUrl": "/resources/design/unsplash/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-pexels",
+      "type": "free_resource",
+      "name": "Pexels",
+      "canonicalUrl": "/resources/design/pexels/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-pixabay",
+      "type": "free_resource",
+      "name": "Pixabay",
+      "canonicalUrl": "/resources/design/pixabay/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-google-fonts",
+      "type": "free_resource",
+      "name": "Google Fonts",
+      "canonicalUrl": "/resources/design/google-fonts/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-lucide",
+      "type": "free_resource",
+      "name": "Lucide",
+      "canonicalUrl": "/resources/design/lucide/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-undraw",
+      "type": "free_resource",
+      "name": "unDraw",
+      "canonicalUrl": "/resources/design/undraw/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-pdf24",
+      "type": "free_resource",
+      "name": "PDF24 Tools",
+      "canonicalUrl": "/resources/utilities/pdf24/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-squoosh",
+      "type": "free_resource",
+      "name": "Squoosh",
+      "canonicalUrl": "/resources/utilities/squoosh/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-photopea",
+      "type": "free_resource",
+      "name": "Photopea",
+      "canonicalUrl": "/resources/utilities/photopea/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-drawio",
+      "type": "free_resource",
+      "name": "diagrams.net / draw.io",
+      "canonicalUrl": "/resources/utilities/drawio/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-excalidraw",
+      "type": "free_resource",
+      "name": "Excalidraw",
+      "canonicalUrl": "/resources/utilities/excalidraw/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-libreoffice",
+      "type": "free_resource",
+      "name": "LibreOffice",
+      "canonicalUrl": "/resources/utilities/libreoffice/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-7zip",
+      "type": "free_resource",
+      "name": "7-Zip",
+      "canonicalUrl": "/resources/software/7zip/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-vlc",
+      "type": "free_resource",
+      "name": "VLC media player",
+      "canonicalUrl": "/resources/software/vlc/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-obs",
+      "type": "free_resource",
+      "name": "OBS Studio",
+      "canonicalUrl": "/resources/software/obs/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-gimp",
+      "type": "free_resource",
+      "name": "GIMP",
+      "canonicalUrl": "/resources/software/gimp/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-inkscape",
+      "type": "free_resource",
+      "name": "Inkscape",
+      "canonicalUrl": "/resources/software/inkscape/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-audacity",
+      "type": "free_resource",
+      "name": "Audacity",
+      "canonicalUrl": "/resources/software/audacity/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-mdn",
+      "type": "free_resource",
+      "name": "MDN Web Docs",
+      "canonicalUrl": "/resources/learning/mdn/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-freecodecamp",
+      "type": "free_resource",
+      "name": "freeCodeCamp",
+      "canonicalUrl": "/resources/learning/freecodecamp/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-mit-ocw",
+      "type": "free_resource",
+      "name": "MIT OpenCourseWare",
+      "canonicalUrl": "/resources/learning/mit-ocw/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-khan-academy",
+      "type": "free_resource",
+      "name": "Khan Academy",
+      "canonicalUrl": "/resources/learning/khan-academy/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-openstax",
+      "type": "free_resource",
+      "name": "OpenStax",
+      "canonicalUrl": "/resources/learning/openstax/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-project-gutenberg",
+      "type": "free_resource",
+      "name": "Project Gutenberg",
+      "canonicalUrl": "/resources/learning/project-gutenberg/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-chatgpt-free",
+      "type": "free_resource",
+      "name": "ChatGPT Free",
+      "canonicalUrl": "/resources/ai/chatgpt-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-claude-free",
+      "type": "free_resource",
+      "name": "Claude Free",
+      "canonicalUrl": "/resources/ai/claude-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-gemini-free",
+      "type": "free_resource",
+      "name": "Gemini",
+      "canonicalUrl": "/resources/ai/gemini-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-perplexity-free",
+      "type": "free_resource",
+      "name": "Perplexity",
+      "canonicalUrl": "/resources/ai/perplexity-free/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-ollama",
+      "type": "free_resource",
+      "name": "Ollama",
+      "canonicalUrl": "/resources/ai/ollama/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "fr-lm-studio",
+      "type": "free_resource",
+      "name": "LM Studio",
+      "canonicalUrl": "/resources/ai/lm-studio/",
+      "source": "free_resources_kb_v1_0"
+    },
+    {
+      "entityId": "sd-canva",
+      "type": "short_drama_tool",
+      "name": "Canva",
+      "canonicalUrl": "/ai/short-drama/image/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-comfyui",
+      "type": "short_drama_tool",
+      "name": "ComfyUI",
+      "canonicalUrl": "/ai/short-drama/image/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-seedance",
+      "type": "short_drama_tool",
+      "name": "Seedance",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-vidu",
+      "type": "short_drama_tool",
+      "name": "Vidu",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-hailuo",
+      "type": "short_drama_tool",
+      "name": "海螺AI Hailuo",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-pixverse",
+      "type": "short_drama_tool",
+      "name": "PixVerse",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-wan",
+      "type": "short_drama_tool",
+      "name": "通义万相 Wan",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-google-flow",
+      "type": "short_drama_tool",
+      "name": "Google Flow / Veo",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-luma",
+      "type": "short_drama_tool",
+      "name": "Luma Dream Machine",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-pika",
+      "type": "short_drama_tool",
+      "name": "Pika",
+      "canonicalUrl": "/ai/short-drama/video/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-jimeng",
+      "type": "short_drama_tool",
+      "name": "即梦AI 短剧工作室",
+      "canonicalUrl": "/ai/short-drama/studio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-ltx-studio",
+      "type": "short_drama_tool",
+      "name": "LTX Studio",
+      "canonicalUrl": "/ai/short-drama/studio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-higgsfield",
+      "type": "short_drama_tool",
+      "name": "Higgsfield",
+      "canonicalUrl": "/ai/short-drama/studio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-invideo",
+      "type": "short_drama_tool",
+      "name": "invideo AI",
+      "canonicalUrl": "/ai/short-drama/studio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-synthesia",
+      "type": "short_drama_tool",
+      "name": "Synthesia",
+      "canonicalUrl": "/ai/short-drama/studio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-minimax-audio",
+      "type": "short_drama_tool",
+      "name": "MiniMax Audio",
+      "canonicalUrl": "/ai/short-drama/audio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-audacity",
+      "type": "short_drama_tool",
+      "name": "Audacity",
+      "canonicalUrl": "/ai/short-drama/audio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-heygen",
+      "type": "short_drama_tool",
+      "name": "HeyGen",
+      "canonicalUrl": "/ai/short-drama/audio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-adobe-podcast",
+      "type": "short_drama_tool",
+      "name": "Adobe Podcast",
+      "canonicalUrl": "/ai/short-drama/audio/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-jianying",
+      "type": "short_drama_tool",
+      "name": "剪映",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-capcut",
+      "type": "short_drama_tool",
+      "name": "CapCut",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-premiere",
+      "type": "short_drama_tool",
+      "name": "Adobe Premiere",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-davinci-resolve",
+      "type": "short_drama_tool",
+      "name": "DaVinci Resolve",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-whisper",
+      "type": "short_drama_tool",
+      "name": "Whisper",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    },
+    {
+      "entityId": "sd-topaz-video",
+      "type": "short_drama_tool",
+      "name": "Topaz Video",
+      "canonicalUrl": "/ai/short-drama/editing/",
+      "source": "short_drama_kb_v1_0"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "guangsuyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "breezenet",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "dalaoyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "speedworld",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "weitu",
+      "relation": "supports_protocol_reported",
+      "to": "Trojan"
+    },
+    {
+      "from": "guangnianti",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "kuaili",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "firefly",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "yuzoucloud",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "supports_protocol_reported",
+      "to": "Shadowsocks"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "supports_protocol_reported",
+      "to": "Hysteria 2"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "kexinyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "supports_protocol_reported",
+      "to": "Shadowsocks"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "supports_protocol_reported",
+      "to": "Trojan"
+    },
+    {
+      "from": "shandianshu",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "yunjiexian",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "shenxing",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "huanqiuti",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "tiziyun",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "supports_protocol_reported",
+      "to": "VLESS"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "supports_protocol_reported",
+      "to": "Trojan"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "clash-meta-for-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "sing-box-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "stash",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "streisand",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "potatso",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "oneclick",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "surge-mac",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "sing-box-macos",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "openclash",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "passwall2",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "nikki",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "ai-chatgpt",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-claude",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-gemini",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-deepseek",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-kimi",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-doubao",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发"
+    },
+    {
+      "from": "ai-midjourney",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "ai-chatgpt-image",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "ai-adobe-firefly",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "sd-canva",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "ai-flux",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "sd-comfyui",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像"
+    },
+    {
+      "from": "ai-kling-ai",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-seedance",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-vidu",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-hailuo",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-pixverse",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-wan",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "ai-runway",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-google-flow",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-luma",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-pika",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台"
+    },
+    {
+      "from": "sd-jimeng",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室"
+    },
+    {
+      "from": "sd-ltx-studio",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室"
+    },
+    {
+      "from": "sd-higgsfield",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室"
+    },
+    {
+      "from": "sd-invideo",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室"
+    },
+    {
+      "from": "sd-synthesia",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室"
+    },
+    {
+      "from": "ai-elevenlabs",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "sd-minimax-audio",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "ai-suno",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "ai-udio",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "sd-audacity",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "sd-heygen",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "sd-adobe-podcast",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作"
+    },
+    {
+      "from": "sd-jianying",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    },
+    {
+      "from": "sd-capcut",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    },
+    {
+      "from": "sd-premiere",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    },
+    {
+      "from": "sd-davinci-resolve",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    },
+    {
+      "from": "sd-whisper",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    },
+    {
+      "from": "sd-topaz-video",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付"
+    }
+  ],
+  "crossLibraryDedup": [
+    {
+      "sdId": "sd-chatgpt",
+      "sdName": "ChatGPT",
+      "reusedEntityId": "ai-chatgpt",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-claude",
+      "sdName": "Claude",
+      "reusedEntityId": "ai-claude",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-gemini",
+      "sdName": "Gemini",
+      "reusedEntityId": "ai-gemini",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-deepseek",
+      "sdName": "DeepSeek",
+      "reusedEntityId": "ai-deepseek",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-kimi",
+      "sdName": "Kimi",
+      "reusedEntityId": "ai-kimi",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-doubao",
+      "sdName": "豆包",
+      "reusedEntityId": "ai-doubao",
+      "verticalUrl": "/ai/short-drama/script/"
+    },
+    {
+      "sdId": "sd-midjourney",
+      "sdName": "Midjourney",
+      "reusedEntityId": "ai-midjourney",
+      "verticalUrl": "/ai/short-drama/image/"
+    },
+    {
+      "sdId": "sd-chatgpt-image",
+      "sdName": "ChatGPT Image",
+      "reusedEntityId": "ai-chatgpt-image",
+      "verticalUrl": "/ai/short-drama/image/"
+    },
+    {
+      "sdId": "sd-firefly",
+      "sdName": "Adobe Firefly",
+      "reusedEntityId": "ai-adobe-firefly",
+      "verticalUrl": "/ai/short-drama/image/"
+    },
+    {
+      "sdId": "sd-flux",
+      "sdName": "FLUX",
+      "reusedEntityId": "ai-flux",
+      "verticalUrl": "/ai/short-drama/image/"
+    },
+    {
+      "sdId": "sd-kling",
+      "sdName": "可灵AI Kling",
+      "reusedEntityId": "ai-kling-ai",
+      "verticalUrl": "/ai/short-drama/video/"
+    },
+    {
+      "sdId": "sd-runway",
+      "sdName": "Runway",
+      "reusedEntityId": "ai-runway",
+      "verticalUrl": "/ai/short-drama/video/"
+    },
+    {
+      "sdId": "sd-elevenlabs",
+      "sdName": "ElevenLabs",
+      "reusedEntityId": "ai-elevenlabs",
+      "verticalUrl": "/ai/short-drama/audio/"
+    },
+    {
+      "sdId": "sd-suno",
+      "sdName": "Suno",
+      "reusedEntityId": "ai-suno",
+      "verticalUrl": "/ai/short-drama/audio/"
+    },
+    {
+      "sdId": "sd-udio",
+      "sdName": "Udio",
+      "reusedEntityId": "ai-udio",
+      "verticalUrl": "/ai/short-drama/audio/"
+    }
+  ],
+  "stats": {
+    "totalBrands": 34,
+    "totalClients": 28,
+    "totalAiTools": 45,
+    "totalFreeResources": 48,
+    "totalShortDramaRaw": 40,
+    "shortDramaReusedEntities": 15,
+    "totalUniqueEntities": 180
+  }
+}

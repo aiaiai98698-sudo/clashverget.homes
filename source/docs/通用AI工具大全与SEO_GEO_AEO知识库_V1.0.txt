@@ -1,0 +1,1945 @@
+通用AI工具大全与SEO_GEO_AEO知识库 V1.0
+单一TXT长期维护版｜Astro / VitePress / Antigravity 通用
+整理日期：2026-12-09
+
+00｜文件定位与使用说明
+本文件是独立AI应用资料库，与机场品牌清单、客户端知识库、内容矩阵、图表规范及主推品牌资料配合使用。当前项目域名、主推机场、商业排序、视觉及上线权限由项目启动指令确定。
+全部工具档案是内容研究底座，不是已经上线的文章，不是实测报告。官方入口为产品主页或研究入口；未逐项打开核验的标记候选，正式发布前必须复核域名、重定向、维护状态和条款。不得将候选词冒充实际搜索量。
+开发默认本地预览，未经授权不得部署、推送、提交搜索引擎、调用付费API或上传私密数据。
+
+01｜工具总索引
+共45份工具档案（含历史档案），8个分类，540组候选关键词，135条问答。分类不构成排名。
+对话助手（9份）：ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi、千问（Qwen）、豆包、腾讯元宝
+办公翻译（5份）：Microsoft Copilot、Notion AI、Gamma、DeepL、Grammarly
+编程开发（7份）：OpenAI Codex、Google Antigravity、Claude Code、Cursor、GitHub Copilot、Devin Desktop（原Windsurf）、Google AI Studio
+搜索研究（4份）：Perplexity、Gemini Notebook（原NotebookLM）、Elicit、Consensus
+图像设计（6份）：Midjourney、ChatGPT Image、Adobe Firefly、Canva AI、FLUX、Ideogram
+视频制作（5份）：Runway、Google Flow、可灵AI、即梦AI、Sora（历史档案）
+语音音乐（3份）：ElevenLabs、Suno、Udio
+本地与自动化（6份）：Ollama、LM Studio、Hugging Face、OpenRouter、Dify、n8n
+
+02｜统一资料及事实口径
+每个工具使用稳定toolId、产品名、别名、提供方、产品入口、分类、使用形态、功能、账户/系统条件、来源、核验日期、当前状态及版本历史。模型、工具、API、插件、订阅套餐与第三方托管必须分开。来源类型与当前核验状态分开；使用 verified / vendor_reported / candidate / historical / unknown / not_tested。
+价格记录字段：地区、币种、税费、付款周期、实际支付金额、免费额度、信用点、模型倍率、重置周期、API输入输出成本、超额政策、资料日期及来源。没有当期依据不写金额。
+地区记录字段：服务入口、国家或地区、账户类型、年龄、组织政策、系统、资料日期、原始来源。不得将机场节点可用与AI服务地区资格等同；不得指导绕过平台地区、账户、年龄或验证限制。
+
+03｜全部工具独立档案
+以下URL为建议路径，不代表现有站点已实现。每款工具的关键词归属主页面及章节；只有独立搜索意图和充足证据时才拆新URL。
+
+===== AI-001｜ChatGPT =====
+分类：对话助手
+实体ID：ai-chatgpt
+提供方：OpenAI
+入口：https://chatgpt.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://chatgpt.com/pricing/;https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories
+
+A｜SEO页面信息
+Title：ChatGPT｜ChatGPT文件分析、功能与使用条件详解
+H1：ChatGPT完整指南：对话助手功能、使用方法及费用条件
+Description：通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/chatgpt/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：ChatGPT官网、ChatGPT Plus、ChatGPT文件分析、ChatGPT登录失败、ChatGPT额度、ChatGPT与Claude区别、ChatGPT使用教程、ChatGPT功能介绍、ChatGPT收费规则、ChatGPT官方入口、ChatGPT常见问题、ChatGPT使用条件
+
+B｜Answer-First原创介绍
+ChatGPT：通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：ChatGPT；提供方：OpenAI；类别：对话助手；入口：https://chatgpt.com/；比较对象：Claude、Gemini、DeepSeek。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用公开资料完成文章提纲、文件摘要和事实核查；保留原文引用。
+实际限制：订阅权益不等于API余额；地区、年龄、账号、组织策略均可能限制功能。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：ChatGPT是什么，主要用来做什么？
+A：通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。
+Q2：如何评估ChatGPT是否适合实际任务？
+A：用公开资料完成文章提纲、文件摘要和事实核查；保留原文引用。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用ChatGPT前有哪些条件需要检查？
+A：订阅权益不等于API余额；地区、年龄、账号、组织策略均可能限制功能。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用公开资料完成文章提纲、文件摘要和事实核查；保留原文引用。
+对比专题：ChatGPT与Claude、Gemini、DeepSeek，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/chatgpt/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：ChatGPT官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-002｜Claude =====
+分类：对话助手
+实体ID：ai-claude
+提供方：Anthropic
+入口：https://claude.ai/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://www.anthropic.com/legal/supported-regions
+
+A｜SEO页面信息
+Title：Claude｜Claude付费版、功能与使用条件详解
+H1：Claude完整指南：对话助手功能、使用方法及费用条件
+Description：面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/claude/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Claude官网、Claude文档分析、Claude付费版、Claude使用限制、Claude与ChatGPT、Claude登录问题、Claude使用教程、Claude功能介绍、Claude收费规则、Claude官方入口、Claude常见问题、Claude使用条件
+
+B｜Answer-First原创介绍
+Claude：面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Claude；提供方：Anthropic；类别：对话助手；入口：https://claude.ai/；比较对象：ChatGPT、Gemini、Kimi。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：上传获准使用的资料，要求逐条引用出处，再进行文稿修订。
+实际限制：支持地区及产品权限应查看官方政策；长文输出不等于事实可靠。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Claude是什么，主要用来做什么？
+A：面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。
+Q2：如何评估Claude是否适合实际任务？
+A：上传获准使用的资料，要求逐条引用出处，再进行文稿修订。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Claude前有哪些条件需要检查？
+A：支持地区及产品权限应查看官方政策；长文输出不等于事实可靠。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：上传获准使用的资料，要求逐条引用出处，再进行文稿修订。
+对比专题：Claude与ChatGPT、Gemini、Kimi，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/claude/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Claude官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-003｜Gemini =====
+分类：对话助手
+实体ID：ai-gemini
+提供方：Google
+入口：https://gemini.google.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://deepmind.google/models/gemini/;https://support.google.com/gemini/answer/13575153;https://support.google.com/gemini/answer/14579026
+
+A｜SEO页面信息
+Title：Gemini｜Gemini会员、功能与使用条件详解
+H1：Gemini完整指南：对话助手功能、使用方法及费用条件
+Description：Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/gemini/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Gemini官网、Gemini App、Gemini会员、Gemini文件分析、Gemini地区限制、Gemini与ChatGPT、Gemini使用教程、Gemini功能介绍、Gemini收费规则、Gemini官方入口、Gemini常见问题、Gemini使用条件
+
+B｜Answer-First原创介绍
+Gemini：Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Gemini；提供方：Google；类别：对话助手；入口：https://gemini.google.com/；比较对象：ChatGPT、Claude。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用同一份公开文档比较摘要、来源及多模态理解；分别记录网页版与移动端。
+实际限制：网页、App、Workspace及API的地区和账户条件不同。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Gemini是什么，主要用来做什么？
+A：Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。
+Q2：如何评估Gemini是否适合实际任务？
+A：用同一份公开文档比较摘要、来源及多模态理解；分别记录网页版与移动端。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Gemini前有哪些条件需要检查？
+A：网页、App、Workspace及API的地区和账户条件不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用同一份公开文档比较摘要、来源及多模态理解；分别记录网页版与移动端。
+对比专题：Gemini与ChatGPT、Claude，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/gemini/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Gemini官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-004｜Grok =====
+分类：对话助手
+实体ID：ai-grok
+提供方：xAI（品牌与主体变化待核验）
+入口：https://grok.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Grok｜Grok会员、功能与使用条件详解
+H1：Grok完整指南：对话助手功能、使用方法及费用条件
+Description：通用问答与信息分析助手；与X平台的入口、权限应分别研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/grok/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Grok官网、Grok搜索、Grok会员、Grok与ChatGPT、Grok图片功能、Grok账号问题、Grok使用教程、Grok功能介绍、Grok收费规则、Grok官方入口、Grok常见问题、Grok使用条件
+
+B｜Answer-First原创介绍
+Grok：通用问答与信息分析助手；与X平台的入口、权限应分别研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Grok；提供方：xAI（品牌与主体变化待核验）；类别：对话助手；入口：https://grok.com/；比较对象：ChatGPT、Perplexity。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：以同一新闻问题核对原始发布时间和来源，而非仅看回答速度。
+实际限制：社交平台信息并不一定可靠；主体名称、功能与价格需核对。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Grok是什么，主要用来做什么？
+A：通用问答与信息分析助手；与X平台的入口、权限应分别研究。
+Q2：如何评估Grok是否适合实际任务？
+A：以同一新闻问题核对原始发布时间和来源，而非仅看回答速度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Grok前有哪些条件需要检查？
+A：社交平台信息并不一定可靠；主体名称、功能与价格需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：以同一新闻问题核对原始发布时间和来源，而非仅看回答速度。
+对比专题：Grok与ChatGPT、Perplexity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/grok/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Grok官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-005｜DeepSeek =====
+分类：对话助手
+实体ID：ai-deepseek
+提供方：深度求索
+入口：https://chat.deepseek.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://api-docs.deepseek.com/guides/build_a_chatbot/
+
+A｜SEO页面信息
+Title：DeepSeek｜DeepSeek联网搜索、功能与使用条件详解
+H1：DeepSeek完整指南：对话助手功能、使用方法及费用条件
+Description：提供对话、推理及编程相关能力，另有开发者API。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/deepseek/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：DeepSeek官网、DeepSeek深度思考、DeepSeek联网搜索、DeepSeek API、DeepSeek与ChatGPT、DeepSeek服务器繁忙、DeepSeek使用教程、DeepSeek功能介绍、DeepSeek收费规则、DeepSeek官方入口、DeepSeek常见问题、DeepSeek使用条件
+
+B｜Answer-First原创介绍
+DeepSeek：提供对话、推理及编程相关能力，另有开发者API。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：DeepSeek；提供方：深度求索；类别：对话助手；入口：https://chat.deepseek.com/；比较对象：千问、ChatGPT、Kimi。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用可验证的数学、代码和资料摘要任务比较结果；API成本独立计算。
+实际限制：网页额度、API计费与开放模型许可证不能混为一谈。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：DeepSeek是什么，主要用来做什么？
+A：提供对话、推理及编程相关能力，另有开发者API。
+Q2：如何评估DeepSeek是否适合实际任务？
+A：用可验证的数学、代码和资料摘要任务比较结果；API成本独立计算。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用DeepSeek前有哪些条件需要检查？
+A：网页额度、API计费与开放模型许可证不能混为一谈。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用可验证的数学、代码和资料摘要任务比较结果；API成本独立计算。
+对比专题：DeepSeek与千问、ChatGPT、Kimi，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/deepseek/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：DeepSeek官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-006｜Kimi =====
+分类：对话助手
+实体ID：ai-kimi
+提供方：月之暗面
+入口：https://www.kimi.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Kimi｜Kimi论文阅读、功能与使用条件详解
+H1：Kimi完整指南：对话助手功能、使用方法及费用条件
+Description：中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/kimi/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Kimi官网、Kimi长文档、Kimi论文阅读、Kimi会员、Kimi与DeepSeek、Kimi文件上传、Kimi使用教程、Kimi功能介绍、Kimi收费规则、Kimi官方入口、Kimi常见问题、Kimi使用条件
+
+B｜Answer-First原创介绍
+Kimi：中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Kimi；提供方：月之暗面；类别：对话助手；入口：https://www.kimi.com/；比较对象：Claude、DeepSeek。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用带页码的文档验证提取事实、表格和引用，记录是否遗漏。
+实际限制：实际文件容量及模型权限按产品页面确认；不上传未经许可的公司资料。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Kimi是什么，主要用来做什么？
+A：中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。
+Q2：如何评估Kimi是否适合实际任务？
+A：用带页码的文档验证提取事实、表格和引用，记录是否遗漏。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Kimi前有哪些条件需要检查？
+A：实际文件容量及模型权限按产品页面确认；不上传未经许可的公司资料。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用带页码的文档验证提取事实、表格和引用，记录是否遗漏。
+对比专题：Kimi与Claude、DeepSeek，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/kimi/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Kimi官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-007｜千问（Qwen） =====
+分类：对话助手
+实体ID：ai-qwen
+提供方：阿里巴巴
+入口：https://www.qianwen.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验；国际入口候选 https://chat.qwen.ai/
+
+A｜SEO页面信息
+Title：千问（Qwen）｜Qwen Chat、功能与使用条件详解
+H1：千问（Qwen）完整指南：对话助手功能、使用方法及费用条件
+Description：中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/qwen/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：千问官网、通义千问、Qwen Chat、Qwen API、千问与DeepSeek、Qwen本地部署、千问使用教程、千问功能介绍、千问收费规则、千问官方入口、千问常见问题、千问使用条件
+
+B｜Answer-First原创介绍
+千问（Qwen）：中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：千问（Qwen）；提供方：阿里巴巴；类别：对话助手；入口：https://www.qianwen.com/；比较对象：豆包、DeepSeek。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：比较中文文稿、表格理解及任务回答；分别记录国内外入口。
+实际限制：不要把开放权重模型许可直接套用于网页版服务。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：千问是什么，主要用来做什么？
+A：中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。
+Q2：如何评估千问是否适合实际任务？
+A：比较中文文稿、表格理解及任务回答；分别记录国内外入口。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用千问前有哪些条件需要检查？
+A：不要把开放权重模型许可直接套用于网页版服务。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：比较中文文稿、表格理解及任务回答；分别记录国内外入口。
+对比专题：千问（Qwen）与豆包、DeepSeek，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/qwen/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：千问（Qwen）官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-008｜豆包 =====
+分类：对话助手
+实体ID：ai-doubao
+提供方：字节跳动
+入口：https://www.doubao.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：豆包｜豆包语音、功能与使用条件详解
+H1：豆包完整指南：对话助手功能、使用方法及费用条件
+Description：面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/doubao/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：豆包官网、豆包AI写作、豆包语音、豆包文件分析、豆包与千问、豆包会员、豆包使用教程、豆包功能介绍、豆包收费规则、豆包官方入口、豆包常见问题、豆包使用条件
+
+B｜Answer-First原创介绍
+豆包：面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：豆包；提供方：字节跳动；类别：对话助手；入口：https://www.doubao.com/；比较对象：千问、Kimi。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：以同一中文客服问题、文案与图片任务检查内容可用性。
+实际限制：网页、手机、企业及API的模型能力和使用权限可能不同。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：豆包是什么，主要用来做什么？
+A：面向中文对话、内容创作和多模态应用；开发者服务须单独研究。
+Q2：如何评估豆包是否适合实际任务？
+A：以同一中文客服问题、文案与图片任务检查内容可用性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用豆包前有哪些条件需要检查？
+A：网页、手机、企业及API的模型能力和使用权限可能不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：以同一中文客服问题、文案与图片任务检查内容可用性。
+对比专题：豆包与千问、Kimi，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/doubao/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：豆包官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-009｜腾讯元宝 =====
+分类：对话助手
+实体ID：ai-yuanbao
+提供方：腾讯
+入口：https://yuanbao.tencent.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：腾讯元宝｜元宝AI搜索、功能与使用条件详解
+H1：腾讯元宝完整指南：对话助手功能、使用方法及费用条件
+Description：中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/yuanbao/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：腾讯元宝官网、元宝文档分析、元宝AI搜索、元宝与豆包、元宝模型选择、元宝手机端、腾讯元宝使用教程、腾讯元宝功能介绍、腾讯元宝收费规则、腾讯元宝官方入口、腾讯元宝常见问题、腾讯元宝使用条件
+
+B｜Answer-First原创介绍
+腾讯元宝：中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：腾讯元宝；提供方：腾讯；类别：对话助手；入口：https://yuanbao.tencent.com/；比较对象：豆包、千问。
+关系：产品→提供方；产品→应用场景（对话助手）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：验证公开文章摘要和事实出处；区分工具输出与原文观点。
+实际限制：不能假定所有腾讯服务数据均可被助手读取。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：腾讯元宝是什么，主要用来做什么？
+A：中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。
+Q2：如何评估腾讯元宝是否适合实际任务？
+A：验证公开文章摘要和事实出处；区分工具输出与原文观点。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用腾讯元宝前有哪些条件需要检查？
+A：不能假定所有腾讯服务数据均可被助手读取。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：验证公开文章摘要和事实出处；区分工具输出与原文观点。
+对比专题：腾讯元宝与豆包、千问，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/yuanbao/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：腾讯元宝官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-010｜Microsoft Copilot =====
+分类：办公翻译
+实体ID：ai-microsoft-copilot
+提供方：Microsoft
+入口：https://copilot.microsoft.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Microsoft Copilot｜Microsoft 365 Copilot、功能与使用条件详解
+H1：Microsoft Copilot完整指南：办公翻译功能、使用方法及费用条件
+Description：微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/microsoft-copilot/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Microsoft Copilot官网、Copilot与ChatGPT、Microsoft 365 Copilot、Copilot办公、Copilot账号、Copilot订阅、Microsoft Copilot使用教程、Microsoft Copilot功能介绍、Microsoft Copilot收费规则、Microsoft Copilot官方入口、Microsoft Copilot常见问题、Microsoft Copilot使用条件
+
+B｜Answer-First原创介绍
+Microsoft Copilot：微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Microsoft Copilot；提供方：Microsoft；类别：办公翻译；入口：https://copilot.microsoft.com/；比较对象：ChatGPT、Gemini。
+关系：产品→提供方；产品→应用场景（办公翻译）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：分别研究网页问答与获授权的办公文档工作流。
+实际限制：工作账户、许可和租户权限决定办公数据访问范围。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Microsoft Copilot是什么，主要用来做什么？
+A：微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。
+Q2：如何评估Microsoft Copilot是否适合实际任务？
+A：分别研究网页问答与获授权的办公文档工作流。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Microsoft Copilot前有哪些条件需要检查？
+A：工作账户、许可和租户权限决定办公数据访问范围。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：分别研究网页问答与获授权的办公文档工作流。
+对比专题：Microsoft Copilot与ChatGPT、Gemini，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/microsoft-copilot/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Microsoft Copilot官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-011｜OpenAI Codex =====
+分类：编程开发
+实体ID：ai-codex
+提供方：OpenAI
+入口：https://github.com/openai/codex
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://github.com/openai/codex;https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex;https://learn.chatgpt.com/docs/pricing
+
+A｜SEO页面信息
+Title：OpenAI Codex｜Codex使用教程、功能与使用条件详解
+H1：OpenAI Codex完整指南：编程开发功能、使用方法及费用条件
+Description：编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/codex/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Codex CLI、Codex官网、Codex使用教程、Codex额度、Codex与Antigravity、Codex Astro建站、OpenAI Codex使用教程、OpenAI Codex功能介绍、OpenAI Codex收费规则、OpenAI Codex官方入口、OpenAI Codex常见问题、OpenAI Codex使用条件
+
+B｜Answer-First原创介绍
+OpenAI Codex：编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：OpenAI Codex；提供方：OpenAI；类别：编程开发；入口：https://github.com/openai/codex；比较对象：Antigravity、Claude Code、Cursor。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：在隔离工作区执行读取项目、修改组件、运行测试及diff审查；以真实构建报告验收。
+实际限制：ChatGPT额度和API key计费分开；禁止默认部署或提交生产代码。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：OpenAI Codex是什么，主要用来做什么？
+A：编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。
+Q2：如何评估OpenAI Codex是否适合实际任务？
+A：在隔离工作区执行读取项目、修改组件、运行测试及diff审查；以真实构建报告验收。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用OpenAI Codex前有哪些条件需要检查？
+A：ChatGPT额度和API key计费分开；禁止默认部署或提交生产代码。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：在隔离工作区执行读取项目、修改组件、运行测试及diff审查；以真实构建报告验收。
+对比专题：OpenAI Codex与Antigravity、Claude Code、Cursor，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/codex/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：OpenAI Codex官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-012｜Google Antigravity =====
+分类：编程开发
+实体ID：ai-antigravity
+提供方：Google
+入口：https://antigravity.google/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://antigravity.google/docs/overview/;https://antigravity.google/pricing;https://antigravity.google/docs/models/
+
+A｜SEO页面信息
+Title：Google Antigravity｜Antigravity建站、功能与使用条件详解
+H1：Google Antigravity完整指南：编程开发功能、使用方法及费用条件
+Description：面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/antigravity/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Antigravity反重力、Antigravity下载、Antigravity建站、Antigravity额度、Antigravity模型选择、Antigravity与Codex、Google Antigravity使用教程、Google Antigravity功能介绍、Google Antigravity收费规则、Google Antigravity官方入口、Google Antigravity常见问题、Google Antigravity使用条件
+
+B｜Answer-First原创介绍
+Google Antigravity：面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Google Antigravity；提供方：Google；类别：编程开发；入口：https://antigravity.google/；比较对象：Codex、Claude Code、Cursor。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：对Astro或VitePress项目先审计、再修改、执行浏览器及构建测试；写入阶段进度。
+实际限制：具体模型、额度和执行权限随账户及版本变化；不可凭旧截图断言。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Google Antigravity是什么，主要用来做什么？
+A：面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。
+Q2：如何评估Google Antigravity是否适合实际任务？
+A：对Astro或VitePress项目先审计、再修改、执行浏览器及构建测试；写入阶段进度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Google Antigravity前有哪些条件需要检查？
+A：具体模型、额度和执行权限随账户及版本变化；不可凭旧截图断言。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：对Astro或VitePress项目先审计、再修改、执行浏览器及构建测试；写入阶段进度。
+对比专题：Google Antigravity与Codex、Claude Code、Cursor，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/antigravity/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Google Antigravity官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-013｜Claude Code =====
+分类：编程开发
+实体ID：ai-claude-code
+提供方：Anthropic
+入口：https://code.claude.com/docs/en/overview
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://code.claude.com/docs/en/overview;https://www.anthropic.com/legal/supported-regions
+
+A｜SEO页面信息
+Title：Claude Code｜Claude Code额度、功能与使用条件详解
+H1：Claude Code完整指南：编程开发功能、使用方法及费用条件
+Description：面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/claude-code/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Claude Code安装、Claude Code教程、Claude Code额度、Claude Code代码审计、Claude Code与Codex、Claude Code权限、Claude Code使用教程、Claude Code功能介绍、Claude Code收费规则、Claude Code官方入口、Claude Code常见问题、Claude Code使用条件
+
+B｜Answer-First原创介绍
+Claude Code：面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Claude Code；提供方：Anthropic；类别：编程开发；入口：https://code.claude.com/docs/en/overview；比较对象：Codex、Antigravity。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：先阅读仓库规范，提出改动计划，再执行有限文件修改和测试。
+实际限制：CLI登录、API key、权限批准及费用不能与Claude网页默认等同。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Claude Code是什么，主要用来做什么？
+A：面向代码仓库的开发代理，终端及编辑器等入口按文档使用。
+Q2：如何评估Claude Code是否适合实际任务？
+A：先阅读仓库规范，提出改动计划，再执行有限文件修改和测试。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Claude Code前有哪些条件需要检查？
+A：CLI登录、API key、权限批准及费用不能与Claude网页默认等同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：先阅读仓库规范，提出改动计划，再执行有限文件修改和测试。
+对比专题：Claude Code与Codex、Antigravity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/claude-code/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Claude Code官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-014｜Cursor =====
+分类：编程开发
+实体ID：ai-cursor
+提供方：Cursor / Anysphere（主体待核验）
+入口：https://cursor.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://cursor.com/pricing
+
+A｜SEO页面信息
+Title：Cursor｜Cursor Agent、功能与使用条件详解
+H1：Cursor完整指南：编程开发功能、使用方法及费用条件
+Description：AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/cursor/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Cursor官网、Cursor下载、Cursor Agent、Cursor订阅价格、Cursor与Antigravity、Cursor代码补全、Cursor使用教程、Cursor功能介绍、Cursor收费规则、Cursor官方入口、Cursor常见问题、Cursor使用条件
+
+B｜Answer-First原创介绍
+Cursor：AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Cursor；提供方：Cursor / Anysphere（主体待核验）；类别：编程开发；入口：https://cursor.com/；比较对象：Codex、Devin Desktop。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：以同一小型网站仓库测试修改范围、编译通过及审查成本。
+实际限制：模型费用及套餐权益须查最新价格；不保证第三方模型全部包含。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Cursor是什么，主要用来做什么？
+A：AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。
+Q2：如何评估Cursor是否适合实际任务？
+A：以同一小型网站仓库测试修改范围、编译通过及审查成本。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Cursor前有哪些条件需要检查？
+A：模型费用及套餐权益须查最新价格；不保证第三方模型全部包含。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：以同一小型网站仓库测试修改范围、编译通过及审查成本。
+对比专题：Cursor与Codex、Devin Desktop，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/cursor/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Cursor官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-015｜GitHub Copilot =====
+分类：编程开发
+实体ID：ai-github-copilot
+提供方：GitHub
+入口：https://github.com/features/copilot
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://github.com/features/copilot
+
+A｜SEO页面信息
+Title：GitHub Copilot｜Copilot Agent、功能与使用条件详解
+H1：GitHub Copilot完整指南：编程开发功能、使用方法及费用条件
+Description：与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/github-copilot/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：GitHub Copilot官网、Copilot VS Code、Copilot Agent、Copilot订阅、Copilot与Cursor、Copilot代码审查、GitHub Copilot使用教程、GitHub Copilot功能介绍、GitHub Copilot收费规则、GitHub Copilot官方入口、GitHub Copilot常见问题、GitHub Copilot使用条件
+
+B｜Answer-First原创介绍
+GitHub Copilot：与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：GitHub Copilot；提供方：GitHub；类别：编程开发；入口：https://github.com/features/copilot；比较对象：Cursor、Claude Code。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：以授权仓库的问题修复验证补全、代码差异及测试。
+实际限制：组织许可和编辑器版本可能限制功能；生成代码需审查。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：GitHub Copilot是什么，主要用来做什么？
+A：与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。
+Q2：如何评估GitHub Copilot是否适合实际任务？
+A：以授权仓库的问题修复验证补全、代码差异及测试。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用GitHub Copilot前有哪些条件需要检查？
+A：组织许可和编辑器版本可能限制功能；生成代码需审查。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：以授权仓库的问题修复验证补全、代码差异及测试。
+对比专题：GitHub Copilot与Cursor、Claude Code，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/github-copilot/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：GitHub Copilot官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-016｜Devin Desktop（原Windsurf） =====
+分类：编程开发
+实体ID：ai-devin-desktop
+提供方：Cognition
+入口：https://devin.ai/desktop
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://devin.ai/desktop
+
+A｜SEO页面信息
+Title：Devin Desktop（原Windsurf）｜Windsurf迁移、功能与使用条件详解
+H1：Devin Desktop（原Windsurf）完整指南：编程开发功能、使用方法及费用条件
+Description：原Windsurf改名后的桌面开发产品，旧教程需标记版本。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/devin-desktop/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Windsurf改名、Devin Desktop官网、Windsurf迁移、Devin Desktop下载、Devin与Cursor、Windsurf订阅、Devin Desktop使用教程、Devin Desktop功能介绍、Devin Desktop收费规则、Devin Desktop官方入口、Devin Desktop常见问题、Devin Desktop使用条件
+
+B｜Answer-First原创介绍
+Devin Desktop（原Windsurf）：原Windsurf改名后的桌面开发产品，旧教程需标记版本。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Devin Desktop（原Windsurf）；提供方：Cognition；类别：编程开发；入口：https://devin.ai/desktop；比较对象：Cursor、Antigravity。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：先查官方迁移说明，备份配置并比较新版工作区行为。
+实际限制：不要将桌面产品和云端Devin代理的额度、授权混同。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Devin Desktop是什么，主要用来做什么？
+A：原Windsurf改名后的桌面开发产品，旧教程需标记版本。
+Q2：如何评估Devin Desktop是否适合实际任务？
+A：先查官方迁移说明，备份配置并比较新版工作区行为。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Devin Desktop前有哪些条件需要检查？
+A：不要将桌面产品和云端Devin代理的额度、授权混同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：先查官方迁移说明，备份配置并比较新版工作区行为。
+对比专题：Devin Desktop（原Windsurf）与Cursor、Antigravity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/devin-desktop/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Devin Desktop（原Windsurf）官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-017｜Google AI Studio =====
+分类：编程开发
+实体ID：ai-google-ai-studio
+提供方：Google
+入口：https://aistudio.google.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://aistudio.google.com/welcome;https://ai.google/build/
+
+A｜SEO页面信息
+Title：Google AI Studio｜AI Studio提示词、功能与使用条件详解
+H1：Google AI Studio完整指南：编程开发功能、使用方法及费用条件
+Description：Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/google-ai-studio/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Google AI Studio官网、Gemini API Key、AI Studio提示词、AI Studio与Gemini、AI Studio建站、AI Studio计费、Google AI Studio使用教程、Google AI Studio功能介绍、Google AI Studio收费规则、Google AI Studio官方入口、Google AI Studio常见问题、Google AI Studio使用条件
+
+B｜Answer-First原创介绍
+Google AI Studio：Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Google AI Studio；提供方：Google；类别：编程开发；入口：https://aistudio.google.com/；比较对象：Antigravity、OpenRouter。
+关系：产品→提供方；产品→应用场景（编程开发）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用非敏感输入测试提示词，记录模型ID、输出和实际用量；密钥只放服务端。
+实际限制：免费试验额度与生产API价格不同；地区、数据使用条款必须核对。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Google AI Studio是什么，主要用来做什么？
+A：Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。
+Q2：如何评估Google AI Studio是否适合实际任务？
+A：用非敏感输入测试提示词，记录模型ID、输出和实际用量；密钥只放服务端。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Google AI Studio前有哪些条件需要检查？
+A：免费试验额度与生产API价格不同；地区、数据使用条款必须核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用非敏感输入测试提示词，记录模型ID、输出和实际用量；密钥只放服务端。
+对比专题：Google AI Studio与Antigravity、OpenRouter，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/google-ai-studio/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Google AI Studio官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-018｜Perplexity =====
+分类：搜索研究
+实体ID：ai-perplexity
+提供方：Perplexity
+入口：https://www.perplexity.ai/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://www.perplexity.ai/zh/hub/products/search
+
+A｜SEO页面信息
+Title：Perplexity｜Perplexity搜索、功能与使用条件详解
+H1：Perplexity完整指南：搜索研究功能、使用方法及费用条件
+Description：以检索与来源引用为主要特色的AI搜索平台。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/perplexity/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Perplexity官网、Perplexity Pro、Perplexity搜索、Perplexity引用、Perplexity与ChatGPT、Perplexity学术研究、Perplexity使用教程、Perplexity功能介绍、Perplexity收费规则、Perplexity官方入口、Perplexity常见问题、Perplexity使用条件
+
+B｜Answer-First原创介绍
+Perplexity：以检索与来源引用为主要特色的AI搜索平台。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Perplexity；提供方：Perplexity；类别：搜索研究；入口：https://www.perplexity.ai/；比较对象：ChatGPT、Gemini Notebook。
+关系：产品→提供方；产品→应用场景（搜索研究）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：对同一研究问题核对每个引用是否支持具体陈述，并记录日期。
+实际限制：存在引文错误及过时来源，不能把引用数量作为正确率。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Perplexity是什么，主要用来做什么？
+A：以检索与来源引用为主要特色的AI搜索平台。
+Q2：如何评估Perplexity是否适合实际任务？
+A：对同一研究问题核对每个引用是否支持具体陈述，并记录日期。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Perplexity前有哪些条件需要检查？
+A：存在引文错误及过时来源，不能把引用数量作为正确率。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：对同一研究问题核对每个引用是否支持具体陈述，并记录日期。
+对比专题：Perplexity与ChatGPT、Gemini Notebook，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/perplexity/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Perplexity官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-019｜Gemini Notebook（原NotebookLM） =====
+分类：搜索研究
+实体ID：ai-notebooklm
+提供方：Google
+入口：https://workspace.google.com/products/gemini-notebook/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://workspace.google.com/products/gemini-notebook/
+
+A｜SEO页面信息
+Title：Gemini Notebook（原NotebookLM）｜NotebookLM改名、功能与使用条件详解
+H1：Gemini Notebook（原NotebookLM）完整指南：搜索研究功能、使用方法及费用条件
+Description：基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/notebooklm/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：NotebookLM官网、Gemini Notebook、NotebookLM改名、NotebookLM论文、NotebookLM音频概览、NotebookLM资料整理、Gemini Notebook使用教程、Gemini Notebook功能介绍、Gemini Notebook收费规则、Gemini Notebook官方入口、Gemini Notebook常见问题、Gemini Notebook使用条件
+
+B｜Answer-First原创介绍
+Gemini Notebook（原NotebookLM）：基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Gemini Notebook（原NotebookLM）；提供方：Google；类别：搜索研究；入口：https://workspace.google.com/products/gemini-notebook/；比较对象：Claude、Perplexity。
+关系：产品→提供方；产品→应用场景（搜索研究）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：导入获准使用的PDF或文本，核对答案与原始页码。
+实际限制：来源覆盖、账户权限、文件上限及音频功能按当前文档确认。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Gemini Notebook是什么，主要用来做什么？
+A：基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。
+Q2：如何评估Gemini Notebook是否适合实际任务？
+A：导入获准使用的PDF或文本，核对答案与原始页码。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Gemini Notebook前有哪些条件需要检查？
+A：来源覆盖、账户权限、文件上限及音频功能按当前文档确认。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：导入获准使用的PDF或文本，核对答案与原始页码。
+对比专题：Gemini Notebook（原NotebookLM）与Claude、Perplexity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/notebooklm/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Gemini Notebook（原NotebookLM）官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-020｜Elicit =====
+分类：搜索研究
+实体ID：ai-elicit
+提供方：Elicit
+入口：https://elicit.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Elicit｜Elicit系统综述、功能与使用条件详解
+H1：Elicit完整指南：搜索研究功能、使用方法及费用条件
+Description：文献发现、研究问题及证据提取工具，适合辅助学术检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/elicit/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Elicit官网、Elicit论文搜索、Elicit系统综述、Elicit文献筛选、Elicit与Consensus、Elicit价格、Elicit使用教程、Elicit功能介绍、Elicit收费规则、Elicit官方入口、Elicit常见问题、Elicit使用条件
+
+B｜Answer-First原创介绍
+Elicit：文献发现、研究问题及证据提取工具，适合辅助学术检索。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Elicit；提供方：Elicit；类别：搜索研究；入口：https://elicit.com/；比较对象：Consensus、Perplexity。
+关系：产品→提供方；产品→应用场景（搜索研究）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：设置研究问题和筛选标准，逐篇核对原论文。
+实际限制：检索范围及提取可能遗漏，不替代完整系统综述。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Elicit是什么，主要用来做什么？
+A：文献发现、研究问题及证据提取工具，适合辅助学术检索。
+Q2：如何评估Elicit是否适合实际任务？
+A：设置研究问题和筛选标准，逐篇核对原论文。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Elicit前有哪些条件需要检查？
+A：检索范围及提取可能遗漏，不替代完整系统综述。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：设置研究问题和筛选标准，逐篇核对原论文。
+对比专题：Elicit与Consensus、Perplexity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/elicit/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Elicit官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-021｜Consensus =====
+分类：搜索研究
+实体ID：ai-consensus
+提供方：Consensus
+入口：https://consensus.app/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Consensus｜Consensus学术搜索、功能与使用条件详解
+H1：Consensus完整指南：搜索研究功能、使用方法及费用条件
+Description：面向学术文献的AI搜索与研究辅助工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/consensus/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Consensus官网、Consensus论文问答、Consensus学术搜索、Consensus引用、Consensus与Elicit、Consensus会员、Consensus使用教程、Consensus功能介绍、Consensus收费规则、Consensus官方入口、Consensus常见问题、Consensus使用条件
+
+B｜Answer-First原创介绍
+Consensus：面向学术文献的AI搜索与研究辅助工具。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Consensus；提供方：Consensus；类别：搜索研究；入口：https://consensus.app/；比较对象：Elicit、Perplexity。
+关系：产品→提供方；产品→应用场景（搜索研究）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：检查研究设计、样本及结论适用范围，而非只读摘要。
+实际限制：研究间存在异质性，不能把简化结论当作科学共识。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Consensus是什么，主要用来做什么？
+A：面向学术文献的AI搜索与研究辅助工具。
+Q2：如何评估Consensus是否适合实际任务？
+A：检查研究设计、样本及结论适用范围，而非只读摘要。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Consensus前有哪些条件需要检查？
+A：研究间存在异质性，不能把简化结论当作科学共识。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：检查研究设计、样本及结论适用范围，而非只读摘要。
+对比专题：Consensus与Elicit、Perplexity，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/consensus/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Consensus官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-022｜Midjourney =====
+分类：图像设计
+实体ID：ai-midjourney
+提供方：Midjourney
+入口：https://www.midjourney.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://www.midjourney.com/
+
+A｜SEO页面信息
+Title：Midjourney｜Midjourney图片生成、功能与使用条件详解
+H1：Midjourney完整指南：图像设计功能、使用方法及费用条件
+Description：生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/midjourney/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Midjourney官网、Midjourney提示词、Midjourney图片生成、Midjourney订阅、Midjourney商用、Midjourney与FLUX、Midjourney使用教程、Midjourney功能介绍、Midjourney收费规则、Midjourney官方入口、Midjourney常见问题、Midjourney使用条件
+
+B｜Answer-First原创介绍
+Midjourney：生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Midjourney；提供方：Midjourney；类别：图像设计；入口：https://www.midjourney.com/；比较对象：Firefly、ChatGPT Image。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用原创提示词生成品牌概念图，检查文字、构图与授权条件。
+实际限制：商用权限、公开展示、隐私模式及输出规格依实际条款。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Midjourney是什么，主要用来做什么？
+A：生成式图像创作平台，重点研究画面构图、风格及编辑工作流。
+Q2：如何评估Midjourney是否适合实际任务？
+A：用原创提示词生成品牌概念图，检查文字、构图与授权条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Midjourney前有哪些条件需要检查？
+A：商用权限、公开展示、隐私模式及输出规格依实际条款。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用原创提示词生成品牌概念图，检查文字、构图与授权条件。
+对比专题：Midjourney与Firefly、ChatGPT Image，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/midjourney/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Midjourney官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-023｜ChatGPT Image =====
+分类：图像设计
+实体ID：ai-chatgpt-image
+提供方：OpenAI
+入口：https://chatgpt.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://chatgpt.com/pricing/
+
+A｜SEO页面信息
+Title：ChatGPT Image｜GPT Image、功能与使用条件详解
+H1：ChatGPT Image完整指南：图像设计功能、使用方法及费用条件
+Description：ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/chatgpt-image/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：ChatGPT图片生成、ChatGPT图片编辑、GPT Image、ChatGPT海报、ChatGPT图片提示词、ChatGPT Image与Midjourney、ChatGPT Image使用教程、ChatGPT Image功能介绍、ChatGPT Image收费规则、ChatGPT Image官方入口、ChatGPT Image常见问题、ChatGPT Image使用条件
+
+B｜Answer-First原创介绍
+ChatGPT Image：ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：ChatGPT Image；提供方：OpenAI；类别：图像设计；入口：https://chatgpt.com/；比较对象：Midjourney、Firefly。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用自有素材生成或编辑横幅，检查文字准确、尺寸及内容一致性。
+实际限制：生成图片不等于可编辑设计源文件；尊重肖像权及版权。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：ChatGPT Image是什么，主要用来做什么？
+A：ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。
+Q2：如何评估ChatGPT Image是否适合实际任务？
+A：用自有素材生成或编辑横幅，检查文字准确、尺寸及内容一致性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用ChatGPT Image前有哪些条件需要检查？
+A：生成图片不等于可编辑设计源文件；尊重肖像权及版权。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用自有素材生成或编辑横幅，检查文字准确、尺寸及内容一致性。
+对比专题：ChatGPT Image与Midjourney、Firefly，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/chatgpt-image/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：ChatGPT Image官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-024｜Adobe Firefly =====
+分类：图像设计
+实体ID：ai-adobe-firefly
+提供方：Adobe
+入口：https://firefly.adobe.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Adobe Firefly｜Firefly生成填充、功能与使用条件详解
+H1：Adobe Firefly完整指南：图像设计功能、使用方法及费用条件
+Description：Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/adobe-firefly/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Firefly官网、Adobe AI绘图、Firefly生成填充、Firefly积分、Firefly商用、Firefly与Midjourney、Adobe Firefly使用教程、Adobe Firefly功能介绍、Adobe Firefly收费规则、Adobe Firefly官方入口、Adobe Firefly常见问题、Adobe Firefly使用条件
+
+B｜Answer-First原创介绍
+Adobe Firefly：Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Adobe Firefly；提供方：Adobe；类别：图像设计；入口：https://firefly.adobe.com/；比较对象：Canva AI、Midjourney。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：在获准使用的设计素材中测试局部生成与边缘保留。
+实际限制：不同模型和订阅的版权条款、积分及功能可能不同。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Adobe Firefly是什么，主要用来做什么？
+A：Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。
+Q2：如何评估Adobe Firefly是否适合实际任务？
+A：在获准使用的设计素材中测试局部生成与边缘保留。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Adobe Firefly前有哪些条件需要检查？
+A：不同模型和订阅的版权条款、积分及功能可能不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：在获准使用的设计素材中测试局部生成与边缘保留。
+对比专题：Adobe Firefly与Canva AI、Midjourney，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/adobe-firefly/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Adobe Firefly官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-025｜Canva AI =====
+分类：图像设计
+实体ID：ai-canva-ai
+提供方：Canva
+入口：https://www.canva.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Canva AI｜Canva Magic Studio、功能与使用条件详解
+H1：Canva AI完整指南：图像设计功能、使用方法及费用条件
+Description：集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/canva-ai/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Canva AI官网、Canva AI海报、Canva Magic Studio、Canva图片编辑、Canva AI价格、Canva与Firefly、Canva AI使用教程、Canva AI功能介绍、Canva AI收费规则、Canva AI官方入口、Canva AI常见问题、Canva AI使用条件
+
+B｜Answer-First原创介绍
+Canva AI：集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Canva AI；提供方：Canva；类别：图像设计；入口：https://www.canva.com/；比较对象：Firefly、Gamma。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：将原创品牌素材放入设计模板，检查移动端尺寸、可编辑性及导出。
+实际限制：模板素材、生成内容及商业使用许可需分别核实。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Canva AI是什么，主要用来做什么？
+A：集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。
+Q2：如何评估Canva AI是否适合实际任务？
+A：将原创品牌素材放入设计模板，检查移动端尺寸、可编辑性及导出。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Canva AI前有哪些条件需要检查？
+A：模板素材、生成内容及商业使用许可需分别核实。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：将原创品牌素材放入设计模板，检查移动端尺寸、可编辑性及导出。
+对比专题：Canva AI与Firefly、Gamma，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/canva-ai/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Canva AI官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-026｜FLUX =====
+分类：图像设计
+实体ID：ai-flux
+提供方：Black Forest Labs
+入口：https://bfl.ai/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：FLUX｜FLUX本地部署、功能与使用条件详解
+H1：FLUX完整指南：图像设计功能、使用方法及费用条件
+Description：图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/flux/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：FLUX模型、FLUX官网、FLUX本地部署、FLUX API、FLUX图像生成、FLUX与Midjourney、FLUX使用教程、FLUX功能介绍、FLUX收费规则、FLUX官方入口、FLUX常见问题、FLUX使用条件
+
+B｜Answer-First原创介绍
+FLUX：图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：FLUX；提供方：Black Forest Labs；类别：图像设计；入口：https://bfl.ai/；比较对象：Midjourney、ChatGPT Image。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：固定提示词与模型版本比较文字、构图及图像一致性。
+实际限制：不同版本许可证、硬件要求及API计费不同。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：FLUX是什么，主要用来做什么？
+A：图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。
+Q2：如何评估FLUX是否适合实际任务？
+A：固定提示词与模型版本比较文字、构图及图像一致性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用FLUX前有哪些条件需要检查？
+A：不同版本许可证、硬件要求及API计费不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：固定提示词与模型版本比较文字、构图及图像一致性。
+对比专题：FLUX与Midjourney、ChatGPT Image，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/flux/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：FLUX官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-027｜Ideogram =====
+分类：图像设计
+实体ID：ai-ideogram
+提供方：Ideogram
+入口：https://ideogram.ai/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Ideogram｜Ideogram海报、功能与使用条件详解
+H1：Ideogram完整指南：图像设计功能、使用方法及费用条件
+Description：生成式图像工具，适合研究文字排版与海报视觉。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/ideogram/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Ideogram官网、Ideogram文字生成、Ideogram海报、Ideogram Logo概念、Ideogram会员、Ideogram与Midjourney、Ideogram使用教程、Ideogram功能介绍、Ideogram收费规则、Ideogram官方入口、Ideogram常见问题、Ideogram使用条件
+
+B｜Answer-First原创介绍
+Ideogram：生成式图像工具，适合研究文字排版与海报视觉。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Ideogram；提供方：Ideogram；类别：图像设计；入口：https://ideogram.ai/；比较对象：Canva AI、ChatGPT Image。
+关系：产品→提供方；产品→应用场景（图像设计）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用自拟短中文和英文标题，逐字核对生成结果。
+实际限制：生成Logo并不代表具有商标独占权；准确文字仍需人工校对。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Ideogram是什么，主要用来做什么？
+A：生成式图像工具，适合研究文字排版与海报视觉。
+Q2：如何评估Ideogram是否适合实际任务？
+A：使用自拟短中文和英文标题，逐字核对生成结果。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Ideogram前有哪些条件需要检查？
+A：生成Logo并不代表具有商标独占权；准确文字仍需人工校对。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用自拟短中文和英文标题，逐字核对生成结果。
+对比专题：Ideogram与Canva AI、ChatGPT Image，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/ideogram/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Ideogram官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-028｜Runway =====
+分类：视频制作
+实体ID：ai-runway
+提供方：Runway
+入口：https://runway.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://runway.com/product
+
+A｜SEO页面信息
+Title：Runway｜Runway图生视频、功能与使用条件详解
+H1：Runway完整指南：视频制作功能、使用方法及费用条件
+Description：AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/runway/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Runway官网、Runway视频生成、Runway图生视频、Runway积分、Runway视频编辑、Runway与可灵、Runway使用教程、Runway功能介绍、Runway收费规则、Runway官方入口、Runway常见问题、Runway使用条件
+
+B｜Answer-First原创介绍
+Runway：AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Runway；提供方：Runway；类别：视频制作；入口：https://runway.com/；比较对象：Google Flow、可灵AI。
+关系：产品→提供方；产品→应用场景（视频制作）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用自有图片制作短镜头，记录时长、分辨率、动作及失败重试成本。
+实际限制：生成耗时、模型选择及版权条件依版本；不使用未经授权的人像。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Runway是什么，主要用来做什么？
+A：AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。
+Q2：如何评估Runway是否适合实际任务？
+A：使用自有图片制作短镜头，记录时长、分辨率、动作及失败重试成本。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Runway前有哪些条件需要检查？
+A：生成耗时、模型选择及版权条件依版本；不使用未经授权的人像。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用自有图片制作短镜头，记录时长、分辨率、动作及失败重试成本。
+对比专题：Runway与Google Flow、可灵AI，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/runway/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Runway官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-029｜Google Flow =====
+分类：视频制作
+实体ID：ai-google-flow
+提供方：Google
+入口：https://labs.google/fx/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验；Google产品总览 https://ai.google/products/
+
+A｜SEO页面信息
+Title：Google Flow｜Flow图生视频、功能与使用条件详解
+H1：Google Flow完整指南：视频制作功能、使用方法及费用条件
+Description：Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/google-flow/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Google Flow官网、Veo视频生成、Flow图生视频、Flow提示词、Flow使用额度、Flow与Runway、Google Flow使用教程、Google Flow功能介绍、Google Flow收费规则、Google Flow官方入口、Google Flow常见问题、Google Flow使用条件
+
+B｜Answer-First原创介绍
+Google Flow：Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Google Flow；提供方：Google；类别：视频制作；入口：https://labs.google/fx/；比较对象：Runway、可灵AI。
+关系：产品→提供方；产品→应用场景（视频制作）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：将自创故事板拆为短镜头，核对主体一致性及音频。
+实际限制：入口、模型、国家及积分条件需查当期官方页面。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Google Flow是什么，主要用来做什么？
+A：Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。
+Q2：如何评估Google Flow是否适合实际任务？
+A：将自创故事板拆为短镜头，核对主体一致性及音频。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Google Flow前有哪些条件需要检查？
+A：入口、模型、国家及积分条件需查当期官方页面。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：将自创故事板拆为短镜头，核对主体一致性及音频。
+对比专题：Google Flow与Runway、可灵AI，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/google-flow/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Google Flow官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-030｜可灵AI =====
+分类：视频制作
+实体ID：ai-kling-ai
+提供方：快手
+入口：https://klingai.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：可灵AI｜可灵图生视频、功能与使用条件详解
+H1：可灵AI完整指南：视频制作功能、使用方法及费用条件
+Description：生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/kling-ai/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：可灵AI官网、Kling AI、可灵图生视频、可灵视频提示词、可灵会员、可灵与Runway、可灵AI使用教程、可灵AI功能介绍、可灵AI收费规则、可灵AI官方入口、可灵AI常见问题、可灵AI使用条件
+
+B｜Answer-First原创介绍
+可灵AI：生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：可灵AI；提供方：快手；类别：视频制作；入口：https://klingai.com/；比较对象：Runway、Google Flow。
+关系：产品→提供方；产品→应用场景（视频制作）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用原创首帧测试运镜、动作与背景保留；保留生成参数。
+实际限制：地区入口、积分及商用条件需核对，不保证无水印。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：可灵AI是什么，主要用来做什么？
+A：生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。
+Q2：如何评估可灵AI是否适合实际任务？
+A：使用原创首帧测试运镜、动作与背景保留；保留生成参数。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用可灵AI前有哪些条件需要检查？
+A：地区入口、积分及商用条件需核对，不保证无水印。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用原创首帧测试运镜、动作与背景保留；保留生成参数。
+对比专题：可灵AI与Runway、Google Flow，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/kling-ai/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：可灵AI官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-031｜即梦AI =====
+分类：视频制作
+实体ID：ai-jimeng
+提供方：字节跳动
+入口：https://jimeng.jianying.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：即梦AI｜即梦AI绘画、功能与使用条件详解
+H1：即梦AI完整指南：视频制作功能、使用方法及费用条件
+Description：面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/jimeng/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：即梦AI官网、即梦图生视频、即梦AI绘画、即梦提示词、即梦会员、即梦与可灵、即梦AI使用教程、即梦AI功能介绍、即梦AI收费规则、即梦AI官方入口、即梦AI常见问题、即梦AI使用条件
+
+B｜Answer-First原创介绍
+即梦AI：面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：即梦AI；提供方：字节跳动；类别：视频制作；入口：https://jimeng.jianying.com/；比较对象：可灵AI、Runway。
+关系：产品→提供方；产品→应用场景（视频制作）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：采用自己的广告横幅素材测试动态效果，检查文字变形。
+实际限制：生成视频不等于原图像素无损动画；权益按当前页面。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：即梦AI是什么，主要用来做什么？
+A：面向图像和视频创作的产品，适合研究中文提示及短视频工作流。
+Q2：如何评估即梦AI是否适合实际任务？
+A：采用自己的广告横幅素材测试动态效果，检查文字变形。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用即梦AI前有哪些条件需要检查？
+A：生成视频不等于原图像素无损动画；权益按当前页面。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：采用自己的广告横幅素材测试动态效果，检查文字变形。
+对比专题：即梦AI与可灵AI、Runway，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/jimeng/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：即梦AI官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-032｜Sora（历史档案） =====
+分类：视频制作
+实体ID：ai-sora
+提供方：OpenAI
+入口：https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+状态：历史档案（网页/App停止）
+来源：https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+
+A｜SEO页面信息
+Title：Sora（历史档案）｜Sora替代工具、功能与使用条件详解
+H1：Sora（历史档案）完整指南：视频制作功能、使用方法及费用条件
+Description：OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/sora/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Sora停服、Sora历史、Sora替代工具、Sora视频生成历史、Sora账号资料、Sora与Runway、Sora使用教程、Sora功能介绍、Sora收费规则、Sora官方入口、Sora常见问题、Sora使用条件
+
+B｜Answer-First原创介绍
+Sora（历史档案）：OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Sora（历史档案）；提供方：OpenAI；类别：视频制作；入口：https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation；比较对象：Runway、Google Flow。
+关系：产品→提供方；产品→应用场景（视频制作）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：整理历史功能、官方停止公告和仍可用的合法替代工具。
+实际限制：不得继续展示已停止服务的旧注册入口或承诺可用。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Sora是什么，主要用来做什么？
+A：OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。
+Q2：如何评估Sora是否适合实际任务？
+A：整理历史功能、官方停止公告和仍可用的合法替代工具。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Sora前有哪些条件需要检查？
+A：不得继续展示已停止服务的旧注册入口或承诺可用。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：整理历史功能、官方停止公告和仍可用的合法替代工具。
+对比专题：Sora（历史档案）与Runway、Google Flow，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/sora/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Sora（历史档案）官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-033｜ElevenLabs =====
+分类：语音音乐
+实体ID：ai-elevenlabs
+提供方：ElevenLabs
+入口：https://elevenlabs.io/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：ElevenLabs｜ElevenLabs语音合成、功能与使用条件详解
+H1：ElevenLabs完整指南：语音音乐功能、使用方法及费用条件
+Description：AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/elevenlabs/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：ElevenLabs官网、AI配音、ElevenLabs语音合成、ElevenLabs价格、ElevenLabs声音授权、ElevenLabs中文配音、ElevenLabs使用教程、ElevenLabs功能介绍、ElevenLabs收费规则、ElevenLabs官方入口、ElevenLabs常见问题、ElevenLabs使用条件
+
+B｜Answer-First原创介绍
+ElevenLabs：AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：ElevenLabs；提供方：ElevenLabs；类别：语音音乐；入口：https://elevenlabs.io/；比较对象：其他语音合成工具、Suno（不同任务）。
+关系：产品→提供方；产品→应用场景（语音音乐）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用本人或获授权声音，验证发音、停顿、时长与导出。
+实际限制：声音克隆必须有相应授权，禁止冒充他人；额度及商用条款需核对。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：ElevenLabs是什么，主要用来做什么？
+A：AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。
+Q2：如何评估ElevenLabs是否适合实际任务？
+A：使用本人或获授权声音，验证发音、停顿、时长与导出。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用ElevenLabs前有哪些条件需要检查？
+A：声音克隆必须有相应授权，禁止冒充他人；额度及商用条款需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用本人或获授权声音，验证发音、停顿、时长与导出。
+对比专题：ElevenLabs与其他语音合成工具、Suno（不同任务），只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/elevenlabs/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：ElevenLabs官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-034｜Suno =====
+分类：语音音乐
+实体ID：ai-suno
+提供方：Suno
+入口：https://suno.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Suno｜Suno歌词提示词、功能与使用条件详解
+H1：Suno完整指南：语音音乐功能、使用方法及费用条件
+Description：生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/suno/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Suno官网、Suno AI音乐、Suno歌词提示词、Suno会员、Suno商用版权、Suno与Udio、Suno使用教程、Suno功能介绍、Suno收费规则、Suno官方入口、Suno常见问题、Suno使用条件
+
+B｜Answer-First原创介绍
+Suno：生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Suno；提供方：Suno；类别：语音音乐；入口：https://suno.com/；比较对象：Udio。
+关系：产品→提供方；产品→应用场景（语音音乐）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用原创歌词测试结构和人声，记录所用账户权益。
+实际限制：不保证输出具有排他版权，不仿冒歌手或使用未授权歌词。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Suno是什么，主要用来做什么？
+A：生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。
+Q2：如何评估Suno是否适合实际任务？
+A：使用原创歌词测试结构和人声，记录所用账户权益。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Suno前有哪些条件需要检查？
+A：不保证输出具有排他版权，不仿冒歌手或使用未授权歌词。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用原创歌词测试结构和人声，记录所用账户权益。
+对比专题：Suno与Udio，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/suno/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Suno官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-035｜Udio =====
+分类：语音音乐
+实体ID：ai-udio
+提供方：Udio
+入口：https://www.udio.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Udio｜Udio歌曲生成、功能与使用条件详解
+H1：Udio完整指南：语音音乐功能、使用方法及费用条件
+Description：AI音乐生成产品，适合研究音乐片段创作与后续编辑。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/udio/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Udio官网、Udio AI音乐、Udio歌曲生成、Udio下载限制、Udio商用、Udio与Suno、Udio使用教程、Udio功能介绍、Udio收费规则、Udio官方入口、Udio常见问题、Udio使用条件
+
+B｜Answer-First原创介绍
+Udio：AI音乐生成产品，适合研究音乐片段创作与后续编辑。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Udio；提供方：Udio；类别：语音音乐；入口：https://www.udio.com/；比较对象：Suno。
+关系：产品→提供方；产品→应用场景（语音音乐）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：以自创音乐主题比较生成效果、后续编辑与实际导出条件。
+实际限制：当前下载、分享及授权条件须逐项核实，不能照搬旧教程。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Udio是什么，主要用来做什么？
+A：AI音乐生成产品，适合研究音乐片段创作与后续编辑。
+Q2：如何评估Udio是否适合实际任务？
+A：以自创音乐主题比较生成效果、后续编辑与实际导出条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Udio前有哪些条件需要检查？
+A：当前下载、分享及授权条件须逐项核实，不能照搬旧教程。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：以自创音乐主题比较生成效果、后续编辑与实际导出条件。
+对比专题：Udio与Suno，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/udio/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Udio官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-036｜Notion AI =====
+分类：办公翻译
+实体ID：ai-notion-ai
+提供方：Notion
+入口：https://www.notion.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Notion AI｜Notion AI知识库、功能与使用条件详解
+H1：Notion AI完整指南：办公翻译功能、使用方法及费用条件
+Description：知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/notion-ai/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Notion AI官网、Notion AI写作、Notion AI知识库、Notion AI订阅、Notion AI与ChatGPT、Notion AI工作区、Notion AI使用教程、Notion AI功能介绍、Notion AI收费规则、Notion AI官方入口、Notion AI常见问题、Notion AI使用条件
+
+B｜Answer-First原创介绍
+Notion AI：知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Notion AI；提供方：Notion；类别：办公翻译；入口：https://www.notion.com/；比较对象：Gemini Notebook、Microsoft Copilot。
+关系：产品→提供方；产品→应用场景（办公翻译）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：使用公开项目文档建立知识库，检查回答引用及访问权限。
+实际限制：成员权限、工作区数据和外部连接器须单独管理。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Notion AI是什么，主要用来做什么？
+A：知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。
+Q2：如何评估Notion AI是否适合实际任务？
+A：使用公开项目文档建立知识库，检查回答引用及访问权限。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Notion AI前有哪些条件需要检查？
+A：成员权限、工作区数据和外部连接器须单独管理。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：使用公开项目文档建立知识库，检查回答引用及访问权限。
+对比专题：Notion AI与Gemini Notebook、Microsoft Copilot，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/notion-ai/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Notion AI官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-037｜Gamma =====
+分类：办公翻译
+实体ID：ai-gamma
+提供方：Gamma
+入口：https://gamma.app/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Gamma｜Gamma演示文稿、功能与使用条件详解
+H1：Gamma完整指南：办公翻译功能、使用方法及费用条件
+Description：面向演示文稿与内容表达的AI创作工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/gamma/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Gamma官网、Gamma AI PPT、Gamma演示文稿、Gamma导出、Gamma价格、Gamma与Canva、Gamma使用教程、Gamma功能介绍、Gamma收费规则、Gamma官方入口、Gamma常见问题、Gamma使用条件
+
+B｜Answer-First原创介绍
+Gamma：面向演示文稿与内容表达的AI创作工具。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Gamma；提供方：Gamma；类别：办公翻译；入口：https://gamma.app/；比较对象：Canva AI、Microsoft Copilot。
+关系：产品→提供方；产品→应用场景（办公翻译）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：从真实提纲生成演示，逐页核对数字、排版和导出效果。
+实际限制：网页演示与PPTX可编辑性可能不同；不虚构统计数据。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Gamma是什么，主要用来做什么？
+A：面向演示文稿与内容表达的AI创作工具。
+Q2：如何评估Gamma是否适合实际任务？
+A：从真实提纲生成演示，逐页核对数字、排版和导出效果。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Gamma前有哪些条件需要检查？
+A：网页演示与PPTX可编辑性可能不同；不虚构统计数据。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：从真实提纲生成演示，逐页核对数字、排版和导出效果。
+对比专题：Gamma与Canva AI、Microsoft Copilot，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/gamma/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Gamma官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-038｜DeepL =====
+分类：办公翻译
+实体ID：ai-deepl
+提供方：DeepL
+入口：https://www.deepl.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：DeepL｜DeepL文档翻译、功能与使用条件详解
+H1：DeepL完整指南：办公翻译功能、使用方法及费用条件
+Description：机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/deepl/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：DeepL官网、DeepL翻译、DeepL文档翻译、DeepL Write、DeepL Pro、DeepL与ChatGPT、DeepL使用教程、DeepL功能介绍、DeepL收费规则、DeepL官方入口、DeepL常见问题、DeepL使用条件
+
+B｜Answer-First原创介绍
+DeepL：机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：DeepL；提供方：DeepL；类别：办公翻译；入口：https://www.deepl.com/；比较对象：ChatGPT、Gemini。
+关系：产品→提供方；产品→应用场景（办公翻译）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用授权的中英文技术文档验证术语、格式及数字保持。
+实际限制：敏感文档须核对数据处理及订阅条款；译文需人工复核。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：DeepL是什么，主要用来做什么？
+A：机器翻译与写作辅助工具，适合多语言文档及术语管理研究。
+Q2：如何评估DeepL是否适合实际任务？
+A：用授权的中英文技术文档验证术语、格式及数字保持。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用DeepL前有哪些条件需要检查？
+A：敏感文档须核对数据处理及订阅条款；译文需人工复核。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用授权的中英文技术文档验证术语、格式及数字保持。
+对比专题：DeepL与ChatGPT、Gemini，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/deepl/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：DeepL官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-039｜Grammarly =====
+分类：办公翻译
+实体ID：ai-grammarly
+提供方：Grammarly（品牌主体待核验）
+入口：https://www.grammarly.com/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Grammarly｜Grammarly英文润色、功能与使用条件详解
+H1：Grammarly完整指南：办公翻译功能、使用方法及费用条件
+Description：英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/grammarly/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Grammarly官网、Grammarly语法检查、Grammarly英文润色、Grammarly会员、Grammarly浏览器扩展、Grammarly与DeepL、Grammarly使用教程、Grammarly功能介绍、Grammarly收费规则、Grammarly官方入口、Grammarly常见问题、Grammarly使用条件
+
+B｜Answer-First原创介绍
+Grammarly：英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Grammarly；提供方：Grammarly（品牌主体待核验）；类别：办公翻译；入口：https://www.grammarly.com/；比较对象：DeepL、ChatGPT。
+关系：产品→提供方；产品→应用场景（办公翻译）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：对同一英文文章核对建议前后含义是否一致。
+实际限制：插件权限、数据处理及收费权益以当前条款为准。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Grammarly是什么，主要用来做什么？
+A：英语写作辅助与文本修订工具，关注语言、语气及写作工作流。
+Q2：如何评估Grammarly是否适合实际任务？
+A：对同一英文文章核对建议前后含义是否一致。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Grammarly前有哪些条件需要检查？
+A：插件权限、数据处理及收费权益以当前条款为准。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：对同一英文文章核对建议前后含义是否一致。
+对比专题：Grammarly与DeepL、ChatGPT，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/grammarly/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Grammarly官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-040｜Ollama =====
+分类：本地与自动化
+实体ID：ai-ollama
+提供方：Ollama
+入口：https://ollama.com/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://huggingface.co/docs/hub/en/ollama
+
+A｜SEO页面信息
+Title：Ollama｜Ollama本地模型、功能与使用条件详解
+H1：Ollama完整指南：本地与自动化功能、使用方法及费用条件
+Description：用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/ollama/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Ollama官网、Ollama安装、Ollama本地模型、Ollama硬件要求、Ollama模型下载、Ollama与LM Studio、Ollama使用教程、Ollama功能介绍、Ollama收费规则、Ollama官方入口、Ollama常见问题、Ollama使用条件
+
+B｜Answer-First原创介绍
+Ollama：用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Ollama；提供方：Ollama；类别：本地与自动化；入口：https://ollama.com/；比较对象：LM Studio。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：从可信来源获取兼容模型，记录量化、内存、吞吐和离线行为。
+实际限制：本地运行不等于所有扩展及请求均离线；模型许可及硬件需核对。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Ollama是什么，主要用来做什么？
+A：用于在本地环境运行兼容模型的工具，提供命令行等工作方式。
+Q2：如何评估Ollama是否适合实际任务？
+A：从可信来源获取兼容模型，记录量化、内存、吞吐和离线行为。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Ollama前有哪些条件需要检查？
+A：本地运行不等于所有扩展及请求均离线；模型许可及硬件需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：从可信来源获取兼容模型，记录量化、内存、吞吐和离线行为。
+对比专题：Ollama与LM Studio，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/ollama/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Ollama官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-041｜LM Studio =====
+分类：本地与自动化
+实体ID：ai-lm-studio
+提供方：LM Studio
+入口：https://lmstudio.ai/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://huggingface.co/docs/hub/en/local-apps
+
+A｜SEO页面信息
+Title：LM Studio｜LM Studio GGUF、功能与使用条件详解
+H1：LM Studio完整指南：本地与自动化功能、使用方法及费用条件
+Description：桌面本地模型管理与推理工具，适合研究图形化使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/lm-studio/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：LM Studio官网、LM Studio下载、LM Studio GGUF、LM Studio本地API、LM Studio显存、LM Studio与Ollama、LM Studio使用教程、LM Studio功能介绍、LM Studio收费规则、LM Studio官方入口、LM Studio常见问题、LM Studio使用条件
+
+B｜Answer-First原创介绍
+LM Studio：桌面本地模型管理与推理工具，适合研究图形化使用。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：LM Studio；提供方：LM Studio；类别：本地与自动化；入口：https://lmstudio.ai/；比较对象：Ollama。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：固定模型和量化版本，比较内存占用及输出速度。
+实际限制：支持平台、架构及模型格式取决于版本；本地API不应未经授权暴露。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：LM Studio是什么，主要用来做什么？
+A：桌面本地模型管理与推理工具，适合研究图形化使用。
+Q2：如何评估LM Studio是否适合实际任务？
+A：固定模型和量化版本，比较内存占用及输出速度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用LM Studio前有哪些条件需要检查？
+A：支持平台、架构及模型格式取决于版本；本地API不应未经授权暴露。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：固定模型和量化版本，比较内存占用及输出速度。
+对比专题：LM Studio与Ollama，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/lm-studio/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：LM Studio官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-042｜Hugging Face =====
+分类：本地与自动化
+实体ID：ai-hugging-face
+提供方：Hugging Face
+入口：https://huggingface.co/
+状态：有官方资料支持；实际账户及功能未测试
+来源：https://huggingface.co/docs/hub/en/local-apps
+
+A｜SEO页面信息
+Title：Hugging Face｜GGUF模型、功能与使用条件详解
+H1：Hugging Face完整指南：本地与自动化功能、使用方法及费用条件
+Description：模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/hugging-face/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Hugging Face官网、Hugging Face模型下载、GGUF模型、Hugging Face Spaces、模型许可证、Hugging Face与Ollama、Hugging Face使用教程、Hugging Face功能介绍、Hugging Face收费规则、Hugging Face官方入口、Hugging Face常见问题、Hugging Face使用条件
+
+B｜Answer-First原创介绍
+Hugging Face：模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Hugging Face；提供方：Hugging Face；类别：本地与自动化；入口：https://huggingface.co/；比较对象：Ollama、LM Studio。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：阅读模型卡、来源、许可证及版本，验证下载文件与运行条件。
+实际限制：平台上有第三方上传内容，不代表全部经过官方安全审核。
+事实状态：官方来源支持核心定位或产品变化；未独立实测。
+
+D｜AEO问答（3条）
+Q1：Hugging Face是什么，主要用来做什么？
+A：模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。
+Q2：如何评估Hugging Face是否适合实际任务？
+A：阅读模型卡、来源、许可证及版本，验证下载文件与运行条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Hugging Face前有哪些条件需要检查？
+A：平台上有第三方上传内容，不代表全部经过官方安全审核。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：阅读模型卡、来源、许可证及版本，验证下载文件与运行条件。
+对比专题：Hugging Face与Ollama、LM Studio，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/hugging-face/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Hugging Face官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-043｜OpenRouter =====
+分类：本地与自动化
+实体ID：ai-openrouter
+提供方：OpenRouter
+入口：https://openrouter.ai/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：OpenRouter｜OpenRouter模型价格、功能与使用条件详解
+H1：OpenRouter完整指南：本地与自动化功能、使用方法及费用条件
+Description：多模型API路由服务，可研究不同提供商、用量及费用口径。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/openrouter/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：OpenRouter官网、OpenRouter API、OpenRouter模型价格、OpenRouter免费模型、OpenRouter路由、OpenRouter与直连API、OpenRouter使用教程、OpenRouter功能介绍、OpenRouter收费规则、OpenRouter官方入口、OpenRouter常见问题、OpenRouter使用条件
+
+B｜Answer-First原创介绍
+OpenRouter：多模型API路由服务，可研究不同提供商、用量及费用口径。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：OpenRouter；提供方：OpenRouter；类别：本地与自动化；入口：https://openrouter.ai/；比较对象：Google AI Studio、厂商直连API。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用非敏感短任务核对实际模型、提供商、请求费用和错误信息。
+实际限制：模型提供商、数据路由及政策变化需单独确认；不公开API密钥。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：OpenRouter是什么，主要用来做什么？
+A：多模型API路由服务，可研究不同提供商、用量及费用口径。
+Q2：如何评估OpenRouter是否适合实际任务？
+A：用非敏感短任务核对实际模型、提供商、请求费用和错误信息。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用OpenRouter前有哪些条件需要检查？
+A：模型提供商、数据路由及政策变化需单独确认；不公开API密钥。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用非敏感短任务核对实际模型、提供商、请求费用和错误信息。
+对比专题：OpenRouter与Google AI Studio、厂商直连API，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/openrouter/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：OpenRouter官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-044｜Dify =====
+分类：本地与自动化
+实体ID：ai-dify
+提供方：Dify
+入口：https://dify.ai/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：Dify｜Dify知识库、功能与使用条件详解
+H1：Dify完整指南：本地与自动化功能、使用方法及费用条件
+Description：用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/dify/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：Dify官网、Dify工作流、Dify知识库、Dify部署、Dify RAG、Dify与n8n、Dify使用教程、Dify功能介绍、Dify收费规则、Dify官方入口、Dify常见问题、Dify使用条件
+
+B｜Answer-First原创介绍
+Dify：用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：Dify；提供方：Dify；类别：本地与自动化；入口：https://dify.ai/；比较对象：n8n、Google AI Studio。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：用公开知识资料建立检索问答原型，验证引用、权限及异常处理。
+实际限制：自托管与云端服务条款不同；模型费用和数据访问不能忽略。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：Dify是什么，主要用来做什么？
+A：用于构建LLM应用与工作流的平台，可研究知识库及模型连接。
+Q2：如何评估Dify是否适合实际任务？
+A：用公开知识资料建立检索问答原型，验证引用、权限及异常处理。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用Dify前有哪些条件需要检查？
+A：自托管与云端服务条款不同；模型费用和数据访问不能忽略。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：用公开知识资料建立检索问答原型，验证引用、权限及异常处理。
+对比专题：Dify与n8n、Google AI Studio，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/dify/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：Dify官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+===== AI-045｜n8n =====
+分类：本地与自动化
+实体ID：ai-n8n
+提供方：n8n
+入口：https://n8n.io/
+状态：研究候选；正式发布前核验官方入口及现行功能
+来源：待核验
+
+A｜SEO页面信息
+Title：n8n｜n8n自动化、功能与使用条件详解
+H1：n8n完整指南：本地与自动化功能、使用方法及费用条件
+Description：工作流自动化工具，可将授权应用和AI服务连接起来。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。
+规范URL建议：/ai/tools/n8n/
+搜索意图：品牌导航、功能了解、使用教程、成本比较、故障排查。历史档案以停止服务与替代信息为主。
+关键词候选（12组）：n8n官网、n8n AI工作流、n8n自动化、n8n自托管、n8n凭据管理、n8n与Dify、n8n使用教程、n8n功能介绍、n8n收费规则、n8n官方入口、n8n常见问题、n8n使用条件
+
+B｜Answer-First原创介绍
+n8n：工作流自动化工具，可将授权应用和AI服务连接起来。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。
+C｜GEO实体及关系
+产品实体：n8n；提供方：n8n；类别：本地与自动化；入口：https://n8n.io/；比较对象：Dify。
+关系：产品→提供方；产品→应用场景（本地与自动化）；产品→研究入口；产品→使用条件；产品→可比较对象。
+主要研究任务：先用测试数据连接流程，设置权限、错误分支及人工发布审批。
+实际限制：自托管许可证与云端计费不同；不得自动发布未经审核文章或暴露凭据。
+事实状态：基础定位作为编辑研究线索；当前权益、链接和产品状态待核实。
+
+D｜AEO问答（3条）
+Q1：n8n是什么，主要用来做什么？
+A：工作流自动化工具，可将授权应用和AI服务连接起来。
+Q2：如何评估n8n是否适合实际任务？
+A：先用测试数据连接流程，设置权限、错误分支及人工发布审批。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。
+Q3：使用n8n前有哪些条件需要检查？
+A：自托管许可证与云端计费不同；不得自动发布未经审核文章或暴露凭据。 核对当前官方定价、账户资格、服务条款及数据处理政策。
+
+E｜原创文章与横向研究
+核心教程：先用测试数据连接流程，设置权限、错误分支及人工发布审批。
+对比专题：n8n与Dify，只比较同类任务；不同类别产品不设绝对性能排名。
+费用专题：实际订阅金额、额度、API与附加成本分开；若无价格证据则不发布数值。
+内链建议：/ai/tools/n8n/ → /ai/ → 分类专题 → 对比专题 → 网络连接条件与故障排查。
+证据建议：官方帮助页、版本公告、合法取得的实际截图、测试输入与输出、人工复核记录。
+图片Alt：n8n官方入口或实际功能界面（仅在对应真实截图存在时使用）。
+
+04｜全站AI专题与关键词增长
+建议一级 /ai/：AI工具大全、AI推荐、AI办公、AI编程、AI绘图、AI视频、AI搜索、AI翻译、本地AI。
+二级建议 /ai/assistants/、/ai/coding/、/ai/research/、/ai/design/、/ai/video/、/ai/audio/、/ai/office/、/ai/local/、/ai/network/、/ai/troubleshooting/。已有URL优先保留；各工具主页面使用唯一Canonical。
+首批仅建设8—12篇独立专题或工具深评，优先ChatGPT、Gemini、Claude、Antigravity、Codex及AI网络故障；其余工具先进入真实资料目录，后续按搜索表现扩展，不要求每款都生成文章。
+关键词资源池：AI工具推荐、AI工具大全、免费AI工具、AI助手推荐、AI编程工具、AI建站、AI写代码、AI搜索、AI论文工具、AI绘画、AI视频生成、AI配音、AI翻译、AI做PPT、AI办公、AI本地部署、AI模型、AI API、AI额度、AI会员对比、AI账号登录失败、AI网络连接失败、AI工具地区支持。以上均为候选词，实际搜索意图通过Google/Bing合法研究。
+品牌词与任务词合并同一URL；标题以真实问题为主。记录研究日期、查询词、竞争页面类型、信息缺口、优先级、目标URL、相关实体、内链及更新状态。
+
+05｜AI网络与机场博客关联规范
+先查服务官方支持地区及账户资格，再查服务状态、客户端版本、浏览器、DNS、系统时间、TLS错误、网络连通性及组织管理员策略。HTTP 401、403、429、5xx应按官方错误定义区分认证、权限、限额和服务异常，不能全部归因于节点。
+对ChatGPT、Claude、Gemini、Codex、Antigravity分别记录网页、App、API或IDE入口。AI可用性矩阵字段：toolId、入口、地区、账户类型、测试日期、测试条件、结果、错误代码、证据来源及适用范围。没有测试填未知，不虚构解锁率。
+品牌资料宣称支持AI不等于独立验证，不承诺任何机场可解决地区限制、账号风控、实名及支付资格。只在合法、平台支持的条件下研究网络连接。无需把所有AI内容强行导向购买；商业入口遵循项目配置、真实披露及适用条件。
+官方地区来源：
+https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories
+https://www.anthropic.com/legal/supported-regions
+https://support.google.com/gemini/answer/13575153
+https://support.google.com/gemini/answer/14579026
+
+06｜AI编程和博客建设专属研究
+核心比较：Antigravity vs Codex vs Claude Code vs Cursor vs GitHub Copilot；按项目审计、代码修改、浏览器测试、静态构建、中文内容处理、审批、回滚及实际成本比较。
+基准：复制同一合法项目到隔离工作区；固定依赖、测试任务和验收规则；记录实际模型及版本、输入输出、总用量、耗时、测试成功数、人工修正、失败原因。无可比测试不发布排行。
+Astro/VitePress任务：修复导航、创建原创页面、结构化真实品牌数据、Pagefind搜索、Sitemap、Canonical、404、移动端适配及Apache构建验证。禁止直接修改生产、DNS及未经授权的Git推送。
+Token治理：一次提取来源、仅加载相关品牌档案、复用组件、增量改动、阶段摘要、记录进度及实际构建结果。不可为节省额度而跳过测试或虚构交付。
+
+07｜AI费用、模型与使用权益
+对话订阅、代码代理积分、API token、图像积分、视频秒数、音频字符、企业席位、第三方提供商费用分别记录。实际成本只能使用可追溯的当前价格、使用量和适用规则计算；不依据免费标签承诺无限使用。
+API费用示例公式（非具体厂商报价）：输入tokens/计费单位×输入单价＋输出tokens/计费单位×输出单价＋缓存、工具、媒体等实际费用。不同计费单位必须转换；重试、税费、汇率及最低收费单独说明。
+
+08｜SEO/GEO/AEO与内容质量
+Answer-First：先回答问题，再写适用条件、实际来源、比较依据、操作及限制。重要事实注明主体、入口、版本、日期与来源。静态HTML展示核心内容；图表提供文字及数据表。按页面实际内容使用Article、BreadcrumbList、ItemList、SoftwareApplication或FAQPage（适用时），不得虚构评分、Review及价格。
+搜索质量参考：https://developers.google.com/search/docs/essentials/spam-policies
+生成式内容参考：https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/
+生成式搜索参考：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+不保证收录、排名或AI引用；不生成重复低价值入口页。
+
+09｜数据安全与版权
+不得收集API密钥、账号密码、私人订阅链接或公司敏感文档。上传文件须具有授权；工具输出需人工核对。图像、音乐、语音及视频素材需审查许可、肖像、声音授权及商业使用条款；不能把AI生成作品视为当然可商用。
+
+10｜新增工具录入模板（复制后填写，未知留空）
+工具名称：
+旧名称/别名：
+所属类别：
+提供方：
+官网/下载入口：
+官方帮助/价格/条款：
+产品与模型区别：
+支持平台：
+功能及场景：
+账户与地区条件：
+免费/付费及API条件：
+版本与维护状态：
+实际测试及证据：
+来源日期：
+其他资料：
+
+11｜已有工具更新模板
+工具ID或名称：
+更新字段：
+旧值：
+新值：
+资料日期：
+官方来源：
+适用入口/地区/套餐：
+是否历史归档：
+受影响SEO页面及答案：
+
+12｜Antigravity增量维护执行指令
+完整读取本文件总索引与维护规范；新增工具时按模板核查资料，创建唯一实体及独立档案，补充SEO Title、H1、Description、12组候选词、3条以上具体问答、GEO关系、真实限制、对比方向及来源。更新已有工具时仅修改变化字段、相关答案和索引，保留历史值及证据。
+同步更新数量、分类、变更记录及URL归属。只维护本TXT文件，不拆目录，不生成额外CSV，不重复生成未变化档案。缺失事实留空，禁止编造价格、模型、地区、测试结果和官网。发布前核对来源、链接、搜索意图及账户条件。
+
+13｜验收及变更记录
+V1.0 2026-12-09：首次编制独立AI工具资料库，参考上述公开产品来源；未逐一登录或测试工具、未核验所有候选入口、未进行真实关键词搜索量研究。实际发布前核实剩余候选入口。Sora作为历史档案，NotebookLM/Windsurf旧名作为搜索别名保留。
+验收：ID唯一、分类正确、每份资料含独立关键词及问答；工具与模型、订阅与API、宣传与实测严格区分；历史停止服务不展示购买CTA；无凭据、虚假价格、虚假评测；保持UTF-8单一TXT。

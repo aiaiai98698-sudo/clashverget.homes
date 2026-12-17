@@ -1,0 +1,614 @@
+[
+  {
+    "recordId": "perf-text-guangsuyun",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 529
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 387
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 135
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-twilight",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 509
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 419
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 150
+      },
+      {
+        "region": "美国",
+        "latencyMs": 160,
+        "downloadMbps": 19
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-flycat",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 21,
+        "downloadMbps": 526
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 116
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 413
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 138
+      },
+      {
+        "region": "美国",
+        "latencyMs": 178,
+        "downloadMbps": 14
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-breezenet",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 546
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 115
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 384
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 131
+      },
+      {
+        "region": "美国",
+        "latencyMs": 167,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-xingdaomeng",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 504
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 103
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 411
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 177,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-invisible",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "日本",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "美国",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": null,
+        "downloadMbps": null
+      },
+      {
+        "region": "台湾",
+        "latencyMs": null,
+        "downloadMbps": null
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-u1s1",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 24,
+        "downloadMbps": 538
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 20
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-weitu",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 500
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 100
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 56,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 179,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-ermaoyun",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 481
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 407
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 143
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-xiaoming-cloud",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 429
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 31,
+        "downloadMbps": 104
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 36,
+        "downloadMbps": 287
+      },
+      {
+        "region": "日本",
+        "latencyMs": 67,
+        "downloadMbps": 105
+      },
+      {
+        "region": "美国",
+        "latencyMs": 123,
+        "downloadMbps": 12
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-worryfree",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 531
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 418
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 145,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-firefly",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 547
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 135
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 445
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 30
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-civetnet",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 492
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 109
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 409
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 164,
+        "downloadMbps": 19
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-yifanyun",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 477
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 390
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 180,
+        "downloadMbps": 20
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-sogoyun",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 488
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 401
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 137
+      },
+      {
+        "region": "美国",
+        "latencyMs": 140,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-flashleap",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 548
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 38,
+        "downloadMbps": 110
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 383
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 144
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "recordId": "perf-text-globalcloud",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "observedDate": "2026-10-19",
+    "sourceType": "historical_text_user_supplied",
+    "isPeakHours": false,
+    "note": "用户提供历史文字记录，非本站独立实测；无原始测速截图。",
+    "rows": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 489
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 430
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 138,
+        "downloadMbps": 18
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "platformId": "windows",
+    "name": "Windows",
+    "canonicalUrl": "/clients/windows/",
+    "summary": "桌面端主流平台，常见 Mihomo 与 Xray/sing-box 图形客户端集中于此。"
+  },
+  {
+    "platformId": "macos",
+    "name": "macOS",
+    "canonicalUrl": "/clients/macos/",
+    "summary": "需区分 Apple Silicon (arm64)、Intel (x86_64) 与 Universal 构建及系统代理权限。"
+  },
+  {
+    "platformId": "android",
+    "name": "Android",
+    "canonicalUrl": "/clients/android/",
+    "summary": "需关注 APK 架构（arm64-v8a/armeabi-v7a）、VpnService 权限与后台保活。"
+  },
+  {
+    "platformId": "ios",
+    "name": "iOS / iPadOS",
+    "canonicalUrl": "/clients/ios/",
+    "summary": "受 App Store 地区上架与付费授权规则约束，部分应用为一次性买断或内购。"
+  },
+  {
+    "platformId": "linux",
+    "name": "Linux",
+    "canonicalUrl": "/clients/linux/",
+    "summary": "需区分桌面发行版（DEB/RPM/AppImage）与网关服务（v2rayA / sing-box）运行权限。"
+  },
+  {
+    "platformId": "openwrt",
+    "name": "OpenWrt",
+    "canonicalUrl": "/clients/openwrt/",
+    "summary": "软路由与网关环境，需核对固件版本、包管理器、CPU架构、firewall4 与内核依赖。"
+  }
+]

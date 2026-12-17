@@ -1,0 +1,999 @@
+通用机场代理客户端大全与 SEO/GEO/AEO 知识库 V2.0
+单文件长期维护版｜UTF-8 TXT｜Astro / VitePress 通用｜2026-12-09
+
+00｜文件定位与使用权限
+本文件用于机场推荐、网络技术、VPN及代理软件博客的客户端知识生产、事实核验、下载入口管理及搜索增长。不是软件下载站的安装包集合，也不是已经完成的全部教程。适用于Antigravity、Codex等工程工具。项目域名、品牌、主推机场、商业排序、视觉及技术栈读取当前项目配置；不绑定任何站点。默认本地开发与预览，未经授权不部署、不提交索引。遵守适用法律、网络服务及平台规则。
+
+本轮资料：原文件《第三方代理客户端(20261209-140220).txt》，六大平台共50条平台收录记录，归并为28个软件/平台版本档案（跨平台软件只计一次；Surge iOS/Mac、sing-box不同平台图形客户端分别登记）。原始资料完整附于末尾，历史名称及资料不得直接当作当前事实。官方入口核验日期2026-12-09；本轮核对项目页和应用商店产品页，未逐个下载安装、验证签名、测试功能或获取实时商店售价。新增SEO字段、选题、问答及URL是编辑建议，不代表真实搜索量、排名或已经完成的文章。具体发布版本、收费、最低系统版本与协议清单在正式发布前复核。
+
+01｜软件分类与实体数据治理
+第三方通用客户端是配置及连接管理软件，与机场专属客户端、网络内核、代理协议、订阅格式、网络服务属于不同实体。机场购买不必然包含软件授权，软件购买不必然包含节点服务。网络内核（Mihomo、Xray、sing-box等）与GUI分别记录；VLESS、VMess、Shadowsocks、Trojan、Hysteria 2等协议和Clash YAML、sing-box JSON、节点URI等格式分别记录。某一协议支持不等于某品牌、套餐或订阅格式兼容。
+字段：clientId、name、aliases、category、platforms、architecture、minOS、core、protocols、configFormats、subscriptionFormats、officialProject、officialStore、releaseVersion、releaseDate、license、pricing、region、maintenanceStatus、sourceUrl、checkedAt、evidenceStatus、limitations、canonicalUrl、relatedClientIds、brandCompatibilityIds。
+来源属性区分原始资料、官方文档、商店开发者说明、第三方资料、本站实测；状态区分已查阅来源、待复核、历史、已归档、冲突、未测试。未知不等于不支持。不编造版本、下载数、星级、用户评价、价格、测速和安全认证。商店隐私声明不等于独立安全审计。
+
+02｜六大平台索引与SEO主题规划
+每个平台入口推荐 /clients/{platform}/，如已有规范URL优先保留，不重复生成同意图页。以下为候选关键词与专题，不要求逐词建页。
+Windows /clients/windows/：电脑代理软件、Windows机场客户端、Clash Verge Rev下载、Clash for Windows替代、v2rayN下载、Mihomo Windows、VLESS客户端、Windows系统代理、TUN模式。安装前核对Windows版本、x64/ARM64、签名、运行权限及依赖，避免把旧Clash for Windows当作Clash Verge Rev。
+Android /clients/android/：安卓机场客户端、v2rayNG下载、FlClash安卓、Clash Meta for Android、Hiddify安卓、Karing安卓、SFA、APK架构、VPN权限、订阅更新。核对Android版本、CPU ABI、官方包名、签名、应用商店开发者；不得推荐不明APK或同名应用。
+iOS/iPadOS /clients/ios/：苹果机场客户端、小火箭、Shadowrocket下载、Stash、圈X、Surge、iPhone代理软件、App Store软件价格、订阅格式。不同商店地区上架、价格、内购及系统要求有差异；仅链接合法官方商店或开发者指定分发入口，不提供共享账号、破解软件或来历不明的证书。
+macOS /clients/macos/：Mac机场客户端、Clash Mac、Apple Silicon、Intel、DMG、PKG、Surge Mac、Mac系统代理。区分arm64、x86_64与Universal，按发行资产安装，保留系统安全保护。
+Linux /clients/linux/：Linux代理客户端、Ubuntu客户端、Debian、RPM、DEB、AppImage、v2rayA、sing-box Desktop。区分桌面和服务器、架构、发行版及运行权限；不把一个安装包描述为适用于所有发行版。
+OpenWrt /clients/openwrt/：软路由客户端、OpenClash、PassWall2、Nikki、HomeProxy、路由器兼容性、LuCI、firewall4。检查固件、包管理器、CPU、内核、依赖、空间、备份与回滚，避免盲目执行远程脚本或关闭安全机制。
+
+03｜全客户端独立档案总索引
+01. Clash Verge Rev｜clash-verge-rev｜Windows、macOS、Linux
+02. v2rayN｜v2rayn｜Windows、macOS、Linux
+03. FlClash｜flclash｜Windows、Android、macOS、Linux
+04. Clash Nyanpasu｜clash-nyanpasu｜Windows、macOS、Linux
+05. Hiddify｜hiddify｜Windows、Android、iOS/iPadOS、macOS、Linux
+06. Karing｜karing｜Windows、Android、iOS/iPadOS、macOS、Linux
+07. Clash Mi｜clash-mi｜Windows、Android、iOS/iPadOS、macOS、Linux
+08. Clash Party｜clash-party｜Windows（原资料）；macOS、Linux安装包需按发行版核对
+09. v2rayNG｜v2rayng｜Android
+10. Clash Meta for Android｜clash-meta-for-android｜Android
+11. NekoBox for Android｜nekobox-android｜Android
+12. sing-box for Android｜sing-box-android｜Android
+13. Shadowrocket｜shadowrocket｜iOS/iPadOS（原资料）；其他Apple设备以商店为准
+14. Stash｜stash｜iOS/iPadOS（原资料）；Apple TV等以商店为准
+15. Quantumult X｜quantumult-x｜iOS/iPadOS（原资料）；其他Apple设备以商店为准
+16. Surge 5｜surge-ios｜iOS/iPadOS
+17. sing-box for iOS｜sing-box-ios｜iOS/iPadOS
+18. Streisand｜streisand｜iOS/iPadOS
+19. Potatso｜potatso｜iOS/iPadOS（原资料）
+20. OneClick｜oneclick｜iOS/iPadOS（原资料）；其他Apple设备以商店为准
+21. Surge Mac｜surge-mac｜macOS
+22. sing-box for macOS｜sing-box-macos｜macOS
+23. v2rayA｜v2raya｜Linux、部分路由与网关（原资料）；项目亦列Windows、macOS
+24. sing-box for Desktop｜sing-box-desktop｜Linux（原资料）；官方目录另列Windows
+25. OpenClash｜openclash｜OpenWrt
+26. PassWall2｜passwall2｜OpenWrt
+27. Nikki｜nikki｜OpenWrt
+28. HomeProxy｜homeproxy｜OpenWrt/ImmortalWrt环境（具体固件需核实）
+
+04｜独立客户端SEO/GEO/AEO档案（共28份）
+
+================================================================
+04.01｜Clash Verge Rev
+================================================================
+客户端ID：clash-verge-rev
+名称/别名：Clash Verge Rev
+平台范围：Windows、macOS、Linux
+官方项目/产品入口：https://github.com/clash-verge-rev/clash-verge-rev
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。
+独立研究方向：Mihomo、Clash YAML、系统代理与TUN
+Answer-First介绍：Clash Verge Rev是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究Mihomo、Clash YAML、系统代理与TUN，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。
+SEO Title：Clash Verge Rev下载与使用指南：Mihomo、Clash YAML、系统代理与TUN
+H1：Clash Verge Rev客户端详解：Mihomo、Clash YAML、系统代理与TUN、安装条件与常见问题
+Meta Description：了解Clash Verge Rev的官方入口、Mihomo、Clash YAML、系统代理与TUN、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/clash-verge-rev/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Clash Verge Rev；Clash Verge Rev下载；Clash Verge Rev官方入口；Clash Verge Rev使用教程；Clash Verge Rev订阅导入；Clash Verge Rev配置格式；Clash Verge Rev系统要求；Clash Verge Rev版本更新；Clash Verge Rev连接失败；Clash Verge Rev兼容性；Clash Verge Rev Mihomo；Clash Verge Rev 与 Clash Party 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Mihomo、Clash YAML、系统代理与TUN）、故障排查（连接失败）、比较决策（Clash Party、FlClash）。
+GEO实体关系：软件Clash Verge Rev→运行平台→Windows、macOS、Linux；软件→官方来源→https://github.com/clash-verge-rev/clash-verge-rev；软件→技术研究主题→Mihomo、Clash YAML、系统代理与TUN；软件→比较对象→Clash Party、FlClash；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：开启系统代理是否就等于开启TUN？
+答：不是。系统代理依赖应用遵循代理设置，TUN是另一类流量接管机制；具体权限、路由及行为取决于系统和客户端版本。
+AEO问答二：Clash Verge Rev官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/clash-verge-rev/clash-verge-rev。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Clash Verge Rev能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Verge Rev当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Clash Verge Rev安装前检查；Mihomo、Clash YAML、系统代理与TUN专题；Clash Verge Rev与Clash Party区别；Clash Verge Rev连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Clash Verge Rev官方版本及平台选择界面；Clash Verge Rev配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.02｜v2rayN
+================================================================
+客户端ID：v2rayn
+名称/别名：v2rayN
+平台范围：Windows、macOS、Linux
+官方项目/产品入口：https://github.com/2dust/v2rayN
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。
+独立研究方向：多核心、节点管理与配置格式
+Answer-First介绍：v2rayN是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多核心、节点管理与配置格式，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。
+SEO Title：v2rayN下载与使用指南：多核心、节点管理与配置格式
+H1：v2rayN客户端详解：多核心、节点管理与配置格式、安装条件与常见问题
+Meta Description：了解v2rayN的官方入口、多核心、节点管理与配置格式、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/v2rayn/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：v2rayN；v2rayN下载；v2rayN官方入口；v2rayN使用教程；v2rayN订阅导入；v2rayN配置格式；v2rayN系统要求；v2rayN版本更新；v2rayN连接失败；v2rayN兼容性；v2rayN 多核心；v2rayN 与 Clash Verge Rev 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（多核心、节点管理与配置格式）、故障排查（连接失败）、比较决策（Clash Verge Rev、Hiddify）。
+GEO实体关系：软件v2rayN→运行平台→Windows、macOS、Linux；软件→官方来源→https://github.com/2dust/v2rayN；软件→技术研究主题→多核心、节点管理与配置格式；软件→比较对象→Clash Verge Rev、Hiddify；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：为什么同一节点换核心后可能无法连接？
+答：核心实现、传输参数与版本能力可能不同；应核对节点协议、TLS及传输配置，不能认为所有核心完全兼容。
+AEO问答二：v2rayN官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/2dust/v2rayN。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：v2rayN能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayN当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：v2rayN安装前检查；多核心、节点管理与配置格式专题；v2rayN与Clash Verge Rev区别；v2rayN连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：v2rayN官方版本及平台选择界面；v2rayN配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.03｜FlClash
+================================================================
+客户端ID：flclash
+名称/别名：FlClash
+平台范围：Windows、Android、macOS、Linux
+官方项目/产品入口：https://github.com/concord-net/FlClash
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。
+独立研究方向：跨平台规则管理与Clash配置
+Answer-First介绍：FlClash是面向Windows、Android、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台规则管理与Clash配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。
+SEO Title：FlClash下载与使用指南：跨平台规则管理与Clash配置
+H1：FlClash客户端详解：跨平台规则管理与Clash配置、安装条件与常见问题
+Meta Description：了解FlClash的官方入口、跨平台规则管理与Clash配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/flclash/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：FlClash；FlClash下载；FlClash官方入口；FlClash使用教程；FlClash订阅导入；FlClash配置格式；FlClash系统要求；FlClash版本更新；FlClash连接失败；FlClash兼容性；FlClash 跨平台规则管理与Clash配置；FlClash 与 Clash Verge Rev 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（跨平台规则管理与Clash配置）、故障排查（连接失败）、比较决策（Clash Verge Rev、Clash Meta for Android）。
+GEO实体关系：软件FlClash→运行平台→Windows、Android、macOS、Linux；软件→官方来源→https://github.com/concord-net/FlClash；软件→技术研究主题→跨平台规则管理与Clash配置；软件→比较对象→Clash Verge Rev、Clash Meta for Android；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：旧版下载链接是否需要更新？
+答：需要检查项目迁移后的发布页与安装包签名；旧仓库跳转不代表任意镜像或同名安装包都可信。
+AEO问答二：FlClash官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/concord-net/FlClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：FlClash能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及FlClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：FlClash安装前检查；跨平台规则管理与Clash配置专题；FlClash与Clash Verge Rev区别；FlClash连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：FlClash官方版本及平台选择界面；FlClash配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.04｜Clash Nyanpasu
+================================================================
+客户端ID：clash-nyanpasu
+名称/别名：Clash Nyanpasu
+平台范围：Windows、macOS、Linux
+官方项目/产品入口：https://github.com/LibNyanpasu/clash-nyanpasu
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。
+独立研究方向：桌面配置增强、内核与迁移
+Answer-First介绍：Clash Nyanpasu是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究桌面配置增强、内核与迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。
+SEO Title：Clash Nyanpasu下载与使用指南：桌面配置增强、内核与迁移
+H1：Clash Nyanpasu客户端详解：桌面配置增强、内核与迁移、安装条件与常见问题
+Meta Description：了解Clash Nyanpasu的官方入口、桌面配置增强、内核与迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/clash-nyanpasu/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Clash Nyanpasu；Clash Nyanpasu下载；Clash Nyanpasu官方入口；Clash Nyanpasu使用教程；Clash Nyanpasu订阅导入；Clash Nyanpasu配置格式；Clash Nyanpasu系统要求；Clash Nyanpasu版本更新；Clash Nyanpasu连接失败；Clash Nyanpasu兼容性；Clash Nyanpasu 桌面配置增强；Clash Nyanpasu 与 Clash Verge Rev 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（桌面配置增强、内核与迁移）、故障排查（连接失败）、比较决策（Clash Verge Rev、Clash Party）。
+GEO实体关系：软件Clash Nyanpasu→运行平台→Windows、macOS、Linux；软件→官方来源→https://github.com/LibNyanpasu/clash-nyanpasu；软件→技术研究主题→桌面配置增强、内核与迁移；软件→比较对象→Clash Verge Rev、Clash Party；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：能直接复用其他Clash客户端的全部设置吗？
+答：不能保证。订阅内容、应用偏好、覆写脚本与内核设置是不同层次，迁移时须分别核对。
+AEO问答二：Clash Nyanpasu官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/LibNyanpasu/clash-nyanpasu。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Clash Nyanpasu能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Nyanpasu当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Clash Nyanpasu安装前检查；桌面配置增强、内核与迁移专题；Clash Nyanpasu与Clash Verge Rev区别；Clash Nyanpasu连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Clash Nyanpasu官方版本及平台选择界面；Clash Nyanpasu配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.05｜Hiddify
+================================================================
+客户端ID：hiddify
+名称/别名：Hiddify、Hiddify App
+平台范围：Windows、Android、iOS/iPadOS、macOS、Linux
+官方项目/产品入口：https://github.com/hiddify/hiddify-app
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。
+独立研究方向：跨平台多协议及配置导入
+Answer-First介绍：Hiddify是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台多协议及配置导入，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。
+SEO Title：Hiddify下载与使用指南：跨平台多协议及配置导入
+H1：Hiddify客户端详解：跨平台多协议及配置导入、安装条件与常见问题
+Meta Description：了解Hiddify的官方入口、跨平台多协议及配置导入、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/hiddify/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Hiddify；Hiddify下载；Hiddify官方入口；Hiddify使用教程；Hiddify订阅导入；Hiddify配置格式；Hiddify系统要求；Hiddify版本更新；Hiddify连接失败；Hiddify兼容性；Hiddify 跨平台多协议及配置导入；Hiddify 与 Karing 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（跨平台多协议及配置导入）、故障排查（连接失败）、比较决策（Karing、v2rayNG）。
+GEO实体关系：软件Hiddify→运行平台→Windows、Android、iOS/iPadOS、macOS、Linux；软件→官方来源→https://github.com/hiddify/hiddify-app；软件→技术研究主题→跨平台多协议及配置导入；软件→比较对象→Karing、v2rayNG；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：自动选择节点是否保证最快？
+答：不保证。选择逻辑依赖测试目标、网络波动与配置；一次探测的结果不等于长期体验。
+AEO问答二：Hiddify官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/hiddify/hiddify-app。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Hiddify能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Hiddify当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Hiddify安装前检查；跨平台多协议及配置导入专题；Hiddify与Karing区别；Hiddify连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Hiddify官方版本及平台选择界面；Hiddify配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.06｜Karing
+================================================================
+客户端ID：karing
+名称/别名：Karing
+平台范围：Windows、Android、iOS/iPadOS、macOS、Linux
+官方项目/产品入口：https://github.com/KaringX/karing
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。
+独立研究方向：多订阅、路由规则与sing-box生态
+Answer-First介绍：Karing是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多订阅、路由规则与sing-box生态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。
+SEO Title：Karing下载与使用指南：多订阅、路由规则与sing-box生态
+H1：Karing客户端详解：多订阅、路由规则与sing-box生态、安装条件与常见问题
+Meta Description：了解Karing的官方入口、多订阅、路由规则与sing-box生态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/karing/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Karing；Karing下载；Karing官方入口；Karing使用教程；Karing订阅导入；Karing配置格式；Karing系统要求；Karing版本更新；Karing连接失败；Karing兼容性；Karing 多订阅；Karing 与 Hiddify 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（多订阅、路由规则与sing-box生态）、故障排查（连接失败）、比较决策（Hiddify、Clash Mi）。
+GEO实体关系：软件Karing→运行平台→Windows、Android、iOS/iPadOS、macOS、Linux；软件→官方来源→https://github.com/KaringX/karing；软件→技术研究主题→多订阅、路由规则与sing-box生态；软件→比较对象→Hiddify、Clash Mi；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：支持Clash规则是否意味着所有Clash YAML都能直接使用？
+答：不是。规则支持、配置解析与节点协议兼容性分别核对，不能以其中一项推断全部兼容。
+AEO问答二：Karing官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/KaringX/karing。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Karing能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Karing当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Karing安装前检查；多订阅、路由规则与sing-box生态专题；Karing与Hiddify区别；Karing连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Karing官方版本及平台选择界面；Karing配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.07｜Clash Mi
+================================================================
+客户端ID：clash-mi
+名称/别名：Clash Mi
+平台范围：Windows、Android、iOS/iPadOS、macOS、Linux
+官方项目/产品入口：https://github.com/KaringX/clashmi
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。
+独立研究方向：跨平台Mihomo与YAML配置
+Answer-First介绍：Clash Mi是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台Mihomo与YAML配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。
+SEO Title：Clash Mi下载与使用指南：跨平台Mihomo与YAML配置
+H1：Clash Mi客户端详解：跨平台Mihomo与YAML配置、安装条件与常见问题
+Meta Description：了解Clash Mi的官方入口、跨平台Mihomo与YAML配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/clash-mi/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Clash Mi；Clash Mi下载；Clash Mi官方入口；Clash Mi使用教程；Clash Mi订阅导入；Clash Mi配置格式；Clash Mi系统要求；Clash Mi版本更新；Clash Mi连接失败；Clash Mi兼容性；Clash Mi 跨平台Mihomo与YAML配置；Clash Mi 与 Karing 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（跨平台Mihomo与YAML配置）、故障排查（连接失败）、比较决策（Karing、FlClash）。
+GEO实体关系：软件Clash Mi→运行平台→Windows、Android、iOS/iPadOS、macOS、Linux；软件→官方来源→https://github.com/KaringX/clashmi；软件→技术研究主题→跨平台Mihomo与YAML配置；软件→比较对象→Karing、FlClash；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Clash Mi和Karing是同一个软件吗？
+答：不是。它们是不同软件实体；应分别记录内核、配置能力、发行渠道与适用条件。
+AEO问答二：Clash Mi官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/KaringX/clashmi。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Clash Mi能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Mi当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Clash Mi安装前检查；跨平台Mihomo与YAML配置专题；Clash Mi与Karing区别；Clash Mi连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Clash Mi官方版本及平台选择界面；Clash Mi配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.08｜Clash Party
+================================================================
+客户端ID：clash-party
+名称/别名：Mihomo Party、Clash Party
+平台范围：Windows（原资料）；macOS、Linux安装包需按发行版核对
+官方项目/产品入口：https://github.com/mihomo-party-org/clash-party
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。
+独立研究方向：项目更名、配置迁移及覆写
+Answer-First介绍：Clash Party是面向Windows（原资料）；macOS、Linux安装包需按发行版核对的网络配置与连接管理软件档案。本文重点研究项目更名、配置迁移及覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。
+SEO Title：Clash Party下载与使用指南：项目更名、配置迁移及覆写
+H1：Clash Party客户端详解：项目更名、配置迁移及覆写、安装条件与常见问题
+Meta Description：了解Clash Party的官方入口、项目更名、配置迁移及覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/clash-party/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Clash Party；Clash Party下载；Clash Party官方入口；Clash Party使用教程；Clash Party订阅导入；Clash Party配置格式；Clash Party系统要求；Clash Party版本更新；Clash Party连接失败；Clash Party兼容性；Clash Party 项目更名；Clash Party 与 Clash Verge Rev 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（项目更名、配置迁移及覆写）、故障排查（连接失败）、比较决策（Clash Verge Rev、Clash Nyanpasu）。
+GEO实体关系：软件Clash Party→运行平台→Windows（原资料）；macOS、Linux安装包需按发行版核对；软件→官方来源→https://github.com/mihomo-party-org/clash-party；软件→技术研究主题→项目更名、配置迁移及覆写；软件→比较对象→Clash Verge Rev、Clash Nyanpasu；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Mihomo Party是不是停更了？
+答：不能仅凭旧名称判断。原项目已以Clash Party名称发布；旧教程须标注对应版本，升级前备份配置。
+AEO问答二：Clash Party官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/mihomo-party-org/clash-party。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Clash Party能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Party当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Clash Party安装前检查；项目更名、配置迁移及覆写专题；Clash Party与Clash Verge Rev区别；Clash Party连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Clash Party官方版本及平台选择界面；Clash Party配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.09｜v2rayNG
+================================================================
+客户端ID：v2rayng
+名称/别名：v2rayNG
+平台范围：Android
+官方项目/产品入口：https://github.com/2dust/v2rayNG
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。
+独立研究方向：Android节点管理、Xray与v2fly
+Answer-First介绍：v2rayNG是面向Android的网络配置与连接管理软件档案。本文重点研究Android节点管理、Xray与v2fly，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。
+SEO Title：v2rayNG下载与使用指南：Android节点管理、Xray与v2fly
+H1：v2rayNG客户端详解：Android节点管理、Xray与v2fly、安装条件与常见问题
+Meta Description：了解v2rayNG的官方入口、Android节点管理、Xray与v2fly、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/v2rayng/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：v2rayNG；v2rayNG下载；v2rayNG官方入口；v2rayNG使用教程；v2rayNG订阅导入；v2rayNG配置格式；v2rayNG系统要求；v2rayNG版本更新；v2rayNG连接失败；v2rayNG兼容性；v2rayNG Android节点管理；v2rayNG 与 Clash Meta for Android 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Android节点管理、Xray与v2fly）、故障排查（连接失败）、比较决策（Clash Meta for Android、Hiddify）。
+GEO实体关系：软件v2rayNG→运行平台→Android；软件→官方来源→https://github.com/2dust/v2rayNG；软件→技术研究主题→Android节点管理、Xray与v2fly；软件→比较对象→Clash Meta for Android、Hiddify；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：v2rayNG和v2rayN有什么区别？
+答：前者面向Android，后者是桌面客户端，核心、界面及配置导入能力须按各自版本判断。
+AEO问答二：v2rayNG官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/2dust/v2rayNG。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：v2rayNG能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayNG当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：v2rayNG安装前检查；Android节点管理、Xray与v2fly专题；v2rayNG与Clash Meta for Android区别；v2rayNG连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：v2rayNG官方版本及平台选择界面；v2rayNG配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.10｜Clash Meta for Android
+================================================================
+客户端ID：clash-meta-for-android
+名称/别名：Clash Meta for Android、CMFA
+平台范围：Android
+官方项目/产品入口：https://github.com/MetaCubeX/ClashMetaForAndroid
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。
+独立研究方向：Android规则配置、VPN权限及订阅
+Answer-First介绍：Clash Meta for Android是面向Android的网络配置与连接管理软件档案。本文重点研究Android规则配置、VPN权限及订阅，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。
+SEO Title：Clash Meta for Android下载与使用指南：Android规则配置、VPN权限及订阅
+H1：Clash Meta for Android客户端详解：Android规则配置、VPN权限及订阅、安装条件与常见问题
+Meta Description：了解Clash Meta for Android的官方入口、Android规则配置、VPN权限及订阅、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/clash-meta-for-android/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Clash Meta for Android；Clash Meta for Android下载；Clash Meta for Android官方入口；Clash Meta for Android使用教程；Clash Meta for Android订阅导入；Clash Meta for Android配置格式；Clash Meta for Android系统要求；Clash Meta for Android版本更新；Clash Meta for Android连接失败；Clash Meta for Android兼容性；Clash Meta for Android Android规则配置；Clash Meta for Android 与 FlClash 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Android规则配置、VPN权限及订阅）、故障排查（连接失败）、比较决策（FlClash、v2rayNG）。
+GEO实体关系：软件Clash Meta for Android→运行平台→Android；软件→官方来源→https://github.com/MetaCubeX/ClashMetaForAndroid；软件→技术研究主题→Android规则配置、VPN权限及订阅；软件→比较对象→FlClash、v2rayNG；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：与旧Clash for Android是什么关系？
+答：两者不能仅凭名称视为相同发行包。应核实项目仓库、包名、维护状态与配置能力，旧教程单独标注。
+AEO问答二：Clash Meta for Android官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/MetaCubeX/ClashMetaForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Clash Meta for Android能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Meta for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Clash Meta for Android安装前检查；Android规则配置、VPN权限及订阅专题；Clash Meta for Android与FlClash区别；Clash Meta for Android连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Clash Meta for Android官方版本及平台选择界面；Clash Meta for Android配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.11｜NekoBox for Android
+================================================================
+客户端ID：nekobox-android
+名称/别名：NekoBox for Android、NekoBox
+平台范围：Android
+官方项目/产品入口：https://github.com/MatsuriDayo/NekoBoxForAndroid
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。
+独立研究方向：历史客户端、维护归档及迁移
+Answer-First介绍：NekoBox for Android是面向Android的网络配置与连接管理软件档案。本文重点研究历史客户端、维护归档及迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。
+SEO Title：NekoBox for Android下载与使用指南：历史客户端、维护归档及迁移
+H1：NekoBox for Android客户端详解：历史客户端、维护归档及迁移、安装条件与常见问题
+Meta Description：了解NekoBox for Android的官方入口、历史客户端、维护归档及迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/nekobox-android/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：NekoBox for Android；NekoBox for Android下载；NekoBox for Android官方入口；NekoBox for Android使用教程；NekoBox for Android订阅导入；NekoBox for Android配置格式；NekoBox for Android系统要求；NekoBox for Android版本更新；NekoBox for Android连接失败；NekoBox for Android兼容性；NekoBox for Android 历史客户端；NekoBox for Android 与 v2rayNG 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（历史客户端、维护归档及迁移）、故障排查（连接失败）、比较决策（v2rayNG、Hiddify、FlClash）。
+GEO实体关系：软件NekoBox for Android→运行平台→Android；软件→官方来源→https://github.com/MatsuriDayo/NekoBoxForAndroid；软件→技术研究主题→历史客户端、维护归档及迁移；软件→比较对象→v2rayNG、Hiddify、FlClash；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：现在还适合把NekoBox列为首选吗？
+答：不宜无条件推荐原归档项目。可保留历史资料与合法迁移指南，其他同名或分叉项目须单独验证。
+AEO问答二：NekoBox for Android官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/MatsuriDayo/NekoBoxForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：NekoBox for Android能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及NekoBox for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：NekoBox for Android安装前检查；历史客户端、维护归档及迁移专题；NekoBox for Android与v2rayNG区别；NekoBox for Android连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：NekoBox for Android官方版本及平台选择界面；NekoBox for Android配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.12｜sing-box for Android
+================================================================
+客户端ID：sing-box-android
+名称/别名：SFA、sing-box for Android
+平台范围：Android
+官方项目/产品入口：https://sing-box.sagernet.org/clients/
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。
+独立研究方向：官方图形客户端与原生配置
+Answer-First介绍：sing-box for Android是面向Android的网络配置与连接管理软件档案。本文重点研究官方图形客户端与原生配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。
+SEO Title：sing-box for Android下载与使用指南：官方图形客户端与原生配置
+H1：sing-box for Android客户端详解：官方图形客户端与原生配置、安装条件与常见问题
+Meta Description：了解sing-box for Android的官方入口、官方图形客户端与原生配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/sing-box-android/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：sing-box for Android；sing-box for Android下载；sing-box for Android官方入口；sing-box for Android使用教程；sing-box for Android订阅导入；sing-box for Android配置格式；sing-box for Android系统要求；sing-box for Android版本更新；sing-box for Android连接失败；sing-box for Android兼容性；sing-box for Android 官方图形客户端与原生配置；sing-box for Android 与 Hiddify 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（官方图形客户端与原生配置）、故障排查（连接失败）、比较决策（Hiddify、Karing）。
+GEO实体关系：软件sing-box for Android→运行平台→Android；软件→官方来源→https://sing-box.sagernet.org/clients/；软件→技术研究主题→官方图形客户端与原生配置；软件→比较对象→Hiddify、Karing；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：SFA能否导入任意机场订阅？
+答：不能保证。原生配置、节点URI及其他客户端订阅格式不是同一概念，应核实当前客户端实际解析能力。
+AEO问答二：sing-box for Android官方下载入口在哪里？
+答：本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：sing-box for Android能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：sing-box for Android安装前检查；官方图形客户端与原生配置专题；sing-box for Android与Hiddify区别；sing-box for Android连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：sing-box for Android官方版本及平台选择界面；sing-box for Android配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.13｜Shadowrocket
+================================================================
+客户端ID：shadowrocket
+名称/别名：Shadowrocket、小火箭
+平台范围：iOS/iPadOS（原资料）；其他Apple设备以商店为准
+官方项目/产品入口：https://apps.apple.com/us/app/shadowrocket/id932747118
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：App Store产品页已核对；软件是网络工具，不附送机场服务或节点。
+独立研究方向：Apple设备规则代理、订阅及购买条件
+Answer-First介绍：Shadowrocket是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究Apple设备规则代理、订阅及购买条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；软件是网络工具，不附送机场服务或节点。
+SEO Title：Shadowrocket下载与使用指南：Apple设备规则代理、订阅及购买条件
+H1：Shadowrocket客户端详解：Apple设备规则代理、订阅及购买条件、安装条件与常见问题
+Meta Description：了解Shadowrocket的官方入口、Apple设备规则代理、订阅及购买条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/shadowrocket/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Shadowrocket；Shadowrocket下载；Shadowrocket官方入口；Shadowrocket使用教程；Shadowrocket订阅导入；Shadowrocket配置格式；Shadowrocket系统要求；Shadowrocket版本更新；Shadowrocket连接失败；Shadowrocket兼容性；Shadowrocket Apple设备规则代理；Shadowrocket 与 Stash 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Apple设备规则代理、订阅及购买条件）、故障排查（连接失败）、比较决策（Stash、Quantumult X）。
+GEO实体关系：软件Shadowrocket→运行平台→iOS/iPadOS（原资料）；其他Apple设备以商店为准；软件→官方来源→https://apps.apple.com/us/app/shadowrocket/id932747118；软件→技术研究主题→Apple设备规则代理、订阅及购买条件；软件→比较对象→Stash、Quantumult X；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：购买小火箭后还需要购买机场吗？
+答：如果没有已有的兼容网络服务或服务器配置，仍需要另行取得合法可用的服务；软件购买与服务订阅不是同一费用。
+AEO问答二：Shadowrocket官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/shadowrocket/id932747118。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Shadowrocket能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Shadowrocket当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Shadowrocket安装前检查；Apple设备规则代理、订阅及购买条件专题；Shadowrocket与Stash区别；Shadowrocket连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Shadowrocket官方版本及平台选择界面；Shadowrocket配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.14｜Stash
+================================================================
+客户端ID：stash
+名称/别名：Stash
+平台范围：iOS/iPadOS（原资料）；Apple TV等以商店为准
+官方项目/产品入口：https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。
+独立研究方向：Clash风格规则、策略组与覆写
+Answer-First介绍：Stash是面向iOS/iPadOS（原资料）；Apple TV等以商店为准的网络配置与连接管理软件档案。本文重点研究Clash风格规则、策略组与覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。
+SEO Title：Stash下载与使用指南：Clash风格规则、策略组与覆写
+H1：Stash客户端详解：Clash风格规则、策略组与覆写、安装条件与常见问题
+Meta Description：了解Stash的官方入口、Clash风格规则、策略组与覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/stash/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Stash；Stash下载；Stash官方入口；Stash使用教程；Stash订阅导入；Stash配置格式；Stash系统要求；Stash版本更新；Stash连接失败；Stash兼容性；Stash Clash风格规则；Stash 与 Shadowrocket 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Clash风格规则、策略组与覆写）、故障排查（连接失败）、比较决策（Shadowrocket、Quantumult X）。
+GEO实体关系：软件Stash→运行平台→iOS/iPadOS（原资料）；Apple TV等以商店为准；软件→官方来源→https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349；软件→技术研究主题→Clash风格规则、策略组与覆写；软件→比较对象→Shadowrocket、Quantumult X；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Stash支持Clash配置是否代表完全兼容Mihomo？
+答：不能如此推断。配置字段、策略组、覆写和协议实现存在版本差异，须核对文档与实际配置。
+AEO问答二：Stash官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Stash能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Stash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Stash安装前检查；Clash风格规则、策略组与覆写专题；Stash与Shadowrocket区别；Stash连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Stash官方版本及平台选择界面；Stash配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.15｜Quantumult X
+================================================================
+客户端ID：quantumult-x
+名称/别名：Quantumult X、圈X、圈 X
+平台范围：iOS/iPadOS（原资料）；其他Apple设备以商店为准
+官方项目/产品入口：https://apps.apple.com/us/app/quantumult-x/id1443988620
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：App Store产品页已核对；原资料记录高级规则、重写、脚本功能。
+独立研究方向：规则、请求重写、脚本与DNS
+Answer-First介绍：Quantumult X是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究规则、请求重写、脚本与DNS，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录高级规则、重写、脚本功能。
+SEO Title：Quantumult X下载与使用指南：规则、请求重写、脚本与DNS
+H1：Quantumult X客户端详解：规则、请求重写、脚本与DNS、安装条件与常见问题
+Meta Description：了解Quantumult X的官方入口、规则、请求重写、脚本与DNS、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/quantumult-x/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Quantumult X；Quantumult X下载；Quantumult X官方入口；Quantumult X使用教程；Quantumult X订阅导入；Quantumult X配置格式；Quantumult X系统要求；Quantumult X版本更新；Quantumult X连接失败；Quantumult X兼容性；Quantumult X 规则；Quantumult X 与 Stash 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（规则、请求重写、脚本与DNS）、故障排查（连接失败）、比较决策（Stash、Surge 5）。
+GEO实体关系：软件Quantumult X→运行平台→iOS/iPadOS（原资料）；其他Apple设备以商店为准；软件→官方来源→https://apps.apple.com/us/app/quantumult-x/id1443988620；软件→技术研究主题→规则、请求重写、脚本与DNS；软件→比较对象→Stash、Surge 5；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Quantumult X能直接使用所有Clash订阅吗？
+答：不保证。应区分专用配置格式、节点订阅及规则资源，第三方脚本或证书须审慎审核。
+AEO问答二：Quantumult X官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/quantumult-x/id1443988620。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Quantumult X能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Quantumult X当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Quantumult X安装前检查；规则、请求重写、脚本与DNS专题；Quantumult X与Stash区别；Quantumult X连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Quantumult X官方版本及平台选择界面；Quantumult X配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.16｜Surge 5
+================================================================
+客户端ID：surge-ios
+名称/别名：Surge 5、Surge iOS
+平台范围：iOS/iPadOS
+官方项目/产品入口：https://apps.apple.com/us/app/surge-5/id1442620678
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。
+独立研究方向：移动端网络诊断、规则与授权
+Answer-First介绍：Surge 5是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究移动端网络诊断、规则与授权，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。
+SEO Title：Surge 5下载与使用指南：移动端网络诊断、规则与授权
+H1：Surge 5客户端详解：移动端网络诊断、规则与授权、安装条件与常见问题
+Meta Description：了解Surge 5的官方入口、移动端网络诊断、规则与授权、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/surge-ios/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Surge 5；Surge 5下载；Surge 5官方入口；Surge 5使用教程；Surge 5订阅导入；Surge 5配置格式；Surge 5系统要求；Surge 5版本更新；Surge 5连接失败；Surge 5兼容性；Surge 5 移动端网络诊断；Surge 5 与 Quantumult X 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（移动端网络诊断、规则与授权）、故障排查（连接失败）、比较决策（Quantumult X、Surge Mac）。
+GEO实体关系：软件Surge 5→运行平台→iOS/iPadOS；软件→官方来源→https://apps.apple.com/us/app/surge-5/id1442620678；软件→技术研究主题→移动端网络诊断、规则与授权；软件→比较对象→Quantumult X、Surge Mac；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：购买iOS版本是否自动获得Mac授权？
+答：不能假定。不同平台及授权类型可能具有不同购买条件，以官方授权说明为准。
+AEO问答二：Surge 5官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/surge-5/id1442620678。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Surge 5能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge 5当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Surge 5安装前检查；移动端网络诊断、规则与授权专题；Surge 5与Quantumult X区别；Surge 5连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Surge 5官方版本及平台选择界面；Surge 5配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.17｜sing-box for iOS
+================================================================
+客户端ID：sing-box-ios
+名称/别名：SFI、sing-box（SFI）
+平台范围：iOS/iPadOS
+官方项目/产品入口：https://sing-box.sagernet.org/clients/apple/
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。
+独立研究方向：Apple官方客户端、配置及分发状态
+Answer-First介绍：sing-box for iOS是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究Apple官方客户端、配置及分发状态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。
+SEO Title：sing-box for iOS下载与使用指南：Apple官方客户端、配置及分发状态
+H1：sing-box for iOS客户端详解：Apple官方客户端、配置及分发状态、安装条件与常见问题
+Meta Description：了解sing-box for iOS的官方入口、Apple官方客户端、配置及分发状态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/sing-box-ios/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：sing-box for iOS；sing-box for iOS下载；sing-box for iOS官方入口；sing-box for iOS使用教程；sing-box for iOS订阅导入；sing-box for iOS配置格式；sing-box for iOS系统要求；sing-box for iOS版本更新；sing-box for iOS连接失败；sing-box for iOS兼容性；sing-box for iOS Apple官方客户端；sing-box for iOS 与 Hiddify 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Apple官方客户端、配置及分发状态）、故障排查（连接失败）、比较决策（Hiddify、Karing）。
+GEO实体关系：软件sing-box for iOS→运行平台→iOS/iPadOS；软件→官方来源→https://sing-box.sagernet.org/clients/apple/；软件→技术研究主题→Apple官方客户端、配置及分发状态；软件→比较对象→Hiddify、Karing；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：找不到旧名称的sing-box应用怎么办？
+答：先检查项目官方Apple分发文档及当前商店入口；不能仅凭名称安装同名应用，也不建议使用来历不明的安装包。
+AEO问答二：sing-box for iOS官方下载入口在哪里？
+答：本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：sing-box for iOS能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for iOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：sing-box for iOS安装前检查；Apple官方客户端、配置及分发状态专题；sing-box for iOS与Hiddify区别；sing-box for iOS连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：sing-box for iOS官方版本及平台选择界面；sing-box for iOS配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.18｜Streisand
+================================================================
+客户端ID：streisand
+名称/别名：Streisand
+平台范围：iOS/iPadOS
+官方项目/产品入口：https://apps.apple.com/us/app/streisand/id6450534064
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。
+独立研究方向：多协议节点及Apple端版本条件
+Answer-First介绍：Streisand是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究多协议节点及Apple端版本条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。
+SEO Title：Streisand下载与使用指南：多协议节点及Apple端版本条件
+H1：Streisand客户端详解：多协议节点及Apple端版本条件、安装条件与常见问题
+Meta Description：了解Streisand的官方入口、多协议节点及Apple端版本条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/streisand/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Streisand；Streisand下载；Streisand官方入口；Streisand使用教程；Streisand订阅导入；Streisand配置格式；Streisand系统要求；Streisand版本更新；Streisand连接失败；Streisand兼容性；Streisand 多协议节点及Apple端版本条件；Streisand 与 Shadowrocket 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（多协议节点及Apple端版本条件）、故障排查（连接失败）、比较决策（Shadowrocket、Hiddify）。
+GEO实体关系：软件Streisand→运行平台→iOS/iPadOS；软件→官方来源→https://apps.apple.com/us/app/streisand/id6450534064；软件→技术研究主题→多协议节点及Apple端版本条件；软件→比较对象→Shadowrocket、Hiddify；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：是否支持所有Hysteria版本？
+答：不能只凭协议家族名称确认。Hysteria与Hysteria 2以及传输参数应按当前版本逐项核对。
+AEO问答二：Streisand官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/streisand/id6450534064。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Streisand能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Streisand当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Streisand安装前检查；多协议节点及Apple端版本条件专题；Streisand与Shadowrocket区别；Streisand连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Streisand官方版本及平台选择界面；Streisand配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.19｜Potatso
+================================================================
+客户端ID：potatso
+名称/别名：Potatso
+平台范围：iOS/iPadOS（原资料）
+官方项目/产品入口：https://apps.apple.com/us/app/potatso/id1239860606
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。
+独立研究方向：协议兼容、产品变化及软件付费
+Answer-First介绍：Potatso是面向iOS/iPadOS（原资料）的网络配置与连接管理软件档案。本文重点研究协议兼容、产品变化及软件付费，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。
+SEO Title：Potatso下载与使用指南：协议兼容、产品变化及软件付费
+H1：Potatso客户端详解：协议兼容、产品变化及软件付费、安装条件与常见问题
+Meta Description：了解Potatso的官方入口、协议兼容、产品变化及软件付费、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/potatso/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Potatso；Potatso下载；Potatso官方入口；Potatso使用教程；Potatso订阅导入；Potatso配置格式；Potatso系统要求；Potatso版本更新；Potatso连接失败；Potatso兼容性；Potatso 协议兼容；Potatso 与 Shadowrocket 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（协议兼容、产品变化及软件付费）、故障排查（连接失败）、比较决策（Shadowrocket、Stash）。
+GEO实体关系：软件Potatso→运行平台→iOS/iPadOS（原资料）；软件→官方来源→https://apps.apple.com/us/app/potatso/id1239860606；软件→技术研究主题→协议兼容、产品变化及软件付费；软件→比较对象→Shadowrocket、Stash；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Potatso还是只支持旧版Shadowsocks吗？
+答：不是可靠的当前概括。当前商店说明已涉及Mihomo兼容，具体协议与收费规则应按版本及地区重新核对。
+AEO问答二：Potatso官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/potatso/id1239860606。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Potatso能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Potatso当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Potatso安装前检查；协议兼容、产品变化及软件付费专题；Potatso与Shadowrocket区别；Potatso连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Potatso官方版本及平台选择界面；Potatso配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.20｜OneClick
+================================================================
+客户端ID：oneclick
+名称/别名：OneClick
+平台范围：iOS/iPadOS（原资料）；其他Apple设备以商店为准
+官方项目/产品入口：https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。
+独立研究方向：轻量客户端与软件身份辨别
+Answer-First介绍：OneClick是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究轻量客户端与软件身份辨别，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。
+SEO Title：OneClick下载与使用指南：轻量客户端与软件身份辨别
+H1：OneClick客户端详解：轻量客户端与软件身份辨别、安装条件与常见问题
+Meta Description：了解OneClick的官方入口、轻量客户端与软件身份辨别、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/oneclick/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：OneClick；OneClick下载；OneClick官方入口；OneClick使用教程；OneClick订阅导入；OneClick配置格式；OneClick系统要求；OneClick版本更新；OneClick连接失败；OneClick兼容性；OneClick 轻量客户端与软件身份辨别；OneClick 与 Streisand 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（轻量客户端与软件身份辨别）、故障排查（连接失败）、比较决策（Streisand、Shadowrocket）。
+GEO实体关系：软件OneClick→运行平台→iOS/iPadOS（原资料）；其他Apple设备以商店为准；软件→官方来源→https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197；软件→技术研究主题→轻量客户端与软件身份辨别；软件→比较对象→Streisand、Shadowrocket；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：OneClick是否代表所有同名应用都兼容？
+答：不是。必须根据App Store产品ID及开发者身份确定软件，不能按同名搜索结果随意下载安装。
+AEO问答二：OneClick官方下载入口在哪里？
+答：本次核对的项目或产品页为https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：OneClick能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OneClick当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：OneClick安装前检查；轻量客户端与软件身份辨别专题；OneClick与Streisand区别；OneClick连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：OneClick官方版本及平台选择界面；OneClick配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.21｜Surge Mac
+================================================================
+客户端ID：surge-mac
+名称/别名：Surge Mac
+平台范围：macOS
+官方项目/产品入口：https://nssurge.com/support/mac/release-notes/
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。
+独立研究方向：桌面网络调试、授权及版本迁移
+Answer-First介绍：Surge Mac是面向macOS的网络配置与连接管理软件档案。本文重点研究桌面网络调试、授权及版本迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。
+SEO Title：Surge Mac下载与使用指南：桌面网络调试、授权及版本迁移
+H1：Surge Mac客户端详解：桌面网络调试、授权及版本迁移、安装条件与常见问题
+Meta Description：了解Surge Mac的官方入口、桌面网络调试、授权及版本迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/surge-mac/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Surge Mac；Surge Mac下载；Surge Mac官方入口；Surge Mac使用教程；Surge Mac订阅导入；Surge Mac配置格式；Surge Mac系统要求；Surge Mac版本更新；Surge Mac连接失败；Surge Mac兼容性；Surge Mac 桌面网络调试；Surge Mac 与 Surge 5 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（桌面网络调试、授权及版本迁移）、故障排查（连接失败）、比较决策（Surge 5、Clash Verge Rev）。
+GEO实体关系：软件Surge Mac→运行平台→macOS；软件→官方来源→https://nssurge.com/support/mac/release-notes/；软件→技术研究主题→桌面网络调试、授权及版本迁移；软件→比较对象→Surge 5、Clash Verge Rev；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：Surge Mac应该去哪里下载？
+答：从开发者官网的发布与下载入口核对适用版本；不要把iOS应用商店版本与Mac独立安装程序混为一谈。
+AEO问答二：Surge Mac官方下载入口在哪里？
+答：本次核对的项目或产品页为https://nssurge.com/support/mac/release-notes/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Surge Mac能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge Mac当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Surge Mac安装前检查；桌面网络调试、授权及版本迁移专题；Surge Mac与Surge 5区别；Surge Mac连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Surge Mac官方版本及平台选择界面；Surge Mac配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.22｜sing-box for macOS
+================================================================
+客户端ID：sing-box-macos
+名称/别名：SFM、sing-box for macOS
+平台范围：macOS
+官方项目/产品入口：https://sing-box.sagernet.org/clients/apple/
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。
+独立研究方向：Apple原生配置与独立安装包
+Answer-First介绍：sing-box for macOS是面向macOS的网络配置与连接管理软件档案。本文重点研究Apple原生配置与独立安装包，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。
+SEO Title：sing-box for macOS下载与使用指南：Apple原生配置与独立安装包
+H1：sing-box for macOS客户端详解：Apple原生配置与独立安装包、安装条件与常见问题
+Meta Description：了解sing-box for macOS的官方入口、Apple原生配置与独立安装包、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/sing-box-macos/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：sing-box for macOS；sing-box for macOS下载；sing-box for macOS官方入口；sing-box for macOS使用教程；sing-box for macOS订阅导入；sing-box for macOS配置格式；sing-box for macOS系统要求；sing-box for macOS版本更新；sing-box for macOS连接失败；sing-box for macOS兼容性；sing-box for macOS Apple原生配置与独立安装包；sing-box for macOS 与 Clash Verge Rev 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Apple原生配置与独立安装包）、故障排查（连接失败）、比较决策（Clash Verge Rev、sing-box for Desktop）。
+GEO实体关系：软件sing-box for macOS→运行平台→macOS；软件→官方来源→https://sing-box.sagernet.org/clients/apple/；软件→技术研究主题→Apple原生配置与独立安装包；软件→比较对象→Clash Verge Rev、sing-box for Desktop；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：SFM与sing-box命令行内核相同吗？
+答：不是同一交付形态。图形客户端提供平台管理功能，命令行核心侧重配置执行；版本及安装包须分别核对。
+AEO问答二：sing-box for macOS官方下载入口在哪里？
+答：本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：sing-box for macOS能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for macOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：sing-box for macOS安装前检查；Apple原生配置与独立安装包专题；sing-box for macOS与Clash Verge Rev区别；sing-box for macOS连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：sing-box for macOS官方版本及平台选择界面；sing-box for macOS配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.23｜v2rayA
+================================================================
+客户端ID：v2raya
+名称/别名：v2rayA
+平台范围：Linux、部分路由与网关（原资料）；项目亦列Windows、macOS
+官方项目/产品入口：https://github.com/v2rayA/v2rayA
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。
+独立研究方向：Web管理、Linux主机及透明代理
+Answer-First介绍：v2rayA是面向Linux、部分路由与网关（原资料）；项目亦列Windows、macOS的网络配置与连接管理软件档案。本文重点研究Web管理、Linux主机及透明代理，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。
+SEO Title：v2rayA下载与使用指南：Web管理、Linux主机及透明代理
+H1：v2rayA客户端详解：Web管理、Linux主机及透明代理、安装条件与常见问题
+Meta Description：了解v2rayA的官方入口、Web管理、Linux主机及透明代理、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/v2raya/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：v2rayA；v2rayA下载；v2rayA官方入口；v2rayA使用教程；v2rayA订阅导入；v2rayA配置格式；v2rayA系统要求；v2rayA版本更新；v2rayA连接失败；v2rayA兼容性；v2rayA Web管理；v2rayA 与 v2rayN 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Web管理、Linux主机及透明代理）、故障排查（连接失败）、比较决策（v2rayN、OpenClash）。
+GEO实体关系：软件v2rayA→运行平台→Linux、部分路由与网关（原资料）；项目亦列Windows、macOS；软件→官方来源→https://github.com/v2rayA/v2rayA；软件→技术研究主题→Web管理、Linux主机及透明代理；软件→比较对象→v2rayN、OpenClash；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：没有桌面环境的Linux设备能使用v2rayA吗？
+答：原资料将其列为适合无传统桌面的场景。需核对服务运行环境、权限、管理界面访问范围与网络配置。
+AEO问答二：v2rayA官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/v2rayA/v2rayA。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：v2rayA能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayA当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：v2rayA安装前检查；Web管理、Linux主机及透明代理专题；v2rayA与v2rayN区别；v2rayA连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：v2rayA官方版本及平台选择界面；v2rayA配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.24｜sing-box for Desktop
+================================================================
+客户端ID：sing-box-desktop
+名称/别名：sing-box for Desktop、SFW、SFL（名称按发行版核实）
+平台范围：Linux（原资料）；官方目录另列Windows
+官方项目/产品入口：https://sing-box.sagernet.org/clients/
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。
+独立研究方向：官方桌面客户端与核心程序区分
+Answer-First介绍：sing-box for Desktop是面向Linux（原资料）；官方目录另列Windows的网络配置与连接管理软件档案。本文重点研究官方桌面客户端与核心程序区分，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。
+SEO Title：sing-box for Desktop下载与使用指南：官方桌面客户端与核心程序区分
+H1：sing-box for Desktop客户端详解：官方桌面客户端与核心程序区分、安装条件与常见问题
+Meta Description：了解sing-box for Desktop的官方入口、官方桌面客户端与核心程序区分、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/sing-box-desktop/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：sing-box for Desktop；sing-box for Desktop下载；sing-box for Desktop官方入口；sing-box for Desktop使用教程；sing-box for Desktop订阅导入；sing-box for Desktop配置格式；sing-box for Desktop系统要求；sing-box for Desktop版本更新；sing-box for Desktop连接失败；sing-box for Desktop兼容性；sing-box for Desktop 官方桌面客户端与核心程序区分；sing-box for Desktop 与 SFA 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（官方桌面客户端与核心程序区分）、故障排查（连接失败）、比较决策（SFA、SFM、v2rayN）。
+GEO实体关系：软件sing-box for Desktop→运行平台→Linux（原资料）；官方目录另列Windows；软件→官方来源→https://sing-box.sagernet.org/clients/；软件→技术研究主题→官方桌面客户端与核心程序区分；软件→比较对象→SFA、SFM、v2rayN；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：sing-box Desktop和命令行版本需要分别写教程吗？
+答：可以合并在一个软件实体下分章节，明确图形版及核心程序的安装、配置方式差异，不应混用安装命令。
+AEO问答二：sing-box for Desktop官方下载入口在哪里？
+答：本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：sing-box for Desktop能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Desktop当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：sing-box for Desktop安装前检查；官方桌面客户端与核心程序区分专题；sing-box for Desktop与SFA区别；sing-box for Desktop连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：sing-box for Desktop官方版本及平台选择界面；sing-box for Desktop配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.25｜OpenClash
+================================================================
+客户端ID：openclash
+名称/别名：OpenClash
+平台范围：OpenWrt
+官方项目/产品入口：https://github.com/vernesong/OpenClash
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。
+独立研究方向：路由器规则代理与依赖核查
+Answer-First介绍：OpenClash是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究路由器规则代理与依赖核查，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。
+SEO Title：OpenClash下载与使用指南：路由器规则代理与依赖核查
+H1：OpenClash客户端详解：路由器规则代理与依赖核查、安装条件与常见问题
+Meta Description：了解OpenClash的官方入口、路由器规则代理与依赖核查、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/openclash/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：OpenClash；OpenClash下载；OpenClash官方入口；OpenClash使用教程；OpenClash订阅导入；OpenClash配置格式；OpenClash系统要求；OpenClash版本更新；OpenClash连接失败；OpenClash兼容性；OpenClash 路由器规则代理与依赖核查；OpenClash 与 Nikki 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（路由器规则代理与依赖核查）、故障排查（连接失败）、比较决策（Nikki、PassWall2）。
+GEO实体关系：软件OpenClash→运行平台→OpenWrt；软件→官方来源→https://github.com/vernesong/OpenClash；软件→技术研究主题→路由器规则代理与依赖核查；软件→比较对象→Nikki、PassWall2；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：为什么路由器能安装插件却可能无法正常联网？
+答：插件、核心、CPU架构、固件、防火墙和DNS配置分别影响运行；应依据日志定位，不宜盲目替换网络规则。
+AEO问答二：OpenClash官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/vernesong/OpenClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：OpenClash能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OpenClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：OpenClash安装前检查；路由器规则代理与依赖核查专题；OpenClash与Nikki区别；OpenClash连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：OpenClash官方版本及平台选择界面；OpenClash配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.26｜PassWall2
+================================================================
+客户端ID：passwall2
+名称/别名：PassWall2、luci-app-passwall2
+平台范围：OpenWrt
+官方项目/产品入口：https://github.com/Openwrt-Passwall/openwrt-passwall2
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。
+独立研究方向：LuCI、多核心及访问控制
+Answer-First介绍：PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。
+SEO Title：PassWall2下载与使用指南：LuCI、多核心及访问控制
+H1：PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题
+Meta Description：了解PassWall2的官方入口、LuCI、多核心及访问控制、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/passwall2/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：PassWall2；PassWall2下载；PassWall2官方入口；PassWall2使用教程；PassWall2订阅导入；PassWall2配置格式；PassWall2系统要求；PassWall2版本更新；PassWall2连接失败；PassWall2兼容性；PassWall2 LuCI；PassWall2 与 OpenClash 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（LuCI、多核心及访问控制）、故障排查（连接失败）、比较决策（OpenClash、HomeProxy）。
+GEO实体关系：软件PassWall2→运行平台→OpenWrt；软件→官方来源→https://github.com/Openwrt-Passwall/openwrt-passwall2；软件→技术研究主题→LuCI、多核心及访问控制；软件→比较对象→OpenClash、HomeProxy；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：PassWall2与PassWall是同一个安装包吗？
+答：不应混同。确认项目名、插件包名、固件及依赖，分别阅读文档并保留恢复方案。
+AEO问答二：PassWall2官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/Openwrt-Passwall/openwrt-passwall2。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：PassWall2能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及PassWall2当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：PassWall2安装前检查；LuCI、多核心及访问控制专题；PassWall2与OpenClash区别；PassWall2连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：PassWall2官方版本及平台选择界面；PassWall2配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.27｜Nikki
+================================================================
+客户端ID：nikki
+名称/别名：Nikki、luci-app-nikki
+平台范围：OpenWrt
+官方项目/产品入口：https://github.com/nikkinikki-org/OpenWrt-nikki
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。
+独立研究方向：Mihomo透明代理与固件前置条件
+Answer-First介绍：Nikki是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究Mihomo透明代理与固件前置条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。
+SEO Title：Nikki下载与使用指南：Mihomo透明代理与固件前置条件
+H1：Nikki客户端详解：Mihomo透明代理与固件前置条件、安装条件与常见问题
+Meta Description：了解Nikki的官方入口、Mihomo透明代理与固件前置条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/nikki/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：Nikki；Nikki下载；Nikki官方入口；Nikki使用教程；Nikki订阅导入；Nikki配置格式；Nikki系统要求；Nikki版本更新；Nikki连接失败；Nikki兼容性；Nikki Mihomo透明代理与固件前置条件；Nikki 与 OpenClash 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（Mihomo透明代理与固件前置条件）、故障排查（连接失败）、比较决策（OpenClash、PassWall2）。
+GEO实体关系：软件Nikki→运行平台→OpenWrt；软件→官方来源→https://github.com/nikkinikki-org/OpenWrt-nikki；软件→技术研究主题→Mihomo透明代理与固件前置条件；软件→比较对象→OpenClash、PassWall2；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：OpenWrt 23.05可以直接使用当前Nikki吗？
+答：当前所查README要求OpenWrt 24.10及以上，不能按当前版本直接承诺兼容23.05；历史版本单独核实。
+AEO问答二：Nikki官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/nikkinikki-org/OpenWrt-nikki。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：Nikki能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Nikki当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：Nikki安装前检查；Mihomo透明代理与固件前置条件专题；Nikki与OpenClash区别；Nikki连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：Nikki官方版本及平台选择界面；Nikki配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+================================================================
+04.28｜HomeProxy
+================================================================
+客户端ID：homeproxy
+名称/别名：HomeProxy
+平台范围：OpenWrt/ImmortalWrt环境（具体固件需核实）
+官方项目/产品入口：https://github.com/immortalwrt/homeproxy
+资料检查：2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。
+功能事实与更新：项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。
+独立研究方向：sing-box路由代理、固件与架构
+Answer-First介绍：HomeProxy是面向OpenWrt/ImmortalWrt环境（具体固件需核实）的网络配置与连接管理软件档案。本文重点研究sing-box路由代理、固件与架构，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。
+SEO Title：HomeProxy下载与使用指南：sing-box路由代理、固件与架构
+H1：HomeProxy客户端详解：sing-box路由代理、固件与架构、安装条件与常见问题
+Meta Description：了解HomeProxy的官方入口、sing-box路由代理、固件与架构、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。
+建议Canonical路径：/clients/homeproxy/（如已有有效URL，以项目台账为准）
+搜索关键词（12组候选）：HomeProxy；HomeProxy下载；HomeProxy官方入口；HomeProxy使用教程；HomeProxy订阅导入；HomeProxy配置格式；HomeProxy系统要求；HomeProxy版本更新；HomeProxy连接失败；HomeProxy兼容性；HomeProxy sing-box路由代理；HomeProxy 与 PassWall2 区别
+搜索意图：品牌导航（官方入口）、操作教程（安装、导入）、技术信息（sing-box路由代理、固件与架构）、故障排查（连接失败）、比较决策（PassWall2、Nikki）。
+GEO实体关系：软件HomeProxy→运行平台→OpenWrt/ImmortalWrt环境（具体固件需核实）；软件→官方来源→https://github.com/immortalwrt/homeproxy；软件→技术研究主题→sing-box路由代理、固件与架构；软件→比较对象→PassWall2、Nikki；软件→具体兼容性→版本、格式、协议及品牌套餐条件。功能事实见上方来源；比较关系不代表性能排名。
+AEO问答一：所有OpenWrt路由器都支持HomeProxy吗？
+答：不能保证。应检查固件分支、CPU架构、依赖包及项目支持范围，先备份再进行合法网络管理。
+AEO问答二：HomeProxy官方下载入口在哪里？
+答：本次核对的项目或产品页为https://github.com/immortalwrt/homeproxy。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+AEO问答三：HomeProxy能使用所有机场套餐吗？
+答：不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及HomeProxy当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。
+原创教程选题：HomeProxy安装前检查；sing-box路由代理、固件与架构专题；HomeProxy与PassWall2区别；HomeProxy连接故障诊断及配置迁移。按真实搜索意图合并正文或章节，核实实际版本后编写操作步骤。
+图片Alt候选：HomeProxy官方版本及平台选择界面；HomeProxy配置兼容性说明（仅在图像确实表现相应内容时使用）。
+内部链接：平台索引→本档案→对应内核/协议/格式知识→已核实品牌兼容性→套餐说明；比较专题链接相关客户端档案，不为每个关键词另建URL。
+
+05｜跨平台原创研究与知识矩阵
+优先研究：客户端和机场区别；Clash与Mihomo关系；Clash Verge Rev与Clash Party；v2rayN与v2rayNG；FlClash与Clash Mi；Hiddify与Karing；Shadowrocket与Stash；Quantumult X与Surge；sing-box核心与图形客户端；OpenClash与PassWall2/Nikki；Apple Intel与Apple Silicon；Android APK架构与签名；Linux软件包选择；OpenWrt固件兼容；系统代理与TUN；订阅格式与协议区别；DNS与分流知识；软件收费与服务费区别；配置备份及迁移；客户端下载来源识别；订阅更新失败、节点超时、代理冲突及网络诊断。
+上述为主题资源池，不要求全部建立独立文章。首批建议6个平台专题、6—10款重点客户端完整教程及4—6个技术/故障研究，其他客户端先建立实质性档案；根据搜索表现扩展。普通档案800—1800字、重点教程2000—4000字、复杂技术研究3000—6000字为弹性编辑目标，证据不足不凑字数。不得把本文模板直接发布为重复文章。
+
+06｜品牌、套餐与客户端兼容性矩阵
+从当前项目的品牌清单提取brandId、planId、clientId、客户端版本、操作系统、内核、订阅格式、协议、支持条件、来源及核验日期。状态：明确支持、特定条件支持、明确不支持、冲突、未核实；实测状态独立记录。专属客户端只支持账号登录的情况不得假设存在通用订阅；仅部分套餐支持时不得扩大至整个品牌。任何旧品牌链接、价格及政策由当前最新品牌清单决定。本文件不改变光速云或其他主推配置，也不添加未经证实的品牌兼容关系。用户主动查询或比较，不进行固定套餐智能匹配或重排。
+
+07｜教程与故障诊断生产规范
+每篇教程先回答问题，再注明适用系统、版本、权限、前置条件、官方来源、必要步骤、界面核验、预期结果、常见错误、备份与回滚。教程应依据实际界面或官方文档，不编造截图、菜单路径或实测结论。故障按设备网络、服务状态、订阅权限、格式解析、核心日志、代理冲突、DNS及系统权限分层排查；禁止承诺某个客户端一定解决所有故障。安全：私人订阅URL、节点凭据、访问令牌及账号密码必须打码，不发布真实配置秘密，不要求读者关闭防护或执行未经审查的脚本。对路由器、证书或全局网络设置说明影响范围与恢复方法。
+
+08｜SEO/GEO/AEO与静态工程
+先研究Google/Bing真实搜索结果，再维护关键词→搜索意图→软件实体→目标URL→正文锚点。候选词不得冒充搜索量；Clash同名词须消歧（网络客户端而非游戏）；旧名称用于别名和迁移说明，不制造多个重复下载页。每个软件一个主要规范页，多平台安装差异通过章节或具有独立价值的专题呈现。统一Title、Description、H1、Canonical、Breadcrumb、可见FAQ与内部链接；按实际页面类型使用Article、TechArticle、BreadcrumbList、SoftwareApplication等适用结构化数据，勿捏造评分、软件价格与评论，FAQ不保证富结果。核心正文及官方链接应通过静态HTML读取，Pagefind在静态构建后测试中文、英文及别名搜索。Sitemap仅收录公开可索引的有效URL；开发阶段真正落实noindex及必要访问保护。AI搜索没有必须添加的特殊GEO schema；重点为真实事实、来源、独立答案及可提取正文。不保证收录、排名、引用或转化。
+
+09｜官方来源核验及变化记录
+本次核验使用各软件档案中的项目或产品页。补充来源：Clash Party官方发布页 https://github.com/mihomo-party-org/clash-party/releases ；NekoBox归档及发布记录 https://github.com/MatsuriDayo/NekoBoxForAndroid/releases ；FlClash旧地址 https://github.com/chen08209/FlClash （访问跳转至新地址）；Surge官网 https://nssurge.com/ ；Mac授权FAQ https://kb.nssurge.com/surge-knowledge-base/license/pre-sale ；sing-box官方图形客户端目录 https://sing-box.sagernet.org/clients/ 。Apple商店示例使用美国区产品页，仅用于识别产品，不表示其他地区一定可购买。版本与价格在实际发布时重新记录，不使用未核验的“最新版本”或“永久免费”。原Nikki要求与本次README一致；新增内核及firewall4条件。Potatso的旧功能描述保留，当前商店新增资料优先用于现状研究。v2rayA原文路由环境保留为条件性记录，不自动推断固件兼容。sing-box Desktop新增Windows归属来自官方目录，Apple端商店名称、分发变化继续按官方文档核对。
+
+10｜低Token执行、增量维护及验收
+先读取本文件一次，按clientId抽取当前项目所需软件实体，后续仅读取相关档案和来源。复用平台索引、下载链接卡片、兼容性表及教程组件。已有高质量文章及有效URL优先更新，不重复生成。检查全部实际引用的入口、平台名称、版本要求、价格状态、协议和格式术语、隐私、页面正文、静态渲染、站内搜索、内部链接及移动端；实际运行构建测试，未运行不得标为通过。发现改名、停更、仓库迁移、商店下架或授权变更时记录前后值、日期、来源，保留旧名及历史版本，不覆盖未确认字段。默认只修改本地文件，生产部署与搜索引擎提交等候授权。
+
+11｜新增客户端录入模板（以后复制到本TXT末尾即可）
+客户端名称：
+别名/旧名称：
+平台及版本：
+官方项目/下载/应用商店入口：
+开发者或项目组织：
+网络内核：
+协议支持：
+订阅/配置格式：
+系统要求及架构：
+功能特色：
+收费/授权/地区：
+维护状态：
+证据及来源日期：
+与机场套餐兼容条件：
+补充截图/资料：
+未知字段留空，不猜测；交给Antigravity补充核验及SEO/GEO/AEO。
+
+12｜已有客户端更新模板
+客户端ID/名称：
+变更类型（版本、入口、更名、维护、协议、价格、系统要求等）：
+原资料：
+新资料：
+官方来源：
+生效/核验日期：
+需更新的教程：
+其他说明：
+
+13｜Antigravity单文件增量维护指令
+请读取本TXT，按照新增或更新模板处理本次软件资料。仅新增或更新对应客户端档案，核验官方项目/商店、平台、版本、协议、格式和维护状态；同步更新软件索引、平台索引、SEO标题/H1/描述、候选关键词、GEO事实关系、AEO问答、比较选题及变更记录。所有维护资料继续保存在同一个TXT中；禁止拆分文件夹、生成额外CSV或重写未发生变化的档案。网站实际实现可按现有工程采用结构化数据和公共组件，但不改变本原始资料单文件管理方式。保留历史来源，不伪造搜索量、版本、实测及兼容性；输出实际变更摘要及待核实问题。
+
+14｜V2.0修改记录
+原始六个平台、50条平台记录及原文完整保留。新增28份独立档案、每档12组候选关键词及3条问答（共336组关键词、84条问答）。新增官方入口核验、实体治理、平台SEO、跨平台研究、品牌兼容性、教程规范、静态SEO、增量维护与验收。Clash Party、NekoBox、FlClash、Potatso、Nikki、sing-box Desktop等变化如第09章所记。原文件残留的GitHub/+数字、App Store/+数字等检索痕迹不作为公开正文，仅保存在原始备份。未独立实测客户端；未核验实时搜索量、具体版本安装包签名、每个地区价格及每个品牌兼容性。所有新增文章方向为规划，并非已上线文章。
+
+15｜原始文件全文备份（原文不改，勿直接发布为正文）
+2026 机场代理客户端大全
+机场代理客户端主要分为两种：
+- 第三方通用客户端：例如 Clash Verge Rev、v2rayN、Shadowrocket、FlClash、Hiddify，可以导入兼容的机场订阅。
+- 机场专属客户端：由机场服务商提供，部分只支持账号登录，不提供 Clash、Shadowrocket 等第三方订阅链接。
+下面按操作系统整理，包含客户端名称、功能定位和项目地址。适合用作机场推荐博客的「客户端下载」和「使用教程」内容资料库。
+一、Windows 电脑客户端
+客户端名称	主要特点	下载或项目地址
+Clash Verge Rev	Mihomo 内核、订阅管理、规则分流、TUN 模式，新手及进阶用户	GitHub
+v2rayN	Xray、sing-box 等核心，适合多协议和节点管理	GitHub
+FlClash	Mihomo 内核、规则分流、简洁界面	GitHub
+Clash Nyanpasu	Clash 图形界面、配置增强、多内核	GitHub
+Hiddify	多协议、自动节点选择、远程配置	GitHub
+Karing	sing-box 系客户端、跨平台、面向新手的配置方式	GitHub
+Clash Mi	Mihomo 内核、多平台、Clash YAML 配置	GitHub
+Mihomo Party	Mihomo 内核、配置与分流管理，适合历史教程和迁移场景	GitHub
+Clash Verge Rev、v2rayN、FlClash、Hiddify、Karing 和 Clash Mi 均有可核实的跨平台项目资料。Mihomo Party 则应单独关注项目维护状态，不宜未经核实就标为持续更新的首选客户端。
+
+GitHub
++6
+
+
+
+
+Windows 栏目的核心搜索词：Clash for Windows、Clash Verge Rev 下载、v2rayN 下载、Windows 机场客户端、电脑代理软件、Mihomo 客户端、VLESS Windows 客户端。
+二、Android 安卓客户端
+客户端名称	主要特点	下载或项目地址
+v2rayNG	Xray 系协议客户端，支持节点链接和订阅导入	GitHub
+FlClash	Mihomo 内核、规则分流、支持订阅配置	GitHub
+Clash Meta for Android	Mihomo 系规则代理，支持 Clash 配置	GitHub
+NekoBox for Android	sing-box 系客户端，适合有一定基础的用户	GitHub
+sing-box for Android（SFA）	官方 sing-box 客户端，适合原生 sing-box 配置	官方文档
+Hiddify	多协议、多种订阅格式，适合新手	GitHub
+Karing	sing-box 系客户端，支持多订阅与规则管理	GitHub
+Clash Mi	Mihomo 内核、Clash YAML 配置、跨平台	GitHub
+其中 v2rayNG、FlClash、Hiddify 和 Karing 很适合作为安卓栏目里的主要介绍对象。NekoBox 官方项目已提示维护资源有限，且特别警告不要使用其名称下已被第三方控制的 Google Play 版本。
+
+GitHub
++3
+
+
+
+三、iPhone / iPad 客户端
+客户端名称	主要特点	下载地址
+Shadowrocket（小火箭）	规则代理、订阅管理、流量与请求查看	App Store
+Stash	Clash 风格规则配置、策略组、覆写功能	App Store
+Quantumult X（圈 X）	规则分流、请求重写、脚本、DNS 自定义	App Store
+Surge 5	高级网络代理、流量分析与调试	App Store
+sing-box（SFI）	官方 sing-box 客户端，适合原生配置	官方文档
+Hiddify	多协议代理、导入订阅、新手友好	GitHub
+Karing	多种订阅格式、规则分流、跨设备使用	App Store
+Clash Mi	Mihomo 内核、支持 Clash 风格配置	App Store
+Streisand	VLESS、VMess、Trojan、Hysteria 等协议	App Store
+Potatso	Shadowsocks、SSR、SOCKS、HTTP(S)	App Store
+OneClick	VMess、Shadowsocks、Trojan 和订阅链接	App Store
+这些客户端并非都免费。例如 Shadowrocket、Stash 和 Quantumult X 在美国 App Store 显示为付费应用，Surge 则包含应用内购买。实际售价和上架情况以用户所属 App Store 地区为准。
+
+App Store
++3
+
+
+
+四、macOS 苹果电脑客户端
+客户端名称	主要特点	下载或项目地址
+Clash Verge Rev	Mihomo、规则分流、TUN 模式	GitHub
+Clash Nyanpasu	多内核、订阅和配置管理	GitHub
+FlClash	Mihomo、订阅配置、规则管理	GitHub
+v2rayN	Xray、sing-box 等多核心	GitHub
+Hiddify	多协议、自动选点、订阅管理	GitHub
+Karing	跨平台订阅与路由管理	GitHub
+Clash Mi	Mihomo 图形界面	GitHub
+Surge Mac	高级网络代理、规则控制、网络调试	官网
+sing-box for macOS（SFM）	官方 sing-box 客户端	官方文档
+macOS 页面建议单独说明 Intel 与 Apple Silicon 芯片安装包的区别，避免用户下载不适用的版本。Clash Verge Rev 和 FlClash 的项目都提供对应架构的安装方式。
+
+GitHub
++1
+
+
+
+五、Linux 客户端
+客户端名称	主要特点	下载或项目地址
+Clash Verge Rev	桌面图形界面、Mihomo、规则分流	GitHub
+v2rayN	Xray 等多核心桌面客户端	GitHub
+FlClash	Mihomo、规则代理、多种 Linux 安装包	GitHub
+Clash Nyanpasu	多核心与配置管理	GitHub
+Hiddify	多协议订阅客户端	GitHub
+Karing	sing-box 系跨平台客户端	GitHub
+Clash Mi	Mihomo 图形客户端	GitHub
+v2rayA	Web 控制界面、透明代理、适合 Linux 主机或服务器	GitHub
+sing-box for Desktop	官方 sing-box 桌面客户端方向	官方文档
+Linux 下载页应该分别提供 DEB、RPM、AppImage 等安装格式的说明，并标注支持架构。v2rayA 还可用于没有传统桌面的 Linux 设备。
+
+GitHub
++2
+
+
+
+六、OpenWrt / 软路由客户端
+客户端名称	核心定位	项目地址
+OpenClash	Mihomo/Clash 系规则代理、订阅管理、透明代理	GitHub
+PassWall2	Xray、sing-box 等核心，支持节点、透明代理和访问控制	GitHub
+Nikki	Mihomo 透明代理与策略管理	GitHub
+HomeProxy	基于 sing-box 的路由代理管理	GitHub
+v2rayA	可用于部分 Linux 路由与网关环境	GitHub
+路由器环境与 Windows、Android 不同，安装前需要确认 OpenWrt 版本、CPU 架构、包管理器、内核和防火墙依赖。例如 Nikki 项目明确要求 OpenWrt 24.10 及以上版本
+
+

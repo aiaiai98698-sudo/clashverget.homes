@@ -1,0 +1,42 @@
+{
+  "project": "clash订阅台",
+  "officialDomain": "https://clashverget.homes/",
+  "domainSource": "用户总控指令确立正式域名与部署规范",
+  "currentPhase": "awaiting-deployment",
+  "environmentMatrix": {
+    "localPreview": {
+      "status": "local-pass",
+      "url": "http://localhost:4173/",
+      "note": "本地 VitePress 预览服务正常运行，36 路由 Playwright、10 断点与 Pagefind 检索引擎全部通过"
+    },
+    "stagingNoindexBuild": {
+      "status": "local-pass",
+      "command": "INDEXABLE=false npm run build && INDEXABLE=false npm run audit",
+      "verifiedOutputs": "dist/robots.txt Disallow: /, dist/sitemap.xml 0 URL, 119 页全 emit noindex, nofollow，Pagefind 仍保持 117 页索引"
+    },
+    "productionCandidate": {
+      "status": "local-pass",
+      "command": "npm run build && npm run audit:content && npm run audit && npm run test:browser",
+      "indexable": true,
+      "totalHtmlPages": 119,
+      "xmlSitemapUrls": 117,
+      "totalPureCjkChars": 830044,
+      "v2ProvisionalScore": 98.26
+    },
+    "liveProductionHttp": {
+      "status": "awaiting-deployment",
+      "note": "未取得上线授权，未执行 Git Push / Apache 上传 / Cloudflare Pages 生产发布"
+    },
+    "searchPlatformsAndIndexNow": {
+      "status": "awaiting-approval",
+      "note": "已完成 SITE_VERIFY_* 占位前后端钩子与 IndexNow --dry-run (117 URLs)，所有权验证、实际 Sitemap 提交与 IndexNow --submit 需上线后独立授权执行"
+    }
+  },
+  "reusedFromV2Audit": {
+    "reportPath": "reports/Preventive_SEO_Audit_Report.md",
+    "urlInventoryPath": "reports/site-url-inventory.csv",
+    "depthAuditPath": "reports/site-content-depth-audit.csv",
+    "findingsPath": "reports/preventive-seo-findings.json"
+  },
+  "updatedAt": "2026-12-17T13:30:00+08:00"
+}

@@ -1,0 +1,90 @@
+{
+  "project": "clash订阅台 (https://clashverget.homes/)",
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0 (初始审计 + 授权修复复测)",
+  "executedAt": "2026-12-17T13:26:00+08:00",
+  "baseline": {
+    "framework": "VitePress 1.6.4 + Vue 3.5.13 + TypeScript 5.8.2 + Pagefind 1.6.0",
+    "ssgStrategy": "SSG 静态导出 + cleanUrls: true + INDEXABLE=true (默认开放索引)",
+    "totalHtmlFiles": 119,
+    "indexablePages": 117,
+    "noindexPages": [
+      "/search/",
+      "/404.html"
+    ],
+    "totalPureCjkChars": 830044,
+    "dataEntities": {
+      "brands": 34,
+      "plans": 231,
+      "clients": 28,
+      "evidenceImages": 24,
+      "aiTools": 45,
+      "freeResources": 48,
+      "shortDramaTools": 40
+    }
+  },
+  "environmentAndAuthorization": {
+    "localStaticDist": "READY (docs/.vitepress/dist audited 100%)",
+    "localPreviewServer": "READY (http://localhost:4173/ audited via Playwright)",
+    "productionServerAccess": "NOT_RUN (未授权正式部署或请求公网线上环境)",
+    "searchConsoleAndBing": "NOT_RUN (未上线，无已授权真实站长数据)",
+    "externalAiCitations": "NOT_RUN (无权限验证外部生成式 AI 真实抓取引用)",
+    "paidOrderTesting": "NOT_RUN (依据 V2.0 §00 边界禁止下单与付费测试)"
+  },
+  "scoringSummary": {
+    "note": "仅代表修复复测后本地构建产物与本地预览已执行检查的完成度与质量健康度，非线上排名或算法保证；因含未测外部生产/平台项，总分注明暂定。",
+    "initialScoreProvisional": 91.29,
+    "overallCoveragePct": 85.99,
+    "overallMeasuredScoreProvisional": 98.26,
+    "dimensions": [
+      {
+        "id": "D1",
+        "name": "抓取、索引与规范化",
+        "weightPct": 25,
+        "coveragePct": 75.0,
+        "measuredScore": 100.0,
+        "counts": { "PASS": 6, "WARN": 0, "FAIL": 0, "NOT_RUN": 2, "N/A": 0 }
+      },
+      {
+        "id": "D2",
+        "name": "内容原创性与商业合规",
+        "weightPct": 20,
+        "coveragePct": 100.0,
+        "measuredScore": 100.0,
+        "counts": { "PASS": 5, "WARN": 0, "FAIL": 0, "NOT_RUN": 0, "N/A": 1 }
+      },
+      {
+        "id": "D3",
+        "name": "GEO/AEO 与内容完整性",
+        "weightPct": 20,
+        "coveragePct": 83.3,
+        "measuredScore": 100.0,
+        "counts": { "PASS": 5, "WARN": 0, "FAIL": 0, "NOT_RUN": 1, "N/A": 0 }
+      },
+      {
+        "id": "D4",
+        "name": "事实证据与可信度",
+        "weightPct": 15,
+        "coveragePct": 80.0,
+        "measuredScore": 87.5,
+        "counts": { "PASS": 3, "WARN": 1, "FAIL": 0, "NOT_RUN": 1, "N/A": 0 }
+      },
+      {
+        "id": "D5",
+        "name": "SEO Head、Schema、SERP 与分享",
+        "weightPct": 10,
+        "coveragePct": 100.0,
+        "measuredScore": 100.0,
+        "counts": { "PASS": 5, "WARN": 0, "FAIL": 0, "NOT_RUN": 0, "N/A": 0 }
+      },
+      {
+        "id": "D6",
+        "name": "移动体验、性能、搜索与静态部署",
+        "weightPct": 10,
+        "coveragePct": 85.7,
+        "measuredScore": 100.0,
+        "counts": { "PASS": 6, "WARN": 0, "FAIL": 0, "NOT_RUN": 1, "N/A": 0 }
+      }
+    ]
+  },
+  "findingsSummary": { "P0": 0, "P1_OPEN": 1, "P2_FIXED": 3, "P3_FIXED": 2 }
+}

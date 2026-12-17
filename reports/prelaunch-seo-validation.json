@@ -1,0 +1,3091 @@
+{
+  "generatedAt": "2026-12-17T13:30:00+08:00",
+  "spec": "V6.0 §19/§22 per-URL validation",
+  "totalUrls": 119,
+  "allPassCount": 119,
+  "failCount": 0,
+  "pages": [
+    {
+      "url": "/about/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/about/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 176,
+      "sourceCjkChars": 176,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/",
+      "pageType": "AI工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 23917,
+      "sourceCjkChars": 19046,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/audio/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/audio/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5800,
+      "sourceCjkChars": 5849,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/editing/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/editing/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5339,
+      "sourceCjkChars": 5391,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/image/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/image/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5415,
+      "sourceCjkChars": 5464,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 25726,
+      "sourceCjkChars": 20435,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/script/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/script/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5377,
+      "sourceCjkChars": 5422,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/studio/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/studio/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5260,
+      "sourceCjkChars": 5310,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/video/",
+      "pageType": "AI短剧专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/ai/short-drama/video/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 7967,
+      "sourceCjkChars": 8017,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/airports/budget-annual/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/airports/budget-annual/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10695,
+      "sourceCjkChars": 10768,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/airports/clash-compatible/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/airports/clash-compatible/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 11801,
+      "sourceCjkChars": 11657,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/airports/compare/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/airports/compare/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 16774,
+      "sourceCjkChars": 11485,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/airports/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/airports/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 19039,
+      "sourceCjkChars": 16845,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/airports/iplc-iepl/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/airports/iplc-iepl/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10488,
+      "sourceCjkChars": 10805,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/breezenet/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/breezenet/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6206,
+      "sourceCjkChars": 5772,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/civetnet/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/civetnet/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4086,
+      "sourceCjkChars": 3661,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/dalaoyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5467,
+      "sourceCjkChars": 5353,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/edgenova/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4156,
+      "sourceCjkChars": 3662,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/ermaoyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5961,
+      "sourceCjkChars": 5505,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/firefly/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/firefly/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4326,
+      "sourceCjkChars": 3804,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/flashleap/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3661,
+      "sourceCjkChars": 3363,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flycat/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/flycat/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6250,
+      "sourceCjkChars": 5792,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/globalcloud/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3976,
+      "sourceCjkChars": 3448,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/guangnianti/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5390,
+      "sourceCjkChars": 5207,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "pageType": "主推旗舰品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/guangsuyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 11081,
+      "sourceCjkChars": 10097,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/huanqiuti/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3299,
+      "sourceCjkChars": 3186,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/invisible/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/invisible/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6318,
+      "sourceCjkChars": 5868,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/jilianyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5518,
+      "sourceCjkChars": 5328,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/kexinyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3362,
+      "sourceCjkChars": 3180,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kuaili/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/kuaili/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5982,
+      "sourceCjkChars": 5588,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/lingdongcloud/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4617,
+      "sourceCjkChars": 3875,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/liulianyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3338,
+      "sourceCjkChars": 3218,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/roxi/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/roxi/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5786,
+      "sourceCjkChars": 5481,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/shandianshu/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3249,
+      "sourceCjkChars": 3136,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/shenxing/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3316,
+      "sourceCjkChars": 3202,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/sogoyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3993,
+      "sourceCjkChars": 3522,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/speedworld/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/speedworld/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5485,
+      "sourceCjkChars": 5304,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/tiziyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3397,
+      "sourceCjkChars": 3284,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/twilight/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/twilight/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6386,
+      "sourceCjkChars": 5940,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/u1s1/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/u1s1/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5862,
+      "sourceCjkChars": 5456,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/wavenet/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4454,
+      "sourceCjkChars": 3730,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/weitu/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/weitu/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6458,
+      "sourceCjkChars": 5911,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/worryfree/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 4222,
+      "sourceCjkChars": 3637,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/xiaoming-cloud/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3533,
+      "sourceCjkChars": 3235,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/xingdaomeng/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6257,
+      "sourceCjkChars": 5744,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/yifanyun/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3904,
+      "sourceCjkChars": 3442,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/yunjiexian/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3333,
+      "sourceCjkChars": 3220,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "pageType": "机场品牌页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/brands/yuzoucloud/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 3606,
+      "sourceCjkChars": 3429,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/changelog/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/changelog/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 191,
+      "sourceCjkChars": 191,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/android/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/android/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10725,
+      "sourceCjkChars": 10412,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/clash-meta-for-android/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1666,
+      "sourceCjkChars": 1481,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/clash-mi/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1683,
+      "sourceCjkChars": 1498,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/clash-nyanpasu/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1761,
+      "sourceCjkChars": 1576,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-party/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/clash-party/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1822,
+      "sourceCjkChars": 1637,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/clash-verge-rev/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1689,
+      "sourceCjkChars": 1504,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/flclash/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/flclash/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1710,
+      "sourceCjkChars": 1525,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/hiddify/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/hiddify/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1710,
+      "sourceCjkChars": 1525,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/homeproxy/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1717,
+      "sourceCjkChars": 1532,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 22245,
+      "sourceCjkChars": 22543,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/ios/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/ios/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10662,
+      "sourceCjkChars": 10252,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/karing/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/karing/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1692,
+      "sourceCjkChars": 1507,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/linux/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/linux/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10718,
+      "sourceCjkChars": 10308,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/macos/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/macos/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 14700,
+      "sourceCjkChars": 14797,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/nekobox-android/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/nekobox-android/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1764,
+      "sourceCjkChars": 1579,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/nikki/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/nikki/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1661,
+      "sourceCjkChars": 1476,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/oneclick/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/oneclick/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1798,
+      "sourceCjkChars": 1613,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/openclash/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/openclash/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1704,
+      "sourceCjkChars": 1519,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/openwrt/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/openwrt/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10620,
+      "sourceCjkChars": 10388,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/passwall2/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/passwall2/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1628,
+      "sourceCjkChars": 1443,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/potatso/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/potatso/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1777,
+      "sourceCjkChars": 1592,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/quantumult-x/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1772,
+      "sourceCjkChars": 1589,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/shadowrocket/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1864,
+      "sourceCjkChars": 1682,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/sing-box-android/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/sing-box-android/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1741,
+      "sourceCjkChars": 1556,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/sing-box-desktop/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/sing-box-desktop/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1879,
+      "sourceCjkChars": 1702,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/sing-box-ios/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/sing-box-ios/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1781,
+      "sourceCjkChars": 1596,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/sing-box-macos/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/sing-box-macos/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1759,
+      "sourceCjkChars": 1574,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/stash/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/stash/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1768,
+      "sourceCjkChars": 1583,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/streisand/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/streisand/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1696,
+      "sourceCjkChars": 1511,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/surge-ios/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/surge-ios/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1770,
+      "sourceCjkChars": 1585,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/surge-mac/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/surge-mac/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1722,
+      "sourceCjkChars": 1537,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/v2raya/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/v2raya/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1784,
+      "sourceCjkChars": 1599,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/v2rayn/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1748,
+      "sourceCjkChars": 1563,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/v2rayng/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 1620,
+      "sourceCjkChars": 1435,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/windows/",
+      "pageType": "客户端/平台页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/clients/windows/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10717,
+      "sourceCjkChars": 10333,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/disclaimer/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/disclaimer/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 227,
+      "sourceCjkChars": 227,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/guides/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/guides/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 19603,
+      "sourceCjkChars": 15564,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/guides/network-and-dns/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/guides/network-and-dns/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 11162,
+      "sourceCjkChars": 12083,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/guides/subscription-failures/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/guides/subscription-failures/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 12365,
+      "sourceCjkChars": 12891,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/",
+      "pageType": "首页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 2382,
+      "sourceCjkChars": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/intelligence/evidence/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/intelligence/evidence/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 26390,
+      "sourceCjkChars": 24990,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/intelligence/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/intelligence/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 25654,
+      "sourceCjkChars": 25718,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/intelligence/prepaid-and-free-risks/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/intelligence/prepaid-and-free-risks/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 23739,
+      "sourceCjkChars": 23804,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/cores-and-protocols/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/knowledge/cores-and-protocols/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 15819,
+      "sourceCjkChars": 17129,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/knowledge/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 15501,
+      "sourceCjkChars": 15965,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/ip-and-metrics/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/knowledge/ip-and-metrics/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 20317,
+      "sourceCjkChars": 20427,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/routes-and-iplc/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/knowledge/routes-and-iplc/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 12344,
+      "sourceCjkChars": 12188,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/vpn-vs-proxy/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/knowledge/vpn-vs-proxy/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 24757,
+      "sourceCjkChars": 24818,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/plans/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/plans/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 14292,
+      "sourceCjkChars": 11751,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Dataset",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/privacy/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/privacy/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 214,
+      "sourceCjkChars": 214,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/ai/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/ai/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6114,
+      "sourceCjkChars": 5676,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/design/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/design/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5885,
+      "sourceCjkChars": 5485,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/dev/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/dev/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5874,
+      "sourceCjkChars": 5481,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 20330,
+      "sourceCjkChars": 16809,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/learning/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/learning/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5727,
+      "sourceCjkChars": 5359,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/network/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/network/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 6250,
+      "sourceCjkChars": 5817,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/office/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/office/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5824,
+      "sourceCjkChars": 5431,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/opensource/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/opensource/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5827,
+      "sourceCjkChars": 5442,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/seo/",
+      "pageType": "免费资源专题",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/resources/seo/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 5672,
+      "sourceCjkChars": 5303,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/search/",
+      "pageType": "搜索页",
+      "expectedIndex": "noindex",
+      "canonical": "https://clashverget.homes/search/",
+      "robotsMeta": "noindex, nofollow",
+      "inXmlSitemap": false,
+      "lastmod": "",
+      "builtCjkChars": 97,
+      "sourceCjkChars": 37,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/sitemap/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/sitemap/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 875,
+      "sourceCjkChars": 875,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/beginner/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/beginner/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10085,
+      "sourceCjkChars": 10162,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/billing-cycles/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/billing-cycles/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10010,
+      "sourceCjkChars": 10172,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/clash-guide/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/clash-guide/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10258,
+      "sourceCjkChars": 10135,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "TechArticle",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10810,
+      "sourceCjkChars": 10923,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/one-time-traffic/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/one-time-traffic/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10039,
+      "sourceCjkChars": 10174,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/subscriptions/renewal-and-migration/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/subscriptions/renewal-and-migration/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 10490,
+      "sourceCjkChars": 10566,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/terms/",
+      "pageType": "站务/法务/导航页",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/terms/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 210,
+      "sourceCjkChars": 210,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/tools/",
+      "pageType": "核心专题/工具枢纽",
+      "expectedIndex": "index",
+      "canonical": "https://clashverget.homes/tools/",
+      "robotsMeta": "index, follow",
+      "inXmlSitemap": true,
+      "lastmod": "2026-12-17",
+      "builtCjkChars": 15620,
+      "sourceCjkChars": 10512,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "url": "/404.html",
+      "pageType": "404页",
+      "expectedIndex": "noindex",
+      "canonical": "https://clashverget.homes/404.html",
+      "robotsMeta": "noindex, nofollow",
+      "inXmlSitemap": false,
+      "lastmod": "",
+      "builtCjkChars": 8,
+      "sourceCjkChars": 84,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "checks": {
+        "robotsPass": true,
+        "sitemapPass": true,
+        "canonicalPass": true,
+        "h1Pass": true,
+        "ogImagePass": true
+      },
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+:root {
+  /* Digital Subscription Journal Core Palette */
+  --journal-bg: #F5F3EE;
+  --journal-surface: #FFFFFF;
+  --journal-surface-alt: #FAF8F4;
+  --journal-brand: #253D76;
+  --journal-brand-hover: #1B2E5A;
+  --journal-brand-soft: rgba(37, 61, 118, 0.08);
+  --journal-ink: #242A34;
+  --journal-muted: #69717E;
+  --journal-accent: #BB8047;
+  --journal-accent-soft: rgba(187, 128, 71, 0.12);
+  --journal-border: #DCD8CF;
+  --journal-border-strong: #C5BFB3;
+  --journal-ok: #357F6B;
+  --journal-ok-soft: rgba(53, 127, 107, 0.1);
+  --journal-warn: #B75B4C;
+  --journal-warn-soft: rgba(183, 91, 76, 0.1);
+
+  /* Network Observatory Dark Chart Palette */
+  --obs-bg: #101827;
+  --obs-panel: #172235;
+  --obs-panel-2: #1E2B40;
+  --obs-border: #334155;
+  --obs-grid: #29374B;
+  --obs-ink: #F1F5F9;
+  --obs-muted: #B3C0D1;
+  --obs-data-neutral: #8CA9D6;
+  --obs-ok: #54C6A0;
+  --obs-cond: #E7B96B;
+  --obs-fail: #F08B94;
+  --obs-unknown: #A0AABC;
+
+  /* VitePress Theme Overrides */
+  --vp-c-bg: var(--journal-bg);
+  --vp-c-bg-alt: var(--journal-surface);
+  --vp-c-bg-elv: var(--journal-surface);
+  --vp-c-bg-soft: var(--journal-surface-alt);
+  --vp-c-text-1: var(--journal-ink);
+  --vp-c-text-2: var(--journal-muted);
+  --vp-c-text-3: #7A828F;
+  --vp-c-brand-1: var(--journal-brand);
+  --vp-c-brand-2: var(--journal-brand-hover);
+  --vp-c-brand-3: var(--journal-accent);
+  --vp-c-brand-soft: var(--journal-brand-soft);
+  --vp-c-divider: var(--journal-border);
+  --vp-c-border: var(--journal-border);
+  --vp-c-gutter: var(--journal-border);
+
+  --vp-font-family-base: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --vp-font-family-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --vp-layout-max-width: 1520px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

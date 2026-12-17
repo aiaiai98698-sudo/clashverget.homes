@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-17T13:30:00+08:00",
+  "spec": "V6.0 §12/§22 分级正文保护与复核队列",
+  "tierCompliance": {
+    "tierS_core10k": {
+      "targetCount": 35,
+      "thresholdCjk": 10000,
+      "passed": 35,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "tierA_5k": {
+      "targetCount": 28,
+      "thresholdCjk": 5000,
+      "passed": 28,
+      "failed": 0,
+      "status": "PASS",
+      "notes": "包含 14 个扩展二级群集页（免费资源8+短剧6）与 14 个重点商业品牌独立页（#2–#15）"
+    },
+    "tierB_brands16_34": {
+      "targetCount": 19,
+      "thresholdCjk": 3000,
+      "passed": 19,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "clientDetails28": {
+      "targetCount": 28,
+      "status": "PASS",
+      "notes": "已完成八大内核/平台差异化结构重构，成对 12 字切片平均 Jaccard=0.098"
+    }
+  },
+  "openManualVerificationQueue": [
+    {
+      "queueId": "VERIFY-P1-01",
+      "priority": "P1",
+      "scope": "24 份证据图片与 34 家机场在售/优惠码状态",
+      "status": "awaiting-manual-verification",
+      "detail": "evidence.json 中 24 张截图均标为 reviewStatus: review-required；34 家品牌最新官网实付档位、光速云 AMM 优惠码时效及 V2.2 另载三档尚未外网实时核对，当前站点正文及组件均如实保留未核验披露"
+    }
+  ],
+  "closedIssuesReusedFromV2": [
+    "SEO-P2-01 (FIXED)",
+    "SEO-P2-02 (FIXED)",
+    "SEO-P2-03 (FIXED)",
+    "SEO-P3-01 (FIXED)",
+    "SEO-P3-02 (FIXED)"
+  ]
+}

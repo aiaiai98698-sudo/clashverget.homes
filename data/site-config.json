@@ -1,0 +1,25 @@
+{
+  "siteName": "clash订阅台",
+  "siteDomain": "clashverget.homes",
+  "siteUrl": "https://clashverget.homes",
+  "primaryBrandId": "guangsuyun",
+  "primaryBrandName": "光速云",
+  "telegramContact": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "language": "zh-CN",
+  "tagline": "看懂订阅、选对套餐、管理网络消费。",
+  "disclosureText": "含推广链接，通过链接注册可能为本站带来佣金。",
+  "indexableDefault": true,
+  "updatedAt": "2026-12-17",
+  "designTokens": {
+    "bgPrimary": "#F5F3EE",
+    "bgSurface": "#FFFFFF",
+    "brandPrimary": "#253D76",
+    "textPrimary": "#242A34",
+    "textSecondary": "#69717E",
+    "accent": "#BB8047",
+    "border": "#DCD8CF",
+    "statusPositive": "#357F6B",
+    "statusWarning": "#B75B4C"
+  }
+}
